@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-02T06:18:01.471219+00:00",
+  "last_posted_at": "2026-12-02T07:43:06.268310+00:00",
   "recent": [
-    {
-      "system": "collective_karma",
-      "subtopic": "ED raids three locations linked to Aryan Hometec in ₹90-crore fraud case",
-      "genre": "marriage_delay",
-      "style": "finance",
-      "posted_at": "2026-11-05T01:48:27.679302+00:00"
-    },
     {
       "system": "graha_drishti",
       "subtopic": "Falling fertility rate makes two-child penalties outdated in India, says Supreme Court",
@@ -140,6 +133,13 @@
       "genre": "unexplained_obstacles",
       "style": "politics",
       "posted_at": "2026-12-02T06:18:01.471219+00:00"
+    },
+    {
+      "system": "graha_drishti",
+      "subtopic": "From 29 MPs to four votes: Delimitation vote exposes erosion of Mamata Banerjee’s grip, TMC’s future in doubt",
+      "genre": "political_business_enemies",
+      "style": "politics",
+      "posted_at": "2026-12-02T07:43:06.268310+00:00"
     }
   ]
 }
