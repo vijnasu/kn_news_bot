@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-02T08:52:51.269778+00:00",
+  "last_posted_at": "2026-12-02T09:54:24.504281+00:00",
   "recent": [
-    {
-      "system": "mars_symbolism",
-      "subtopic": "Jaishankar urges Commonwealth partners to 'de-risk and diversify'",
-      "genre": "family_disturbance",
-      "style": "business",
-      "posted_at": "2026-11-05T04:09:34.102109+00:00"
-    },
     {
       "system": "chandra_manas",
       "subtopic": "Private sector participation in nuclear energy: No compromise on safety aspects, says AERB Chairperson",
@@ -140,6 +133,13 @@
       "genre": "negative_energy",
       "style": "politics",
       "posted_at": "2026-12-02T08:52:51.269778+00:00"
+    },
+    {
+      "system": "collective_karma",
+      "subtopic": "Delimitation Bill: BJP hails it as historic, Congress calls passage setback to democracy",
+      "genre": "family_disturbance",
+      "style": "politics",
+      "posted_at": "2026-12-02T09:54:24.504281+00:00"
     }
   ]
 }
