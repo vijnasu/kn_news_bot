@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-02T02:18:42.743065+00:00",
+  "last_posted_at": "2026-12-02T03:30:56.721885+00:00",
   "recent": [
-    {
-      "system": "deva_prashna",
-      "subtopic": "Sugarcane farmers continue protest, mills may start crushing tomorrow",
-      "genre": "court_cases",
-      "style": "business",
-      "posted_at": "2026-11-04T15:08:52.297486+00:00"
-    },
     {
       "system": "chandra_manas",
       "subtopic": "Derogatory remarks against Saivism, Viashnavism and women: Chennai court acquits former DMK MLA K Ponmudi",
@@ -140,6 +133,13 @@
       "genre": "sudden_health_fear",
       "style": "health",
       "posted_at": "2026-12-02T02:18:42.743065+00:00"
+    },
+    {
+      "system": "deva_prashna",
+      "subtopic": "Delimitation has nothing to do with women’s representation, expanding legislatures to only pacify men, says Tara Krishnaswamy",
+      "genre": "career_instability",
+      "style": "politics",
+      "posted_at": "2026-12-02T03:30:56.721885+00:00"
     }
   ]
 }
