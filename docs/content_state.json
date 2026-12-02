@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-02T15:40:09.710934+00:00",
+  "last_posted_at": "2026-12-02T16:42:18.684907+00:00",
   "recent": [
-    {
-      "system": "collective_karma",
-      "subtopic": "Climate change increased tropical Cyclone Arnab’s damage by 33%: Study",
-      "genre": "negative_energy",
-      "style": "land",
-      "posted_at": "2026-11-05T11:18:28.267821+00:00"
-    },
     {
       "system": "graha_drishti",
       "subtopic": "Sharjeel Imam moves Supreme Court seeking bail in UAPA case over 2020 Delhi riots",
@@ -140,6 +133,13 @@
       "genre": "marriage_delay",
       "style": "politics",
       "posted_at": "2026-12-02T15:40:09.710934+00:00"
+    },
+    {
+      "system": "kala_dosha",
+      "subtopic": "Tamil Nadu CM Vijay to move Supreme Court against refusal to reject election plea",
+      "genre": "family_disturbance",
+      "style": "politics",
+      "posted_at": "2026-12-02T16:42:18.684907+00:00"
     }
   ]
 }
