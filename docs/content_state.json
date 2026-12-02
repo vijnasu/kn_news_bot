@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-11-06T01:48:38.180466+00:00",
+  "last_posted_at": "2026-12-02T02:18:42.743065+00:00",
   "recent": [
-    {
-      "system": "shani_influence",
-      "subtopic": "Tableau highlights Kishori Kendra, health schemes at Rajyotsava event",
-      "genre": "family_disturbance",
-      "style": "health",
-      "posted_at": "2026-11-04T13:48:36.824873+00:00"
-    },
     {
       "system": "deva_prashna",
       "subtopic": "Sugarcane farmers continue protest, mills may start crushing tomorrow",
@@ -140,6 +133,13 @@
       "genre": "political_business_enemies",
       "style": "politics",
       "posted_at": "2026-11-06T01:48:38.180466+00:00"
+    },
+    {
+      "system": "mars_symbolism",
+      "subtopic": "Karnataka offers BTC 29-year lease for four-acre premises, seeks withdrawal of court cases",
+      "genre": "sudden_health_fear",
+      "style": "health",
+      "posted_at": "2026-12-02T02:18:42.743065+00:00"
     }
   ]
 }
