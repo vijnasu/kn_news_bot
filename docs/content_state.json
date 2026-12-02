@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-02T03:30:56.721885+00:00",
+  "last_posted_at": "2026-12-02T04:53:25.790519+00:00",
   "recent": [
-    {
-      "system": "chandra_manas",
-      "subtopic": "Derogatory remarks against Saivism, Viashnavism and women: Chennai court acquits former DMK MLA K Ponmudi",
-      "genre": "sudden_health_fear",
-      "style": "politics",
-      "posted_at": "2026-11-04T16:18:46.900888+00:00"
-    },
     {
       "system": "kala_dosha",
       "subtopic": "Stalin alleges power purchase scam in TVK govt, demands probe",
@@ -140,6 +133,13 @@
       "genre": "career_instability",
       "style": "politics",
       "posted_at": "2026-12-02T03:30:56.721885+00:00"
+    },
+    {
+      "system": "shani_influence",
+      "subtopic": "Don’t take coercive steps to recover farm loans in view of drought in Karnataka, banks in Yadgir told",
+      "genre": "repeated_failures",
+      "style": "business",
+      "posted_at": "2026-12-02T04:53:25.790519+00:00"
     }
   ]
 }
