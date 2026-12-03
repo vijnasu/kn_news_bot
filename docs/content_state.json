@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-03T07:16:50.913745+00:00",
+  "last_posted_at": "2026-12-03T08:34:46.082770+00:00",
   "recent": [
-    {
-      "system": "collective_karma",
-      "subtopic": "CM Vijay announces Rs 7lakh relief for families of Tamil Nadu fishermen who died in sea off Andhra Pradesh coast",
-      "genre": "political_business_enemies",
-      "style": "politics",
-      "posted_at": "2026-11-06T01:48:38.180466+00:00"
-    },
     {
       "system": "mars_symbolism",
       "subtopic": "Karnataka offers BTC 29-year lease for four-acre premises, seeks withdrawal of court cases",
@@ -140,6 +133,13 @@
       "genre": "unexplained_obstacles",
       "style": "politics",
       "posted_at": "2026-12-03T07:16:50.913745+00:00"
+    },
+    {
+      "system": "deva_prashna",
+      "subtopic": "Former Karnataka Minister Jayachandra recalls 2008 delimitation exercise",
+      "genre": "business_blockage",
+      "style": "politics",
+      "posted_at": "2026-12-03T08:34:46.082770+00:00"
     }
   ]
 }
