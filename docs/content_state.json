@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-03T15:51:19.504460+00:00",
+  "last_posted_at": "2026-12-03T16:53:08.044490+00:00",
   "recent": [
-    {
-      "system": "collective_karma",
-      "subtopic": "Delimitation Bill: BJP hails it as historic, Congress calls passage setback to democracy",
-      "genre": "family_disturbance",
-      "style": "politics",
-      "posted_at": "2026-12-02T09:54:24.504281+00:00"
-    },
     {
       "system": "kala_dosha",
       "subtopic": "ED attaches 23 land parcels worth ₹203 crore in Revanta realty case",
@@ -140,6 +133,13 @@
       "genre": "court_cases",
       "style": "finance",
       "posted_at": "2026-12-03T15:51:19.504460+00:00"
+    },
+    {
+      "system": "chandra_manas",
+      "subtopic": "TVS family partition dispute: Madras high court suggests mediation by ex-judge",
+      "genre": "repeated_failures",
+      "style": "business",
+      "posted_at": "2026-12-03T16:53:08.044490+00:00"
     }
   ]
 }
