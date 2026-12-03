@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-03T09:44:37.314275+00:00",
+  "last_posted_at": "2026-12-03T10:51:40.989505+00:00",
   "recent": [
-    {
-      "system": "deva_prashna",
-      "subtopic": "Delimitation has nothing to do with women’s representation, expanding legislatures to only pacify men, says Tara Krishnaswamy",
-      "genre": "career_instability",
-      "style": "politics",
-      "posted_at": "2026-12-02T03:30:56.721885+00:00"
-    },
     {
       "system": "shani_influence",
       "subtopic": "Don’t take coercive steps to recover farm loans in view of drought in Karnataka, banks in Yadgir told",
@@ -140,6 +133,13 @@
       "genre": "marriage_delay",
       "style": "business",
       "posted_at": "2026-12-03T09:44:37.314275+00:00"
+    },
+    {
+      "system": "kala_dosha",
+      "subtopic": "BMRCL to explore double-decker option for Bengaluru metro, PPP funding for four proposed corridors spanning 88 km",
+      "genre": "political_business_enemies",
+      "style": "politics",
+      "posted_at": "2026-12-03T10:51:40.989505+00:00"
     }
   ]
 }
