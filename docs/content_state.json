@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-03T14:42:56.903803+00:00",
+  "last_posted_at": "2026-12-03T15:51:19.504460+00:00",
   "recent": [
-    {
-      "system": "rahu_ketu",
-      "subtopic": "AISA’s Neha announces protest march from Ramlila Maidan to Parliament against delimitation, SIR",
-      "genre": "negative_energy",
-      "style": "politics",
-      "posted_at": "2026-12-02T08:52:51.269778+00:00"
-    },
     {
       "system": "collective_karma",
       "subtopic": "Delimitation Bill: BJP hails it as historic, Congress calls passage setback to democracy",
@@ -140,6 +133,13 @@
       "genre": "family_disturbance",
       "style": "scandal",
       "posted_at": "2026-12-03T14:42:56.903803+00:00"
+    },
+    {
+      "system": "mars_symbolism",
+      "subtopic": "Bengaluru: Woman duped of ₹72,270 in fake Ramzan charity and GST scam",
+      "genre": "court_cases",
+      "style": "finance",
+      "posted_at": "2026-12-03T15:51:19.504460+00:00"
     }
   ]
 }
