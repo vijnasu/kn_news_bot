@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-03T10:51:40.989505+00:00",
+  "last_posted_at": "2026-12-03T12:15:33.768400+00:00",
   "recent": [
-    {
-      "system": "shani_influence",
-      "subtopic": "Don’t take coercive steps to recover farm loans in view of drought in Karnataka, banks in Yadgir told",
-      "genre": "repeated_failures",
-      "style": "business",
-      "posted_at": "2026-12-02T04:53:25.790519+00:00"
-    },
     {
       "system": "chandra_manas",
       "subtopic": "Why are UPPSC exam results being scrapped as aspirants protest and demand clarity on recruitment rules? | Explained",
@@ -140,6 +133,13 @@
       "genre": "political_business_enemies",
       "style": "politics",
       "posted_at": "2026-12-03T10:51:40.989505+00:00"
+    },
+    {
+      "system": "graha_drishti",
+      "subtopic": "Delimitation row: Delhi Police register two FIRs over defacement of Kanimozhi, A. Raja’s homes; two arrested",
+      "genre": "unexplained_obstacles",
+      "style": "politics",
+      "posted_at": "2026-12-03T12:15:33.768400+00:00"
     }
   ]
 }
