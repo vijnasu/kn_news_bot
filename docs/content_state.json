@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-02T16:42:18.684907+00:00",
+  "last_posted_at": "2026-12-03T01:06:18.261220+00:00",
   "recent": [
-    {
-      "system": "graha_drishti",
-      "subtopic": "Sharjeel Imam moves Supreme Court seeking bail in UAPA case over 2020 Delhi riots",
-      "genre": "career_instability",
-      "style": "court",
-      "posted_at": "2026-11-05T12:25:36.706384+00:00"
-    },
     {
       "system": "chandra_manas",
       "subtopic": "Pregnant women in corridors, waiting areas should not be construed as overcrowding: Niloufer superintendent",
@@ -140,6 +133,13 @@
       "genre": "family_disturbance",
       "style": "politics",
       "posted_at": "2026-12-02T16:42:18.684907+00:00"
+    },
+    {
+      "system": "shani_influence",
+      "subtopic": "CBI registers case against man allegedly posing as PMO functionary",
+      "genre": "court_cases",
+      "style": "politics",
+      "posted_at": "2026-12-03T01:06:18.261220+00:00"
     }
   ]
 }
