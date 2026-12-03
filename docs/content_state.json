@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-03T03:43:45.229046+00:00",
+  "last_posted_at": "2026-12-03T04:53:02.295693+00:00",
   "recent": [
-    {
-      "system": "deva_prashna",
-      "subtopic": "Missing Kasimedu fishermen: Madras high court grants anticipatory bail to boat owner",
-      "genre": "court_cases",
-      "style": "court",
-      "posted_at": "2026-11-05T15:48:11.387716+00:00"
-    },
     {
       "system": "rahu_ketu",
       "subtopic": "Missing Kasimedu fishermen: Madras high court defers arrest of owner of boat till Nov 11",
@@ -140,6 +133,13 @@
       "genre": "marriage_delay",
       "style": "finance",
       "posted_at": "2026-12-03T03:43:45.229046+00:00"
+    },
+    {
+      "system": "kala_dosha",
+      "subtopic": "People with disability call off protest after minister promises hike in monthly aid",
+      "genre": "repeated_failures",
+      "style": "politics",
+      "posted_at": "2026-12-03T04:53:02.295693+00:00"
     }
   ]
 }
