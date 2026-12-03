@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-03T12:15:33.768400+00:00",
+  "last_posted_at": "2026-12-03T13:40:47.986815+00:00",
   "recent": [
-    {
-      "system": "chandra_manas",
-      "subtopic": "Why are UPPSC exam results being scrapped as aspirants protest and demand clarity on recruitment rules? | Explained",
-      "genre": "unexplained_obstacles",
-      "style": "politics",
-      "posted_at": "2026-12-02T06:18:01.471219+00:00"
-    },
     {
       "system": "graha_drishti",
       "subtopic": "From 29 MPs to four votes: Delimitation vote exposes erosion of Mamata Banerjee’s grip, TMC’s future in doubt",
@@ -140,6 +133,13 @@
       "genre": "unexplained_obstacles",
       "style": "politics",
       "posted_at": "2026-12-03T12:15:33.768400+00:00"
+    },
+    {
+      "system": "shani_influence",
+      "subtopic": "Street vendors account for only 20% of footpath encroachers identified in Bengaluru, says Krishna Byre Gowda",
+      "genre": "sudden_health_fear",
+      "style": "politics",
+      "posted_at": "2026-12-03T13:40:47.986815+00:00"
     }
   ]
 }
