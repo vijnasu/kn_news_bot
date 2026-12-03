@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-03T05:54:20.868211+00:00",
+  "last_posted_at": "2026-12-03T07:16:50.913745+00:00",
   "recent": [
-    {
-      "system": "shani_influence",
-      "subtopic": "Karnataka Cabinet approves additional ₹1,118 crore for 134-km road project",
-      "genre": "repeated_failures",
-      "style": "politics",
-      "posted_at": "2026-11-06T00:45:11.734002+00:00"
-    },
     {
       "system": "collective_karma",
       "subtopic": "CM Vijay announces Rs 7lakh relief for families of Tamil Nadu fishermen who died in sea off Andhra Pradesh coast",
@@ -140,6 +133,13 @@
       "genre": "family_disturbance",
       "style": "politics",
       "posted_at": "2026-12-03T05:54:20.868211+00:00"
+    },
+    {
+      "system": "mars_symbolism",
+      "subtopic": "Karnataka BJP MLA’s son among three arrested for murder at wedding mantap in Aurad",
+      "genre": "unexplained_obstacles",
+      "style": "politics",
+      "posted_at": "2026-12-03T07:16:50.913745+00:00"
     }
   ]
 }
