@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-03T01:06:18.261220+00:00",
+  "last_posted_at": "2026-12-03T02:25:28.296022+00:00",
   "recent": [
-    {
-      "system": "chandra_manas",
-      "subtopic": "Pregnant women in corridors, waiting areas should not be construed as overcrowding: Niloufer superintendent",
-      "genre": "unexplained_obstacles",
-      "style": "scandal",
-      "posted_at": "2026-11-05T13:34:51.375913+00:00"
-    },
     {
       "system": "mars_symbolism",
       "subtopic": "Bus painter died in Wilson Garden; supervisor booked",
@@ -140,6 +133,13 @@
       "genre": "court_cases",
       "style": "politics",
       "posted_at": "2026-12-03T01:06:18.261220+00:00"
+    },
+    {
+      "system": "mars_symbolism",
+      "subtopic": "Former GP president shot dead in wedding hall in Aurad; father accuses MLA’s son",
+      "genre": "negative_energy",
+      "style": "politics",
+      "posted_at": "2026-12-03T02:25:28.296022+00:00"
     }
   ]
 }
