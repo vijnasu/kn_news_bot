@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-03T02:25:28.296022+00:00",
+  "last_posted_at": "2026-12-03T03:43:45.229046+00:00",
   "recent": [
-    {
-      "system": "mars_symbolism",
-      "subtopic": "Bus painter died in Wilson Garden; supervisor booked",
-      "genre": "marriage_delay",
-      "style": "health",
-      "posted_at": "2026-11-05T14:43:40.788298+00:00"
-    },
     {
       "system": "deva_prashna",
       "subtopic": "Missing Kasimedu fishermen: Madras high court grants anticipatory bail to boat owner",
@@ -140,6 +133,13 @@
       "genre": "negative_energy",
       "style": "politics",
       "posted_at": "2026-12-03T02:25:28.296022+00:00"
+    },
+    {
+      "system": "chandra_manas",
+      "subtopic": "PSBs warn of banking disruption on Thursday amid strike call",
+      "genre": "marriage_delay",
+      "style": "finance",
+      "posted_at": "2026-12-03T03:43:45.229046+00:00"
     }
   ]
 }
