@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-04T07:20:54.852070+00:00",
+  "last_posted_at": "2026-12-04T08:22:59.473741+00:00",
   "recent": [
-    {
-      "system": "shani_influence",
-      "subtopic": "CBI registers case against man allegedly posing as PMO functionary",
-      "genre": "court_cases",
-      "style": "politics",
-      "posted_at": "2026-12-03T01:06:18.261220+00:00"
-    },
     {
       "system": "mars_symbolism",
       "subtopic": "Former GP president shot dead in wedding hall in Aurad; father accuses MLA’s son",
@@ -140,6 +133,13 @@
       "genre": "business_blockage",
       "style": "politics",
       "posted_at": "2026-12-04T07:20:54.852070+00:00"
+    },
+    {
+      "system": "deva_prashna",
+      "subtopic": "RBI MPC Meeting highlights: Economy demonstrates resilience amid global uncertainty: RBI Governor",
+      "genre": "sudden_health_fear",
+      "style": "finance",
+      "posted_at": "2026-12-04T08:22:59.473741+00:00"
     }
   ]
 }
