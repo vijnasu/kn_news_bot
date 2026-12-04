@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-04T10:34:31.526245+00:00",
+  "last_posted_at": "2026-12-04T11:48:52.295942+00:00",
   "recent": [
-    {
-      "system": "kala_dosha",
-      "subtopic": "People with disability call off protest after minister promises hike in monthly aid",
-      "genre": "repeated_failures",
-      "style": "politics",
-      "posted_at": "2026-12-03T04:53:02.295693+00:00"
-    },
     {
       "system": "shani_influence",
       "subtopic": "AAP suspends Anandpur Sahib MP Malvinder Singh Kang from party",
@@ -140,6 +133,13 @@
       "genre": "unexplained_obstacles",
       "style": "fear",
       "posted_at": "2026-12-04T10:34:31.526245+00:00"
+    },
+    {
+      "system": "collective_karma",
+      "subtopic": "Ethanol blending controversy: Karnataka to bring in SoP for random testing at periodic intervals, seek third-party check of samples",
+      "genre": "court_cases",
+      "style": "politics",
+      "posted_at": "2026-12-04T11:48:52.295942+00:00"
     }
   ]
 }
