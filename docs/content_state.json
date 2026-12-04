@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-04T13:08:12.260333+00:00",
+  "last_posted_at": "2026-12-04T14:19:58.211569+00:00",
   "recent": [
-    {
-      "system": "mars_symbolism",
-      "subtopic": "Karnataka BJP MLA’s son among three arrested for murder at wedding mantap in Aurad",
-      "genre": "unexplained_obstacles",
-      "style": "politics",
-      "posted_at": "2026-12-03T07:16:50.913745+00:00"
-    },
     {
       "system": "deva_prashna",
       "subtopic": "Former Karnataka Minister Jayachandra recalls 2008 delimitation exercise",
@@ -140,6 +133,13 @@
       "genre": "negative_energy",
       "style": "politics",
       "posted_at": "2026-12-04T13:08:12.260333+00:00"
+    },
+    {
+      "system": "chandra_manas",
+      "subtopic": "Yadgir ZP to prioritise drinking water crisis, agrarian distress and health infrastructure: CEO Jubin Mohaptra",
+      "genre": "political_business_enemies",
+      "style": "business",
+      "posted_at": "2026-12-04T14:19:58.211569+00:00"
     }
   ]
 }
