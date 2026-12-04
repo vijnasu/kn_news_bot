@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-04T11:48:52.295942+00:00",
+  "last_posted_at": "2026-12-04T13:08:12.260333+00:00",
   "recent": [
-    {
-      "system": "shani_influence",
-      "subtopic": "AAP suspends Anandpur Sahib MP Malvinder Singh Kang from party",
-      "genre": "family_disturbance",
-      "style": "politics",
-      "posted_at": "2026-12-03T05:54:20.868211+00:00"
-    },
     {
       "system": "mars_symbolism",
       "subtopic": "Karnataka BJP MLA’s son among three arrested for murder at wedding mantap in Aurad",
@@ -140,6 +133,13 @@
       "genre": "court_cases",
       "style": "politics",
       "posted_at": "2026-12-04T11:48:52.295942+00:00"
+    },
+    {
+      "system": "shani_influence",
+      "subtopic": "Siddaramaiah becomes star attraction in Assembly; CM sits with him and holds cordial discussion",
+      "genre": "negative_energy",
+      "style": "politics",
+      "posted_at": "2026-12-04T13:08:12.260333+00:00"
     }
   ]
 }
