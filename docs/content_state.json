@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-04T03:35:33.944040+00:00",
+  "last_posted_at": "2026-12-04T04:48:20.564419+00:00",
   "recent": [
-    {
-      "system": "mars_symbolism",
-      "subtopic": "Menstrual health should be discussed openly to dispel misconceptions, says DC",
-      "genre": "unexplained_obstacles",
-      "style": "health",
-      "posted_at": "2026-12-02T14:26:59.322531+00:00"
-    },
     {
       "system": "rahu_ketu",
       "subtopic": "Karnataka: Social security pension cancelled for 8 lakh beneficiaries after scrutiny, says Deputy CM Parameshwara",
@@ -140,6 +133,13 @@
       "genre": "sudden_health_fear",
       "style": "business",
       "posted_at": "2026-12-04T03:35:33.944040+00:00"
+    },
+    {
+      "system": "chandra_manas",
+      "subtopic": "Blind Chennai couple who sell pens, balls and stickers at railway stations to earn a living lose their donated home after encroachers demolish it in retaliation for complaints against illegal occupation of government-allotted plots",
+      "genre": "unexplained_obstacles",
+      "style": "politics",
+      "posted_at": "2026-12-04T04:48:20.564419+00:00"
     }
   ]
 }
