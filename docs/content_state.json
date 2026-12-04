@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-03T16:53:08.044490+00:00",
+  "last_posted_at": "2026-12-04T01:19:15.217838+00:00",
   "recent": [
-    {
-      "system": "kala_dosha",
-      "subtopic": "ED attaches 23 land parcels worth ₹203 crore in Revanta realty case",
-      "genre": "repeated_failures",
-      "style": "land",
-      "posted_at": "2026-12-02T11:10:36.097936+00:00"
-    },
     {
       "system": "chandra_manas",
       "subtopic": "Meghwal tables three bills on women’s reservation and delimitation in Rajya Sabha",
@@ -140,6 +133,13 @@
       "genre": "repeated_failures",
       "style": "business",
       "posted_at": "2026-12-03T16:53:08.044490+00:00"
+    },
+    {
+      "system": "graha_drishti",
+      "subtopic": "Former, present finance ministers clash over TN’s GST growth",
+      "genre": "negative_energy",
+      "style": "politics",
+      "posted_at": "2026-12-04T01:19:15.217838+00:00"
     }
   ]
 }
