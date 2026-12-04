@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-04T14:19:58.211569+00:00",
+  "last_posted_at": "2026-12-04T15:34:50.275821+00:00",
   "recent": [
-    {
-      "system": "deva_prashna",
-      "subtopic": "Former Karnataka Minister Jayachandra recalls 2008 delimitation exercise",
-      "genre": "business_blockage",
-      "style": "politics",
-      "posted_at": "2026-12-03T08:34:46.082770+00:00"
-    },
     {
       "system": "chandra_manas",
       "subtopic": "ED searches nine locations in Chennai, Rajkot, Kolkata in gold export scam",
@@ -140,6 +133,13 @@
       "genre": "political_business_enemies",
       "style": "business",
       "posted_at": "2026-12-04T14:19:58.211569+00:00"
+    },
+    {
+      "system": "rahu_ketu",
+      "subtopic": "Madras high court refuses anticipatory bail to Rishivandiyam DMK MLA Vasantham K Karthikeyan, says legislators should not think that they can threaten an officer and get away with it",
+      "genre": "marriage_delay",
+      "style": "politics",
+      "posted_at": "2026-12-04T15:34:50.275821+00:00"
     }
   ]
 }
