@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-04T08:22:59.473741+00:00",
+  "last_posted_at": "2026-12-04T09:34:04.333948+00:00",
   "recent": [
-    {
-      "system": "mars_symbolism",
-      "subtopic": "Former GP president shot dead in wedding hall in Aurad; father accuses MLA’s son",
-      "genre": "negative_energy",
-      "style": "politics",
-      "posted_at": "2026-12-03T02:25:28.296022+00:00"
-    },
     {
       "system": "chandra_manas",
       "subtopic": "PSBs warn of banking disruption on Thursday amid strike call",
@@ -140,6 +133,13 @@
       "genre": "sudden_health_fear",
       "style": "finance",
       "posted_at": "2026-12-04T08:22:59.473741+00:00"
+    },
+    {
+      "system": "chandra_manas",
+      "subtopic": "Hubballi gets Karnataka’s first government-run stroke care unit at KMCRI",
+      "genre": "family_disturbance",
+      "style": "politics",
+      "posted_at": "2026-12-04T09:34:04.333948+00:00"
     }
   ]
 }
