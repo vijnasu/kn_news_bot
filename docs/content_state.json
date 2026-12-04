@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-04T09:34:04.333948+00:00",
+  "last_posted_at": "2026-12-04T10:34:31.526245+00:00",
   "recent": [
-    {
-      "system": "chandra_manas",
-      "subtopic": "PSBs warn of banking disruption on Thursday amid strike call",
-      "genre": "marriage_delay",
-      "style": "finance",
-      "posted_at": "2026-12-03T03:43:45.229046+00:00"
-    },
     {
       "system": "kala_dosha",
       "subtopic": "People with disability call off protest after minister promises hike in monthly aid",
@@ -140,6 +133,13 @@
       "genre": "family_disturbance",
       "style": "politics",
       "posted_at": "2026-12-04T09:34:04.333948+00:00"
+    },
+    {
+      "system": "kala_dosha",
+      "subtopic": "No commercial vessels should be a battlefield: In a first, Indian seafarer addresses UNSC, flags security threats",
+      "genre": "unexplained_obstacles",
+      "style": "fear",
+      "posted_at": "2026-12-04T10:34:31.526245+00:00"
     }
   ]
 }
