@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-05T02:48:32.142833+00:00",
+  "last_posted_at": "2026-12-05T04:08:52.757788+00:00",
   "recent": [
-    {
-      "system": "collective_karma",
-      "subtopic": "Charaka Mela in Belagavi starting tomorrow",
-      "genre": "family_disturbance",
-      "style": "scandal",
-      "posted_at": "2026-12-03T14:42:56.903803+00:00"
-    },
     {
       "system": "mars_symbolism",
       "subtopic": "Bengaluru: Woman duped of ₹72,270 in fake Ramzan charity and GST scam",
@@ -140,6 +133,13 @@
       "genre": "family_disturbance",
       "style": "politics",
       "posted_at": "2026-12-05T02:48:32.142833+00:00"
+    },
+    {
+      "system": "chandra_manas",
+      "subtopic": "IIT-Madras BTech student dies by suicide, first such case on campus in 3 years",
+      "genre": "marriage_delay",
+      "style": "health",
+      "posted_at": "2026-12-05T04:08:52.757788+00:00"
     }
   ]
 }
