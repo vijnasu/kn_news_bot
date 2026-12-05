@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-05T06:28:42.871825+00:00",
+  "last_posted_at": "2026-12-05T07:34:31.753346+00:00",
   "recent": [
-    {
-      "system": "graha_drishti",
-      "subtopic": "Former, present finance ministers clash over TN’s GST growth",
-      "genre": "negative_energy",
-      "style": "politics",
-      "posted_at": "2026-12-04T01:19:15.217838+00:00"
-    },
     {
       "system": "shani_influence",
       "subtopic": "Delimitation Bill Parliament session: Key developments on Day 4",
@@ -140,6 +133,13 @@
       "genre": "sudden_health_fear",
       "style": "politics",
       "posted_at": "2026-12-05T06:28:42.871825+00:00"
+    },
+    {
+      "system": "graha_drishti",
+      "subtopic": "RBI hikes repo rate by 50 bps to 6%: What it means for your loans, EMIs and savings | Explained",
+      "genre": "career_instability",
+      "style": "finance",
+      "posted_at": "2026-12-05T07:34:31.753346+00:00"
     }
   ]
 }
