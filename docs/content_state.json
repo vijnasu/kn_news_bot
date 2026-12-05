@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-04T16:48:25.207982+00:00",
+  "last_posted_at": "2026-12-05T00:46:55.841666+00:00",
   "recent": [
-    {
-      "system": "kala_dosha",
-      "subtopic": "BMRCL to explore double-decker option for Bengaluru metro, PPP funding for four proposed corridors spanning 88 km",
-      "genre": "political_business_enemies",
-      "style": "politics",
-      "posted_at": "2026-12-03T10:51:40.989505+00:00"
-    },
     {
       "system": "graha_drishti",
       "subtopic": "Delimitation row: Delhi Police register two FIRs over defacement of Kanimozhi, A. Raja’s homes; two arrested",
@@ -140,6 +133,13 @@
       "genre": "financial_loss",
       "style": "politics",
       "posted_at": "2026-12-04T16:48:25.207982+00:00"
+    },
+    {
+      "system": "shani_influence",
+      "subtopic": "TN should remove land-use restrictions to achieve higher growth, says Montek Singh Ahluwalia",
+      "genre": "court_cases",
+      "style": "land",
+      "posted_at": "2026-12-05T00:46:55.841666+00:00"
     }
   ]
 }
