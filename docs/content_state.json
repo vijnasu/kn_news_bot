@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-05T00:46:55.841666+00:00",
+  "last_posted_at": "2026-12-05T01:48:22.404386+00:00",
   "recent": [
-    {
-      "system": "graha_drishti",
-      "subtopic": "Delimitation row: Delhi Police register two FIRs over defacement of Kanimozhi, A. Raja’s homes; two arrested",
-      "genre": "unexplained_obstacles",
-      "style": "politics",
-      "posted_at": "2026-12-03T12:15:33.768400+00:00"
-    },
     {
       "system": "shani_influence",
       "subtopic": "Street vendors account for only 20% of footpath encroachers identified in Bengaluru, says Krishna Byre Gowda",
@@ -140,6 +133,13 @@
       "genre": "court_cases",
       "style": "land",
       "posted_at": "2026-12-05T00:46:55.841666+00:00"
+    },
+    {
+      "system": "deva_prashna",
+      "subtopic": "Government ENT Hospital at Koti performs India’s first NEXA cochlear implant on two-year-old girl",
+      "genre": "unexplained_obstacles",
+      "style": "politics",
+      "posted_at": "2026-12-05T01:48:22.404386+00:00"
     }
   ]
 }
