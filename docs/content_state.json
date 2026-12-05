@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-05T04:08:52.757788+00:00",
+  "last_posted_at": "2026-12-05T05:18:43.572528+00:00",
   "recent": [
-    {
-      "system": "mars_symbolism",
-      "subtopic": "Bengaluru: Woman duped of ₹72,270 in fake Ramzan charity and GST scam",
-      "genre": "court_cases",
-      "style": "finance",
-      "posted_at": "2026-12-03T15:51:19.504460+00:00"
-    },
     {
       "system": "chandra_manas",
       "subtopic": "TVS family partition dispute: Madras high court suggests mediation by ex-judge",
@@ -140,6 +133,13 @@
       "genre": "marriage_delay",
       "style": "health",
       "posted_at": "2026-12-05T04:08:52.757788+00:00"
+    },
+    {
+      "system": "shani_influence",
+      "subtopic": "Farmers’ groups protest for swift drought relief near Suvarna Soudha in Belagavi",
+      "genre": "financial_loss",
+      "style": "public_unrest",
+      "posted_at": "2026-12-05T05:18:43.572528+00:00"
     }
   ]
 }
