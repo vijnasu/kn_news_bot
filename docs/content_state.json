@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-05T16:07:31.311503+00:00",
+  "last_posted_at": "2026-12-05T17:18:18.459906+00:00",
   "recent": [
-    {
-      "system": "kala_dosha",
-      "subtopic": "No commercial vessels should be a battlefield: In a first, Indian seafarer addresses UNSC, flags security threats",
-      "genre": "unexplained_obstacles",
-      "style": "fear",
-      "posted_at": "2026-12-04T10:34:31.526245+00:00"
-    },
     {
       "system": "collective_karma",
       "subtopic": "Ethanol blending controversy: Karnataka to bring in SoP for random testing at periodic intervals, seek third-party check of samples",
@@ -140,6 +133,13 @@
       "genre": "sudden_health_fear",
       "style": "politics",
       "posted_at": "2026-12-05T16:07:31.311503+00:00"
+    },
+    {
+      "system": "deva_prashna",
+      "subtopic": "Manotsava opens with discussions on diverse mental health themes",
+      "genre": "court_cases",
+      "style": "health",
+      "posted_at": "2026-12-05T17:18:18.459906+00:00"
     }
   ]
 }
