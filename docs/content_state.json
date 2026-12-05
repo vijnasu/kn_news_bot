@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-05T12:22:59.623373+00:00",
+  "last_posted_at": "2026-12-05T13:48:27.550990+00:00",
   "recent": [
-    {
-      "system": "shani_influence",
-      "subtopic": "Lok Adalat settles nearly 79 lakh cases, resolves disputes worth ₹3,017 crore",
-      "genre": "business_blockage",
-      "style": "politics",
-      "posted_at": "2026-12-04T07:20:54.852070+00:00"
-    },
     {
       "system": "deva_prashna",
       "subtopic": "RBI MPC Meeting highlights: Economy demonstrates resilience amid global uncertainty: RBI Governor",
@@ -140,6 +133,13 @@
       "genre": "political_business_enemies",
       "style": "politics",
       "posted_at": "2026-12-05T12:22:59.623373+00:00"
+    },
+    {
+      "system": "collective_karma",
+      "subtopic": "SHGs being supported to empower rural women, Sharanprakash Patil",
+      "genre": "career_instability",
+      "style": "politics",
+      "posted_at": "2026-12-05T13:48:27.550990+00:00"
     }
   ]
 }
