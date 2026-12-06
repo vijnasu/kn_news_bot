@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-06T04:34:18.330301+00:00",
+  "last_posted_at": "2026-12-06T05:34:52.703519+00:00",
   "recent": [
-    {
-      "system": "collective_karma",
-      "subtopic": "Murder at wedding: Case transferred to CID; MLA moves court for interim bail",
-      "genre": "financial_loss",
-      "style": "politics",
-      "posted_at": "2026-12-04T16:48:25.207982+00:00"
-    },
     {
       "system": "shani_influence",
       "subtopic": "TN should remove land-use restrictions to achieve higher growth, says Montek Singh Ahluwalia",
@@ -140,6 +133,13 @@
       "genre": "financial_loss",
       "style": "politics",
       "posted_at": "2026-12-06T04:34:18.330301+00:00"
+    },
+    {
+      "system": "kala_dosha",
+      "subtopic": "FIR against Jayanagar MLA over alleged sexual harassment",
+      "genre": "political_business_enemies",
+      "style": "politics",
+      "posted_at": "2026-12-06T05:34:52.703519+00:00"
     }
   ]
 }
