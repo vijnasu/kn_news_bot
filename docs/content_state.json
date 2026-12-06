@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-06T08:09:26.738771+00:00",
+  "last_posted_at": "2026-12-06T09:18:24.173108+00:00",
   "recent": [
-    {
-      "system": "rahu_ketu",
-      "subtopic": "DMK MLA Vasantham Karthikeyan arrested at Chennai airport for threatening woman officer",
-      "genre": "family_disturbance",
-      "style": "politics",
-      "posted_at": "2026-12-05T02:48:32.142833+00:00"
-    },
     {
       "system": "chandra_manas",
       "subtopic": "IIT-Madras BTech student dies by suicide, first such case on campus in 3 years",
@@ -140,6 +133,13 @@
       "genre": "career_instability",
       "style": "business",
       "posted_at": "2026-12-06T08:09:26.738771+00:00"
+    },
+    {
+      "system": "deva_prashna",
+      "subtopic": "PM-Ujjwala empowered women by facilitating transition to cleaner fuels: Petroleum Minister",
+      "genre": "repeated_failures",
+      "style": "politics",
+      "posted_at": "2026-12-06T09:18:24.173108+00:00"
     }
   ]
 }
