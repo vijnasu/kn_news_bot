@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-06T11:48:22.068629+00:00",
+  "last_posted_at": "2026-12-06T13:18:09.134468+00:00",
   "recent": [
-    {
-      "system": "deva_prashna",
-      "subtopic": "Tech advances making drug detection harder: Karnataka Minister",
-      "genre": "sudden_health_fear",
-      "style": "politics",
-      "posted_at": "2026-12-05T06:28:42.871825+00:00"
-    },
     {
       "system": "graha_drishti",
       "subtopic": "RBI hikes repo rate by 50 bps to 6%: What it means for your loans, EMIs and savings | Explained",
@@ -140,6 +133,13 @@
       "genre": "political_business_enemies",
       "style": "politics",
       "posted_at": "2026-12-06T11:48:22.068629+00:00"
+    },
+    {
+      "system": "chandra_manas",
+      "subtopic": "Karnataka Govt. appoints retired IPS officer Ravikanthe Gowda as administrator of Rajya Vokkaligara Sangha",
+      "genre": "financial_loss",
+      "style": "career",
+      "posted_at": "2026-12-06T13:18:09.134468+00:00"
     }
   ]
 }
