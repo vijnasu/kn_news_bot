@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-06T15:33:56.931982+00:00",
+  "last_posted_at": "2026-12-06T16:48:14.491750+00:00",
   "recent": [
-    {
-      "system": "shani_influence",
-      "subtopic": "Government identifies land parcel for additional MPs' accommodation amid proposed Lok Sabha expansion",
-      "genre": "unexplained_obstacles",
-      "style": "politics",
-      "posted_at": "2026-12-05T10:07:21.916589+00:00"
-    },
     {
       "system": "rahu_ketu",
       "subtopic": "Passage of women’s reservation Bill historic decision: Rajnath Singh",
@@ -140,6 +133,13 @@
       "genre": "unexplained_obstacles",
       "style": "politics",
       "posted_at": "2026-12-06T15:33:56.931982+00:00"
+    },
+    {
+      "system": "kala_dosha",
+      "subtopic": "Five students hospitalised after consuming syrup in Kollegal",
+      "genre": "family_disturbance",
+      "style": "health",
+      "posted_at": "2026-12-06T16:48:14.491750+00:00"
     }
   ]
 }
