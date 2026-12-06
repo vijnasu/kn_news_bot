@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-06T09:18:24.173108+00:00",
+  "last_posted_at": "2026-12-06T10:18:40.066874+00:00",
   "recent": [
-    {
-      "system": "chandra_manas",
-      "subtopic": "IIT-Madras BTech student dies by suicide, first such case on campus in 3 years",
-      "genre": "marriage_delay",
-      "style": "health",
-      "posted_at": "2026-12-05T04:08:52.757788+00:00"
-    },
     {
       "system": "shani_influence",
       "subtopic": "Farmers’ groups protest for swift drought relief near Suvarna Soudha in Belagavi",
@@ -140,6 +133,13 @@
       "genre": "repeated_failures",
       "style": "politics",
       "posted_at": "2026-12-06T09:18:24.173108+00:00"
+    },
+    {
+      "system": "graha_drishti",
+      "subtopic": "Bank of America's former India CEO Kaku Nakhate dies",
+      "genre": "unexplained_obstacles",
+      "style": "business",
+      "posted_at": "2026-12-06T10:18:40.066874+00:00"
     }
   ]
 }
