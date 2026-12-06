@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-06T00:49:34.946991+00:00",
+  "last_posted_at": "2026-12-06T02:11:27.127274+00:00",
   "recent": [
-    {
-      "system": "shani_influence",
-      "subtopic": "Siddaramaiah becomes star attraction in Assembly; CM sits with him and holds cordial discussion",
-      "genre": "negative_energy",
-      "style": "politics",
-      "posted_at": "2026-12-04T13:08:12.260333+00:00"
-    },
     {
       "system": "chandra_manas",
       "subtopic": "Yadgir ZP to prioritise drinking water crisis, agrarian distress and health infrastructure: CEO Jubin Mohaptra",
@@ -140,6 +133,13 @@
       "genre": "unexplained_obstacles",
       "style": "business",
       "posted_at": "2026-12-06T00:49:34.946991+00:00"
+    },
+    {
+      "system": "shani_influence",
+      "subtopic": "News In Frames: A bitter season for walnut growers",
+      "genre": "family_disturbance",
+      "style": "business",
+      "posted_at": "2026-12-06T02:11:27.127274+00:00"
     }
   ]
 }
