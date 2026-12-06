@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-06T05:34:52.703519+00:00",
+  "last_posted_at": "2026-12-06T07:07:52.424594+00:00",
   "recent": [
-    {
-      "system": "shani_influence",
-      "subtopic": "TN should remove land-use restrictions to achieve higher growth, says Montek Singh Ahluwalia",
-      "genre": "court_cases",
-      "style": "land",
-      "posted_at": "2026-12-05T00:46:55.841666+00:00"
-    },
     {
       "system": "deva_prashna",
       "subtopic": "Government ENT Hospital at Koti performs India’s first NEXA cochlear implant on two-year-old girl",
@@ -140,6 +133,13 @@
       "genre": "political_business_enemies",
       "style": "politics",
       "posted_at": "2026-12-06T05:34:52.703519+00:00"
+    },
+    {
+      "system": "mars_symbolism",
+      "subtopic": "Drought hits areca growers in Karnataka, water costs soar",
+      "genre": "marriage_delay",
+      "style": "scandal",
+      "posted_at": "2026-12-06T07:07:52.424594+00:00"
     }
   ]
 }
