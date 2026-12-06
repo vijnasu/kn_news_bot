@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-06T13:18:09.134468+00:00",
+  "last_posted_at": "2026-12-06T14:18:35.875539+00:00",
   "recent": [
-    {
-      "system": "graha_drishti",
-      "subtopic": "RBI hikes repo rate by 50 bps to 6%: What it means for your loans, EMIs and savings | Explained",
-      "genre": "career_instability",
-      "style": "finance",
-      "posted_at": "2026-12-05T07:34:31.753346+00:00"
-    },
     {
       "system": "mars_symbolism",
       "subtopic": "Prime Minister’s visit to Thirupparankundram is politically motivated, alleges CPI(M)",
@@ -140,6 +133,13 @@
       "genre": "financial_loss",
       "style": "career",
       "posted_at": "2026-12-06T13:18:09.134468+00:00"
+    },
+    {
+      "system": "shani_influence",
+      "subtopic": "Pune police launch search for Karnataka BJP MLA Prabhu Chavan in Bidar murder case",
+      "genre": "career_instability",
+      "style": "politics",
+      "posted_at": "2026-12-06T14:18:35.875539+00:00"
     }
   ]
 }
