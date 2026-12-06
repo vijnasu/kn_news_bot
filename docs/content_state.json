@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-06T14:18:35.875539+00:00",
+  "last_posted_at": "2026-12-06T15:33:56.931982+00:00",
   "recent": [
-    {
-      "system": "mars_symbolism",
-      "subtopic": "Prime Minister’s visit to Thirupparankundram is politically motivated, alleges CPI(M)",
-      "genre": "marriage_delay",
-      "style": "politics",
-      "posted_at": "2026-12-05T08:48:29.936937+00:00"
-    },
     {
       "system": "shani_influence",
       "subtopic": "Government identifies land parcel for additional MPs' accommodation amid proposed Lok Sabha expansion",
@@ -140,6 +133,13 @@
       "genre": "career_instability",
       "style": "politics",
       "posted_at": "2026-12-06T14:18:35.875539+00:00"
+    },
+    {
+      "system": "graha_drishti",
+      "subtopic": "1.39 lakh drought-hit Yadgir farmers get ₹69.53 crore input subsidy",
+      "genre": "unexplained_obstacles",
+      "style": "politics",
+      "posted_at": "2026-12-06T15:33:56.931982+00:00"
     }
   ]
 }
