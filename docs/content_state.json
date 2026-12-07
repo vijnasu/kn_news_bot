@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-07T15:34:30.317986+00:00",
+  "last_posted_at": "2026-12-07T17:07:15.446126+00:00",
   "recent": [
-    {
-      "system": "deva_prashna",
-      "subtopic": "PM-Ujjwala empowered women by facilitating transition to cleaner fuels: Petroleum Minister",
-      "genre": "repeated_failures",
-      "style": "politics",
-      "posted_at": "2026-12-06T09:18:24.173108+00:00"
-    },
     {
       "system": "graha_drishti",
       "subtopic": "Bank of America's former India CEO Kaku Nakhate dies",
@@ -140,6 +133,13 @@
       "genre": "negative_energy",
       "style": "scandal",
       "posted_at": "2026-12-07T15:34:30.317986+00:00"
+    },
+    {
+      "system": "shani_influence",
+      "subtopic": "Fortis Healthcare to buy 99.2% of Gleneagles Healthcare India for ₹2,182 crore",
+      "genre": "career_instability",
+      "style": "business",
+      "posted_at": "2026-12-07T17:07:15.446126+00:00"
     }
   ]
 }
