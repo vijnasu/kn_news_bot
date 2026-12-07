@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-07T08:26:56.479514+00:00",
+  "last_posted_at": "2026-12-07T09:36:32.185895+00:00",
   "recent": [
-    {
-      "system": "shani_influence",
-      "subtopic": "News In Frames: A bitter season for walnut growers",
-      "genre": "family_disturbance",
-      "style": "business",
-      "posted_at": "2026-12-06T02:11:27.127274+00:00"
-    },
     {
       "system": "graha_drishti",
       "subtopic": "After overnight search, man-eater tiger that went missing spotted inside Vandalur rescue centre",
@@ -140,6 +133,13 @@
       "genre": "sudden_health_fear",
       "style": "finance",
       "posted_at": "2026-12-07T08:26:56.479514+00:00"
+    },
+    {
+      "system": "graha_drishti",
+      "subtopic": "UP CM Adityanath claims he is cleaning up State’s scam ridden 'Munna Bhai' recruitment process",
+      "genre": "business_blockage",
+      "style": "politics",
+      "posted_at": "2026-12-07T09:36:32.185895+00:00"
     }
   ]
 }
