@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-07T02:11:45.311121+00:00",
+  "last_posted_at": "2026-12-07T03:24:50.325525+00:00",
   "recent": [
-    {
-      "system": "collective_karma",
-      "subtopic": "SHGs being supported to empower rural women, Sharanprakash Patil",
-      "genre": "career_instability",
-      "style": "politics",
-      "posted_at": "2026-12-05T13:48:27.550990+00:00"
-    },
     {
       "system": "shani_influence",
       "subtopic": "Preserve family bonds and traditional values, says HDK; 13 achievers honoured with Avva awards in Hubballi",
@@ -140,6 +133,13 @@
       "genre": "negative_energy",
       "style": "business",
       "posted_at": "2026-12-07T02:11:45.311121+00:00"
+    },
+    {
+      "system": "rahu_ketu",
+      "subtopic": "Beyond Naxalism: winning the peace",
+      "genre": "career_instability",
+      "style": "business",
+      "posted_at": "2026-12-07T03:24:50.325525+00:00"
     }
   ]
 }
