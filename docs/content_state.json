@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-07T04:48:33.290866+00:00",
+  "last_posted_at": "2026-12-07T06:18:38.178073+00:00",
   "recent": [
-    {
-      "system": "chandra_manas",
-      "subtopic": "Jayalalithaa’s death anniversary exposes AIADMK fault lines, Velumani takes veiled swipe at EPS",
-      "genre": "sudden_health_fear",
-      "style": "politics",
-      "posted_at": "2026-12-05T16:07:31.311503+00:00"
-    },
     {
       "system": "deva_prashna",
       "subtopic": "Manotsava opens with discussions on diverse mental health themes",
@@ -140,6 +133,13 @@
       "genre": "business_blockage",
       "style": "politics",
       "posted_at": "2026-12-07T04:48:33.290866+00:00"
+    },
+    {
+      "system": "deva_prashna",
+      "subtopic": "Congress accuses BJP of double standards over allegations against MLA Prabhu Chavan’s son in murder of former gram panchayat president Deepak Patil",
+      "genre": "financial_loss",
+      "style": "politics",
+      "posted_at": "2026-12-07T06:18:38.178073+00:00"
     }
   ]
 }
