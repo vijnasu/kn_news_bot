@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-06T16:48:14.491750+00:00",
+  "last_posted_at": "2026-12-07T00:49:59.164264+00:00",
   "recent": [
-    {
-      "system": "rahu_ketu",
-      "subtopic": "Passage of women’s reservation Bill historic decision: Rajnath Singh",
-      "genre": "negative_energy",
-      "style": "politics",
-      "posted_at": "2026-12-05T11:18:14.919145+00:00"
-    },
     {
       "system": "deva_prashna",
       "subtopic": "Former MLA Muthukumar arrested in five school recognition fraud cases",
@@ -140,6 +133,13 @@
       "genre": "family_disturbance",
       "style": "health",
       "posted_at": "2026-12-06T16:48:14.491750+00:00"
+    },
+    {
+      "system": "deva_prashna",
+      "subtopic": "PM Modi praises DMK, vows lasting solution for deepam dispute",
+      "genre": "political_business_enemies",
+      "style": "politics",
+      "posted_at": "2026-12-07T00:49:59.164264+00:00"
     }
   ]
 }
