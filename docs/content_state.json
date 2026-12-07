@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-07T03:24:50.325525+00:00",
+  "last_posted_at": "2026-12-07T04:48:33.290866+00:00",
   "recent": [
-    {
-      "system": "shani_influence",
-      "subtopic": "Preserve family bonds and traditional values, says HDK; 13 achievers honoured with Avva awards in Hubballi",
-      "genre": "business_blockage",
-      "style": "politics",
-      "posted_at": "2026-12-05T14:48:39.072962+00:00"
-    },
     {
       "system": "chandra_manas",
       "subtopic": "Jayalalithaa’s death anniversary exposes AIADMK fault lines, Velumani takes veiled swipe at EPS",
@@ -140,6 +133,13 @@
       "genre": "career_instability",
       "style": "business",
       "posted_at": "2026-12-07T03:24:50.325525+00:00"
+    },
+    {
+      "system": "kala_dosha",
+      "subtopic": "Mano Thangaraj says ideology larger than party after being sacked from DMK",
+      "genre": "business_blockage",
+      "style": "politics",
+      "posted_at": "2026-12-07T04:48:33.290866+00:00"
     }
   ]
 }
