@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-07T14:21:06.659316+00:00",
+  "last_posted_at": "2026-12-07T15:34:30.317986+00:00",
   "recent": [
-    {
-      "system": "rahu_ketu",
-      "subtopic": "Centre must provide affordable working capital to small businesses: Congress",
-      "genre": "career_instability",
-      "style": "business",
-      "posted_at": "2026-12-06T08:09:26.738771+00:00"
-    },
     {
       "system": "deva_prashna",
       "subtopic": "PM-Ujjwala empowered women by facilitating transition to cleaner fuels: Petroleum Minister",
@@ -140,6 +133,13 @@
       "genre": "financial_loss",
       "style": "business",
       "posted_at": "2026-12-07T14:21:06.659316+00:00"
+    },
+    {
+      "system": "chandra_manas",
+      "subtopic": "Despite skyrocketing prices, Kadalekayi Parishe draws big crowds",
+      "genre": "negative_energy",
+      "style": "scandal",
+      "posted_at": "2026-12-07T15:34:30.317986+00:00"
     }
   ]
 }
