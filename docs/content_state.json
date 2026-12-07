@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-07T10:48:25.984794+00:00",
+  "last_posted_at": "2026-12-07T12:11:18.358965+00:00",
   "recent": [
-    {
-      "system": "collective_karma",
-      "subtopic": "Politics is not management, Rahul Gandhi counters criticism after BJP scores in delimitation vote",
-      "genre": "financial_loss",
-      "style": "politics",
-      "posted_at": "2026-12-06T04:34:18.330301+00:00"
-    },
     {
       "system": "kala_dosha",
       "subtopic": "FIR against Jayanagar MLA over alleged sexual harassment",
@@ -140,6 +133,13 @@
       "genre": "repeated_failures",
       "style": "politics",
       "posted_at": "2026-12-07T10:48:25.984794+00:00"
+    },
+    {
+      "system": "mars_symbolism",
+      "subtopic": "Morning session of Karnataka Assembly washed out amid furore over alleged sexual harassment case involving BJP MLA",
+      "genre": "political_business_enemies",
+      "style": "politics",
+      "posted_at": "2026-12-07T12:11:18.358965+00:00"
     }
   ]
 }
