@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-07T09:36:32.185895+00:00",
+  "last_posted_at": "2026-12-07T10:48:25.984794+00:00",
   "recent": [
-    {
-      "system": "graha_drishti",
-      "subtopic": "After overnight search, man-eater tiger that went missing spotted inside Vandalur rescue centre",
-      "genre": "repeated_failures",
-      "style": "business",
-      "posted_at": "2026-12-06T03:21:52.078294+00:00"
-    },
     {
       "system": "collective_karma",
       "subtopic": "Politics is not management, Rahul Gandhi counters criticism after BJP scores in delimitation vote",
@@ -140,6 +133,13 @@
       "genre": "business_blockage",
       "style": "politics",
       "posted_at": "2026-12-07T09:36:32.185895+00:00"
+    },
+    {
+      "system": "deva_prashna",
+      "subtopic": "Education Minister links delay in supply of shoes to school children in Karnataka to West Asia conflict",
+      "genre": "repeated_failures",
+      "style": "politics",
+      "posted_at": "2026-12-07T10:48:25.984794+00:00"
     }
   ]
 }
