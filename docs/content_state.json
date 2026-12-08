@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-08T11:48:10.311715+00:00",
+  "last_posted_at": "2026-12-08T12:48:38.823507+00:00",
   "recent": [
-    {
-      "system": "deva_prashna",
-      "subtopic": "Congress accuses BJP of double standards over allegations against MLA Prabhu Chavan’s son in murder of former gram panchayat president Deepak Patil",
-      "genre": "financial_loss",
-      "style": "politics",
-      "posted_at": "2026-12-07T06:18:38.178073+00:00"
-    },
     {
       "system": "collective_karma",
       "subtopic": "Supreme Court sets aside Madras HC order to summon court witnesses in Dayanidhi Maran’s illegal telephone exchange case",
@@ -140,6 +133,13 @@
       "genre": "repeated_failures",
       "style": "business",
       "posted_at": "2026-12-08T11:48:10.311715+00:00"
+    },
+    {
+      "system": "chandra_manas",
+      "subtopic": "India-US trade deal likely to be concluded in coming days: Goyal",
+      "genre": "family_disturbance",
+      "style": "politics",
+      "posted_at": "2026-12-08T12:48:38.823507+00:00"
     }
   ]
 }
