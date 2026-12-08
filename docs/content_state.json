@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-08T10:34:40.919990+00:00",
+  "last_posted_at": "2026-12-08T11:48:10.311715+00:00",
   "recent": [
-    {
-      "system": "kala_dosha",
-      "subtopic": "Mano Thangaraj says ideology larger than party after being sacked from DMK",
-      "genre": "business_blockage",
-      "style": "politics",
-      "posted_at": "2026-12-07T04:48:33.290866+00:00"
-    },
     {
       "system": "deva_prashna",
       "subtopic": "Congress accuses BJP of double standards over allegations against MLA Prabhu Chavan’s son in murder of former gram panchayat president Deepak Patil",
@@ -140,6 +133,13 @@
       "genre": "career_instability",
       "style": "politics",
       "posted_at": "2026-12-08T10:34:40.919990+00:00"
+    },
+    {
+      "system": "shani_influence",
+      "subtopic": "Inside Delhi’s ₹1,500-crore secret drug factory: how cartel hid MDMA inside metal pistons to smuggle it to NZ",
+      "genre": "repeated_failures",
+      "style": "business",
+      "posted_at": "2026-12-08T11:48:10.311715+00:00"
     }
   ]
 }
