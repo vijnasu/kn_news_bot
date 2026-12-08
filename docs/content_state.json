@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-08T04:20:24.972440+00:00",
+  "last_posted_at": "2026-12-08T05:34:43.372679+00:00",
   "recent": [
-    {
-      "system": "graha_drishti",
-      "subtopic": "1.39 lakh drought-hit Yadgir farmers get ₹69.53 crore input subsidy",
-      "genre": "unexplained_obstacles",
-      "style": "politics",
-      "posted_at": "2026-12-06T15:33:56.931982+00:00"
-    },
     {
       "system": "kala_dosha",
       "subtopic": "Five students hospitalised after consuming syrup in Kollegal",
@@ -140,6 +133,13 @@
       "genre": "court_cases",
       "style": "business",
       "posted_at": "2026-12-08T04:20:24.972440+00:00"
+    },
+    {
+      "system": "deva_prashna",
+      "subtopic": "Suspended AAP MP Kang seeks Lok Sabha Speaker's intervention citing threats after voting for Delimitation Bill",
+      "genre": "political_business_enemies",
+      "style": "politics",
+      "posted_at": "2026-12-08T05:34:43.372679+00:00"
     }
   ]
 }
