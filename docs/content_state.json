@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-08T09:21:04.901326+00:00",
+  "last_posted_at": "2026-12-08T10:34:40.919990+00:00",
   "recent": [
-    {
-      "system": "rahu_ketu",
-      "subtopic": "Beyond Naxalism: winning the peace",
-      "genre": "career_instability",
-      "style": "business",
-      "posted_at": "2026-12-07T03:24:50.325525+00:00"
-    },
     {
       "system": "kala_dosha",
       "subtopic": "Mano Thangaraj says ideology larger than party after being sacked from DMK",
@@ -140,6 +133,13 @@
       "genre": "marriage_delay",
       "style": "strange_event",
       "posted_at": "2026-12-08T09:21:04.901326+00:00"
+    },
+    {
+      "system": "deva_prashna",
+      "subtopic": "Three BJP MLAs, three controversies, and a stormy session in Karnataka",
+      "genre": "career_instability",
+      "style": "politics",
+      "posted_at": "2026-12-08T10:34:40.919990+00:00"
     }
   ]
 }
