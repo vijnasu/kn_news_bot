@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-08T12:48:38.823507+00:00",
+  "last_posted_at": "2026-12-08T14:08:12.343058+00:00",
   "recent": [
-    {
-      "system": "collective_karma",
-      "subtopic": "Supreme Court sets aside Madras HC order to summon court witnesses in Dayanidhi Maran’s illegal telephone exchange case",
-      "genre": "negative_energy",
-      "style": "politics",
-      "posted_at": "2026-12-07T07:25:05.442143+00:00"
-    },
     {
       "system": "rahu_ketu",
       "subtopic": "The Hindu Property Expo draws over 2,000 prospective buyers over two days",
@@ -140,6 +133,13 @@
       "genre": "family_disturbance",
       "style": "politics",
       "posted_at": "2026-12-08T12:48:38.823507+00:00"
+    },
+    {
+      "system": "collective_karma",
+      "subtopic": "Supreme Court signals relief for uranium PSU’s proposed Aravalli mining project but rules out exemption for private firms",
+      "genre": "financial_loss",
+      "style": "business",
+      "posted_at": "2026-12-08T14:08:12.343058+00:00"
     }
   ]
 }
