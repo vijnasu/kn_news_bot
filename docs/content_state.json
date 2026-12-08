@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-08T00:45:45.487830+00:00",
+  "last_posted_at": "2026-12-08T01:48:28.085828+00:00",
   "recent": [
-    {
-      "system": "collective_karma",
-      "subtopic": "RTI activists demand arrest of MLA Prabhu Chavan in Deepak Patil murder case",
-      "genre": "political_business_enemies",
-      "style": "politics",
-      "posted_at": "2026-12-06T11:48:22.068629+00:00"
-    },
     {
       "system": "chandra_manas",
       "subtopic": "Karnataka Govt. appoints retired IPS officer Ravikanthe Gowda as administrator of Rajya Vokkaligara Sangha",
@@ -140,6 +133,13 @@
       "genre": "sudden_health_fear",
       "style": "marriage",
       "posted_at": "2026-12-08T00:45:45.487830+00:00"
+    },
+    {
+      "system": "collective_karma",
+      "subtopic": "Biomedical waste resurfaces at illegal Kundrathur dumpyard, residents fear health hazard",
+      "genre": "marriage_delay",
+      "style": "health",
+      "posted_at": "2026-12-08T01:48:28.085828+00:00"
     }
   ]
 }
