@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-08T14:08:12.343058+00:00",
+  "last_posted_at": "2026-12-08T15:19:19.688777+00:00",
   "recent": [
-    {
-      "system": "rahu_ketu",
-      "subtopic": "The Hindu Property Expo draws over 2,000 prospective buyers over two days",
-      "genre": "sudden_health_fear",
-      "style": "finance",
-      "posted_at": "2026-12-07T08:26:56.479514+00:00"
-    },
     {
       "system": "graha_drishti",
       "subtopic": "UP CM Adityanath claims he is cleaning up State’s scam ridden 'Munna Bhai' recruitment process",
@@ -140,6 +133,13 @@
       "genre": "financial_loss",
       "style": "business",
       "posted_at": "2026-12-08T14:08:12.343058+00:00"
+    },
+    {
+      "system": "rahu_ketu",
+      "subtopic": "Karnataka legislature Winter Session: Case against BJP MLA leads to heated exchange of words in Assembly again",
+      "genre": "court_cases",
+      "style": "politics",
+      "posted_at": "2026-12-08T15:19:19.688777+00:00"
     }
   ]
 }
