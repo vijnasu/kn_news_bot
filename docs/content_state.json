@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-07T17:07:15.446126+00:00",
+  "last_posted_at": "2026-12-08T00:45:45.487830+00:00",
   "recent": [
-    {
-      "system": "graha_drishti",
-      "subtopic": "Bank of America's former India CEO Kaku Nakhate dies",
-      "genre": "unexplained_obstacles",
-      "style": "business",
-      "posted_at": "2026-12-06T10:18:40.066874+00:00"
-    },
     {
       "system": "collective_karma",
       "subtopic": "RTI activists demand arrest of MLA Prabhu Chavan in Deepak Patil murder case",
@@ -140,6 +133,13 @@
       "genre": "career_instability",
       "style": "business",
       "posted_at": "2026-12-07T17:07:15.446126+00:00"
+    },
+    {
+      "system": "mars_symbolism",
+      "subtopic": "Man dies during altercation between two women in Chickballapur",
+      "genre": "sudden_health_fear",
+      "style": "marriage",
+      "posted_at": "2026-12-08T00:45:45.487830+00:00"
     }
   ]
 }
