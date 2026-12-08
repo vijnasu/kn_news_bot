@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-08T06:50:42.578480+00:00",
+  "last_posted_at": "2026-12-08T08:10:14.266422+00:00",
   "recent": [
-    {
-      "system": "deva_prashna",
-      "subtopic": "PM Modi praises DMK, vows lasting solution for deepam dispute",
-      "genre": "political_business_enemies",
-      "style": "politics",
-      "posted_at": "2026-12-07T00:49:59.164264+00:00"
-    },
     {
       "system": "shani_influence",
       "subtopic": "Never about women; only delimitation",
@@ -140,6 +133,13 @@
       "genre": "unexplained_obstacles",
       "style": "marriage",
       "posted_at": "2026-12-08T06:50:42.578480+00:00"
+    },
+    {
+      "system": "graha_drishti",
+      "subtopic": "Bill to regulate use of government premises, proposal on reversing anti-conversion Act in Karnataka likely to be brought before Congress Legislature Party",
+      "genre": "business_blockage",
+      "style": "politics",
+      "posted_at": "2026-12-08T08:10:14.266422+00:00"
     }
   ]
 }
