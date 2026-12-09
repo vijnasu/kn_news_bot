@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-09T08:29:26.971535+00:00",
+  "last_posted_at": "2026-12-09T09:39:03.269614+00:00",
   "recent": [
-    {
-      "system": "kala_dosha",
-      "subtopic": "Tiger scare returns in Chennai, 2nd sighting at same spot within 48 hours; schools, colleges shut across taluk",
-      "genre": "business_blockage",
-      "style": "fear",
-      "posted_at": "2026-12-08T03:09:30.998224+00:00"
-    },
     {
       "system": "chandra_manas",
       "subtopic": "The need for reform in anti-defection law | Explained",
@@ -140,6 +133,13 @@
       "genre": "court_cases",
       "style": "finance",
       "posted_at": "2026-12-09T08:29:26.971535+00:00"
+    },
+    {
+      "system": "rahu_ketu",
+      "subtopic": "India's cropped area, irrigation, women's land ownership rise in latest agriculture census: Government",
+      "genre": "family_disturbance",
+      "style": "politics",
+      "posted_at": "2026-12-09T09:39:03.269614+00:00"
     }
   ]
 }
