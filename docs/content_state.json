@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-09T09:39:03.269614+00:00",
+  "last_posted_at": "2026-12-09T10:48:37.474352+00:00",
   "recent": [
-    {
-      "system": "chandra_manas",
-      "subtopic": "The need for reform in anti-defection law | Explained",
-      "genre": "court_cases",
-      "style": "business",
-      "posted_at": "2026-12-08T04:20:24.972440+00:00"
-    },
     {
       "system": "deva_prashna",
       "subtopic": "Suspended AAP MP Kang seeks Lok Sabha Speaker's intervention citing threats after voting for Delimitation Bill",
@@ -140,6 +133,13 @@
       "genre": "family_disturbance",
       "style": "politics",
       "posted_at": "2026-12-09T09:39:03.269614+00:00"
+    },
+    {
+      "system": "kala_dosha",
+      "subtopic": "Revenues grow in Karnataka but fiscal pressure remains: Mid Term Review of Finance 2026-2027 report",
+      "genre": "sudden_health_fear",
+      "style": "finance",
+      "posted_at": "2026-12-09T10:48:37.474352+00:00"
     }
   ]
 }
