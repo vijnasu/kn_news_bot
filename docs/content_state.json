@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-09T05:09:31.731509+00:00",
+  "last_posted_at": "2026-12-09T06:15:44.027946+00:00",
   "recent": [
-    {
-      "system": "shani_influence",
-      "subtopic": "Fortis Healthcare to buy 99.2% of Gleneagles Healthcare India for ₹2,182 crore",
-      "genre": "career_instability",
-      "style": "business",
-      "posted_at": "2026-12-07T17:07:15.446126+00:00"
-    },
     {
       "system": "mars_symbolism",
       "subtopic": "Man dies during altercation between two women in Chickballapur",
@@ -140,6 +133,13 @@
       "genre": "political_business_enemies",
       "style": "politics",
       "posted_at": "2026-12-09T05:09:31.731509+00:00"
+    },
+    {
+      "system": "shani_influence",
+      "subtopic": "Wishes pour in as Sonia Gandhi turns 80",
+      "genre": "negative_energy",
+      "style": "politics",
+      "posted_at": "2026-12-09T06:15:44.027946+00:00"
     }
   ]
 }
