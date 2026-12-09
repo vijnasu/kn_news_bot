@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-09T12:51:26.337653+00:00",
+  "last_posted_at": "2026-12-09T14:24:00.321051+00:00",
   "recent": [
-    {
-      "system": "rahu_ketu",
-      "subtopic": "Actor Pavithra Gowda gets bail in Renukaswamy murder case to attend brother’s wedding",
-      "genre": "unexplained_obstacles",
-      "style": "marriage",
-      "posted_at": "2026-12-08T06:50:42.578480+00:00"
-    },
     {
       "system": "graha_drishti",
       "subtopic": "Bill to regulate use of government premises, proposal on reversing anti-conversion Act in Karnataka likely to be brought before Congress Legislature Party",
@@ -140,6 +133,13 @@
       "genre": "negative_energy",
       "style": "politics",
       "posted_at": "2026-12-09T12:51:26.337653+00:00"
+    },
+    {
+      "system": "shani_influence",
+      "subtopic": "Karnataka Legislature session: BJP members protest in Assembly seeking permission for debate on corruption and price rise",
+      "genre": "political_business_enemies",
+      "style": "business",
+      "posted_at": "2026-12-09T14:24:00.321051+00:00"
     }
   ]
 }
