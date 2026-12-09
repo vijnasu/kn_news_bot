@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-09T03:52:46.382761+00:00",
+  "last_posted_at": "2026-12-09T05:09:31.731509+00:00",
   "recent": [
-    {
-      "system": "chandra_manas",
-      "subtopic": "Despite skyrocketing prices, Kadalekayi Parishe draws big crowds",
-      "genre": "negative_energy",
-      "style": "scandal",
-      "posted_at": "2026-12-07T15:34:30.317986+00:00"
-    },
     {
       "system": "shani_influence",
       "subtopic": "Fortis Healthcare to buy 99.2% of Gleneagles Healthcare India for ₹2,182 crore",
@@ -140,6 +133,13 @@
       "genre": "family_disturbance",
       "style": "career",
       "posted_at": "2026-12-09T03:52:46.382761+00:00"
+    },
+    {
+      "system": "rahu_ketu",
+      "subtopic": "AIADMK demands TN assembly ratify delimitation bill",
+      "genre": "political_business_enemies",
+      "style": "politics",
+      "posted_at": "2026-12-09T05:09:31.731509+00:00"
     }
   ]
 }
