@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-09T06:15:44.027946+00:00",
+  "last_posted_at": "2026-12-09T07:23:54.617422+00:00",
   "recent": [
-    {
-      "system": "mars_symbolism",
-      "subtopic": "Man dies during altercation between two women in Chickballapur",
-      "genre": "sudden_health_fear",
-      "style": "marriage",
-      "posted_at": "2026-12-08T00:45:45.487830+00:00"
-    },
     {
       "system": "collective_karma",
       "subtopic": "Biomedical waste resurfaces at illegal Kundrathur dumpyard, residents fear health hazard",
@@ -140,6 +133,13 @@
       "genre": "negative_energy",
       "style": "politics",
       "posted_at": "2026-12-09T06:15:44.027946+00:00"
+    },
+    {
+      "system": "graha_drishti",
+      "subtopic": "Former Tamil Nadu minister and senior DMK leader V Mullaivendhan dies at 81",
+      "genre": "unexplained_obstacles",
+      "style": "politics",
+      "posted_at": "2026-12-09T07:23:54.617422+00:00"
     }
   ]
 }
