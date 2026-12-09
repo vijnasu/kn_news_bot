@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-09T15:49:02.735308+00:00",
+  "last_posted_at": "2026-12-09T17:19:58.619965+00:00",
   "recent": [
-    {
-      "system": "collective_karma",
-      "subtopic": "Karnataka plans She Marts with Akka Cafe inside to empower rural women",
-      "genre": "marriage_delay",
-      "style": "strange_event",
-      "posted_at": "2026-12-08T09:21:04.901326+00:00"
-    },
     {
       "system": "deva_prashna",
       "subtopic": "Three BJP MLAs, three controversies, and a stormy session in Karnataka",
@@ -140,6 +133,13 @@
       "genre": "career_instability",
       "style": "business",
       "posted_at": "2026-12-09T15:49:02.735308+00:00"
+    },
+    {
+      "system": "kala_dosha",
+      "subtopic": "After 15-year legal battle, Karnataka High Court clears land acquisition for ISRO’s Gaganyaan mission related projects in Devanahalli near Bengaluru",
+      "genre": "court_cases",
+      "style": "politics",
+      "posted_at": "2026-12-09T17:19:58.619965+00:00"
     }
   ]
 }
