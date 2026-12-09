@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-09T02:48:33.822461+00:00",
+  "last_posted_at": "2026-12-09T03:52:46.382761+00:00",
   "recent": [
-    {
-      "system": "rahu_ketu",
-      "subtopic": "Now, B. Nagendra accused of contract violation",
-      "genre": "financial_loss",
-      "style": "business",
-      "posted_at": "2026-12-07T14:21:06.659316+00:00"
-    },
     {
       "system": "chandra_manas",
       "subtopic": "Despite skyrocketing prices, Kadalekayi Parishe draws big crowds",
@@ -140,6 +133,13 @@
       "genre": "repeated_failures",
       "style": "politics",
       "posted_at": "2026-12-09T02:48:33.822461+00:00"
+    },
+    {
+      "system": "mars_symbolism",
+      "subtopic": "Tamil Nadu Guest Worker Deaths Underreported, Activists Say Data Lags",
+      "genre": "family_disturbance",
+      "style": "career",
+      "posted_at": "2026-12-09T03:52:46.382761+00:00"
     }
   ]
 }
