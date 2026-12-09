@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-08T16:34:37.563519+00:00",
+  "last_posted_at": "2026-12-09T00:47:46.195288+00:00",
   "recent": [
-    {
-      "system": "deva_prashna",
-      "subtopic": "Education Minister links delay in supply of shoes to school children in Karnataka to West Asia conflict",
-      "genre": "repeated_failures",
-      "style": "politics",
-      "posted_at": "2026-12-07T10:48:25.984794+00:00"
-    },
     {
       "system": "mars_symbolism",
       "subtopic": "Morning session of Karnataka Assembly washed out amid furore over alleged sexual harassment case involving BJP MLA",
@@ -140,6 +133,13 @@
       "genre": "sudden_health_fear",
       "style": "politics",
       "posted_at": "2026-12-08T16:34:37.563519+00:00"
+    },
+    {
+      "system": "shani_influence",
+      "subtopic": "Bidadi township project: Karnataka High Court expresses apprehension about ‘Bench hunting’ by State government; rejects consenting landowners’ intervention plea",
+      "genre": "career_instability",
+      "style": "politics",
+      "posted_at": "2026-12-09T00:47:46.195288+00:00"
     }
   ]
 }
