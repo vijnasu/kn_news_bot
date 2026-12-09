@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-09T07:23:54.617422+00:00",
+  "last_posted_at": "2026-12-09T08:29:26.971535+00:00",
   "recent": [
-    {
-      "system": "collective_karma",
-      "subtopic": "Biomedical waste resurfaces at illegal Kundrathur dumpyard, residents fear health hazard",
-      "genre": "marriage_delay",
-      "style": "health",
-      "posted_at": "2026-12-08T01:48:28.085828+00:00"
-    },
     {
       "system": "kala_dosha",
       "subtopic": "Tiger scare returns in Chennai, 2nd sighting at same spot within 48 hours; schools, colleges shut across taluk",
@@ -140,6 +133,13 @@
       "genre": "unexplained_obstacles",
       "style": "politics",
       "posted_at": "2026-12-09T07:23:54.617422+00:00"
+    },
+    {
+      "system": "mars_symbolism",
+      "subtopic": "₹375 crore crop insurance relief soon for farmers in drought-hit Kalaburagi district",
+      "genre": "court_cases",
+      "style": "finance",
+      "posted_at": "2026-12-09T08:29:26.971535+00:00"
     }
   ]
 }
