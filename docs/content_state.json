@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-10T02:13:48.655947+00:00",
+  "last_posted_at": "2026-12-10T03:27:12.349565+00:00",
   "recent": [
-    {
-      "system": "chandra_manas",
-      "subtopic": "India-US trade deal likely to be concluded in coming days: Goyal",
-      "genre": "family_disturbance",
-      "style": "politics",
-      "posted_at": "2026-12-08T12:48:38.823507+00:00"
-    },
     {
       "system": "collective_karma",
       "subtopic": "Supreme Court signals relief for uranium PSU’s proposed Aravalli mining project but rules out exemption for private firms",
@@ -140,6 +133,13 @@
       "genre": "sudden_health_fear",
       "style": "court",
       "posted_at": "2026-12-10T02:13:48.655947+00:00"
+    },
+    {
+      "system": "mars_symbolism",
+      "subtopic": "Pavan Kapoor: Who is India’s next Foreign Secretary?",
+      "genre": "unexplained_obstacles",
+      "style": "business",
+      "posted_at": "2026-12-10T03:27:12.349565+00:00"
     }
   ]
 }
