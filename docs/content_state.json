@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-10T00:56:17.897732+00:00",
+  "last_posted_at": "2026-12-10T02:13:48.655947+00:00",
   "recent": [
-    {
-      "system": "shani_influence",
-      "subtopic": "Inside Delhi’s ₹1,500-crore secret drug factory: how cartel hid MDMA inside metal pistons to smuggle it to NZ",
-      "genre": "repeated_failures",
-      "style": "business",
-      "posted_at": "2026-12-08T11:48:10.311715+00:00"
-    },
     {
       "system": "chandra_manas",
       "subtopic": "India-US trade deal likely to be concluded in coming days: Goyal",
@@ -140,6 +133,13 @@
       "genre": "family_disturbance",
       "style": "politics",
       "posted_at": "2026-12-10T00:56:17.897732+00:00"
+    },
+    {
+      "system": "graha_drishti",
+      "subtopic": "SC judge says custodial violence, encounter killings are anti-national",
+      "genre": "sudden_health_fear",
+      "style": "court",
+      "posted_at": "2026-12-10T02:13:48.655947+00:00"
     }
   ]
 }
