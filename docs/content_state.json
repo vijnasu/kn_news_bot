@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-10T11:49:02.443063+00:00",
+  "last_posted_at": "2026-12-10T12:54:01.633746+00:00",
   "recent": [
-    {
-      "system": "rahu_ketu",
-      "subtopic": "AIADMK demands TN assembly ratify delimitation bill",
-      "genre": "political_business_enemies",
-      "style": "politics",
-      "posted_at": "2026-12-09T05:09:31.731509+00:00"
-    },
     {
       "system": "shani_influence",
       "subtopic": "Wishes pour in as Sonia Gandhi turns 80",
@@ -140,6 +133,13 @@
       "genre": "family_disturbance",
       "style": "business",
       "posted_at": "2026-12-10T11:49:02.443063+00:00"
+    },
+    {
+      "system": "shani_influence",
+      "subtopic": "₹133 crore lost to cyber scammers who used fake govt apps to steal bank credentials; 49 arrested",
+      "genre": "repeated_failures",
+      "style": "politics",
+      "posted_at": "2026-12-10T12:54:01.633746+00:00"
     }
   ]
 }
