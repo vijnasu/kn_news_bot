@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-10T07:25:27.364865+00:00",
+  "last_posted_at": "2026-12-10T08:30:02.382461+00:00",
   "recent": [
-    {
-      "system": "shani_influence",
-      "subtopic": "Bidadi township project: Karnataka High Court expresses apprehension about ‘Bench hunting’ by State government; rejects consenting landowners’ intervention plea",
-      "genre": "career_instability",
-      "style": "politics",
-      "posted_at": "2026-12-09T00:47:46.195288+00:00"
-    },
     {
       "system": "chandra_manas",
       "subtopic": "Centre working to ensure mine operated entirely by women, says Union Minister Kishan Reddy",
@@ -140,6 +133,13 @@
       "genre": "business_blockage",
       "style": "finance",
       "posted_at": "2026-12-10T07:25:27.364865+00:00"
+    },
+    {
+      "system": "chandra_manas",
+      "subtopic": "Hyderabad couple killed as car crashes into parked truck on NH in Kasaragod",
+      "genre": "political_business_enemies",
+      "style": "health",
+      "posted_at": "2026-12-10T08:30:02.382461+00:00"
     }
   ]
 }
