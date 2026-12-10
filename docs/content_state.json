@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-09T17:19:58.619965+00:00",
+  "last_posted_at": "2026-12-10T00:56:17.897732+00:00",
   "recent": [
-    {
-      "system": "deva_prashna",
-      "subtopic": "Three BJP MLAs, three controversies, and a stormy session in Karnataka",
-      "genre": "career_instability",
-      "style": "politics",
-      "posted_at": "2026-12-08T10:34:40.919990+00:00"
-    },
     {
       "system": "shani_influence",
       "subtopic": "Inside Delhi’s ₹1,500-crore secret drug factory: how cartel hid MDMA inside metal pistons to smuggle it to NZ",
@@ -140,6 +133,13 @@
       "genre": "court_cases",
       "style": "politics",
       "posted_at": "2026-12-09T17:19:58.619965+00:00"
+    },
+    {
+      "system": "deva_prashna",
+      "subtopic": "Bengal police anti-corruption branch arrest top KMC official over bribery allegations",
+      "genre": "family_disturbance",
+      "style": "politics",
+      "posted_at": "2026-12-10T00:56:17.897732+00:00"
     }
   ]
 }
