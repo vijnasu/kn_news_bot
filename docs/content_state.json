@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-10T08:30:02.382461+00:00",
+  "last_posted_at": "2026-12-10T09:39:04.995609+00:00",
   "recent": [
-    {
-      "system": "chandra_manas",
-      "subtopic": "Centre working to ensure mine operated entirely by women, says Union Minister Kishan Reddy",
-      "genre": "negative_energy",
-      "style": "politics",
-      "posted_at": "2026-12-09T01:48:25.463420+00:00"
-    },
     {
       "system": "deva_prashna",
       "subtopic": "Controversial laws: Karnataka govt. weighs changes amid possible backlash from BJP",
@@ -140,6 +133,13 @@
       "genre": "political_business_enemies",
       "style": "health",
       "posted_at": "2026-12-10T08:30:02.382461+00:00"
+    },
+    {
+      "system": "collective_karma",
+      "subtopic": "Karnataka State Data Centre glitch disrupts healthcare services in government hospitals",
+      "genre": "financial_loss",
+      "style": "politics",
+      "posted_at": "2026-12-10T09:39:04.995609+00:00"
     }
   ]
 }
