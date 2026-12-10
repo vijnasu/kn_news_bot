@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-10T16:21:56.282089+00:00",
+  "last_posted_at": "2026-12-10T17:22:25.086287+00:00",
   "recent": [
-    {
-      "system": "rahu_ketu",
-      "subtopic": "India's cropped area, irrigation, women's land ownership rise in latest agriculture census: Government",
-      "genre": "family_disturbance",
-      "style": "politics",
-      "posted_at": "2026-12-09T09:39:03.269614+00:00"
-    },
     {
       "system": "kala_dosha",
       "subtopic": "Revenues grow in Karnataka but fiscal pressure remains: Mid Term Review of Finance 2026-2027 report",
@@ -140,6 +133,13 @@
       "genre": "business_blockage",
       "style": "politics",
       "posted_at": "2026-12-10T16:21:56.282089+00:00"
+    },
+    {
+      "system": "deva_prashna",
+      "subtopic": "Three Bills passed by Karnataka Assembly amid protests by the BJP",
+      "genre": "court_cases",
+      "style": "politics",
+      "posted_at": "2026-12-10T17:22:25.086287+00:00"
     }
   ]
 }
