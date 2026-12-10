@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-10T10:48:47.654188+00:00",
+  "last_posted_at": "2026-12-10T11:49:02.443063+00:00",
   "recent": [
-    {
-      "system": "mars_symbolism",
-      "subtopic": "Tamil Nadu Guest Worker Deaths Underreported, Activists Say Data Lags",
-      "genre": "family_disturbance",
-      "style": "career",
-      "posted_at": "2026-12-09T03:52:46.382761+00:00"
-    },
     {
       "system": "rahu_ketu",
       "subtopic": "AIADMK demands TN assembly ratify delimitation bill",
@@ -140,6 +133,13 @@
       "genre": "marriage_delay",
       "style": "politics",
       "posted_at": "2026-12-10T10:48:47.654188+00:00"
+    },
+    {
+      "system": "kala_dosha",
+      "subtopic": "ED attaches ₹1,414 cr assets linked to businessman Valia in Yes Bank money laundering case",
+      "genre": "family_disturbance",
+      "style": "business",
+      "posted_at": "2026-12-10T11:49:02.443063+00:00"
     }
   ]
 }
