@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-10T09:39:04.995609+00:00",
+  "last_posted_at": "2026-12-10T10:48:47.654188+00:00",
   "recent": [
-    {
-      "system": "deva_prashna",
-      "subtopic": "Controversial laws: Karnataka govt. weighs changes amid possible backlash from BJP",
-      "genre": "repeated_failures",
-      "style": "politics",
-      "posted_at": "2026-12-09T02:48:33.822461+00:00"
-    },
     {
       "system": "mars_symbolism",
       "subtopic": "Tamil Nadu Guest Worker Deaths Underreported, Activists Say Data Lags",
@@ -140,6 +133,13 @@
       "genre": "financial_loss",
       "style": "politics",
       "posted_at": "2026-12-10T09:39:04.995609+00:00"
+    },
+    {
+      "system": "graha_drishti",
+      "subtopic": "Enough storage for drinking water needs of Bengaluru and other settlements in Cauvery basin till June-end: N. Cheluvarayaswamy",
+      "genre": "marriage_delay",
+      "style": "politics",
+      "posted_at": "2026-12-10T10:48:47.654188+00:00"
     }
   ]
 }
