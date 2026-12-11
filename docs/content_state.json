@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-11T07:10:07.910025+00:00",
+  "last_posted_at": "2026-12-11T08:11:59.102829+00:00",
   "recent": [
-    {
-      "system": "graha_drishti",
-      "subtopic": "SC judge says custodial violence, encounter killings are anti-national",
-      "genre": "sudden_health_fear",
-      "style": "court",
-      "posted_at": "2026-12-10T02:13:48.655947+00:00"
-    },
     {
       "system": "mars_symbolism",
       "subtopic": "Pavan Kapoor: Who is India’s next Foreign Secretary?",
@@ -140,6 +133,13 @@
       "genre": "repeated_failures",
       "style": "politics",
       "posted_at": "2026-12-11T07:10:07.910025+00:00"
+    },
+    {
+      "system": "rahu_ketu",
+      "subtopic": "DU professor arrested after wife found dead seven months into marriage",
+      "genre": "business_blockage",
+      "style": "marriage",
+      "posted_at": "2026-12-11T08:11:59.102829+00:00"
     }
   ]
 }
