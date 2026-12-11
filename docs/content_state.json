@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-11T12:52:16.621155+00:00",
+  "last_posted_at": "2026-12-11T14:10:05.882366+00:00",
   "recent": [
-    {
-      "system": "chandra_manas",
-      "subtopic": "Hyderabad couple killed as car crashes into parked truck on NH in Kasaragod",
-      "genre": "political_business_enemies",
-      "style": "health",
-      "posted_at": "2026-12-10T08:30:02.382461+00:00"
-    },
     {
       "system": "collective_karma",
       "subtopic": "Karnataka State Data Centre glitch disrupts healthcare services in government hospitals",
@@ -140,6 +133,13 @@
       "genre": "political_business_enemies",
       "style": "politics",
       "posted_at": "2026-12-11T12:52:16.621155+00:00"
+    },
+    {
+      "system": "rahu_ketu",
+      "subtopic": "Revoor flays Congress over repeal of Bills on anti-conversion, cattle protection and public property",
+      "genre": "marriage_delay",
+      "style": "politics",
+      "posted_at": "2026-12-11T14:10:05.882366+00:00"
     }
   ]
 }
