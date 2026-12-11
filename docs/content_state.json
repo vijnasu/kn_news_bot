@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-11T05:49:01.008409+00:00",
+  "last_posted_at": "2026-12-11T07:10:07.910025+00:00",
   "recent": [
-    {
-      "system": "deva_prashna",
-      "subtopic": "Bengal police anti-corruption branch arrest top KMC official over bribery allegations",
-      "genre": "family_disturbance",
-      "style": "politics",
-      "posted_at": "2026-12-10T00:56:17.897732+00:00"
-    },
     {
       "system": "graha_drishti",
       "subtopic": "SC judge says custodial violence, encounter killings are anti-national",
@@ -140,6 +133,13 @@
       "genre": "sudden_health_fear",
       "style": "politics",
       "posted_at": "2026-12-11T05:49:01.008409+00:00"
+    },
+    {
+      "system": "collective_karma",
+      "subtopic": "School recognition scam: Madras HC grants conditional bail to former DMK minister",
+      "genre": "repeated_failures",
+      "style": "politics",
+      "posted_at": "2026-12-11T07:10:07.910025+00:00"
     }
   ]
 }
