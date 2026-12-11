@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-11T11:48:49.690946+00:00",
+  "last_posted_at": "2026-12-11T12:52:16.621155+00:00",
   "recent": [
-    {
-      "system": "shani_influence",
-      "subtopic": "HC banks three-row parallel parking by lawyers on NSC Bose Road",
-      "genre": "business_blockage",
-      "style": "finance",
-      "posted_at": "2026-12-10T07:25:27.364865+00:00"
-    },
     {
       "system": "chandra_manas",
       "subtopic": "Hyderabad couple killed as car crashes into parked truck on NH in Kasaragod",
@@ -140,6 +133,13 @@
       "genre": "unexplained_obstacles",
       "style": "business",
       "posted_at": "2026-12-11T11:48:49.690946+00:00"
+    },
+    {
+      "system": "shani_influence",
+      "subtopic": "Yadgir MLA seeks financial aid for shepherd who lost 72 livestock",
+      "genre": "political_business_enemies",
+      "style": "politics",
+      "posted_at": "2026-12-11T12:52:16.621155+00:00"
     }
   ]
 }
