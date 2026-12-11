@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-11T02:13:26.405904+00:00",
+  "last_posted_at": "2026-12-11T03:27:06.993441+00:00",
   "recent": [
-    {
-      "system": "shani_influence",
-      "subtopic": "Karnataka Legislature session: BJP members protest in Assembly seeking permission for debate on corruption and price rise",
-      "genre": "political_business_enemies",
-      "style": "business",
-      "posted_at": "2026-12-09T14:24:00.321051+00:00"
-    },
     {
       "system": "collective_karma",
       "subtopic": "India should be a creator of technology: former ISRO director",
@@ -140,6 +133,13 @@
       "genre": "career_instability",
       "style": "politics",
       "posted_at": "2026-12-11T02:13:26.405904+00:00"
+    },
+    {
+      "system": "graha_drishti",
+      "subtopic": "Chennai water crisis: Hotels switch to banana leaves, finger bowls and monitored laundry loads as reservoir storage falls to 35%; Metrowater moves to alternate-day supply across 200 wards",
+      "genre": "family_disturbance",
+      "style": "scandal",
+      "posted_at": "2026-12-11T03:27:06.993441+00:00"
     }
   ]
 }
