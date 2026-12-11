@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-11T15:22:21.158390+00:00",
+  "last_posted_at": "2026-12-11T16:24:23.219539+00:00",
   "recent": [
-    {
-      "system": "graha_drishti",
-      "subtopic": "Enough storage for drinking water needs of Bengaluru and other settlements in Cauvery basin till June-end: N. Cheluvarayaswamy",
-      "genre": "marriage_delay",
-      "style": "politics",
-      "posted_at": "2026-12-10T10:48:47.654188+00:00"
-    },
     {
       "system": "kala_dosha",
       "subtopic": "ED attaches ₹1,414 cr assets linked to businessman Valia in Yes Bank money laundering case",
@@ -140,6 +133,13 @@
       "genre": "repeated_failures",
       "style": "politics",
       "posted_at": "2026-12-11T15:22:21.158390+00:00"
+    },
+    {
+      "system": "chandra_manas",
+      "subtopic": "Karnataka Rakshana Vedike to launch protest seeking priority for Kannadigas in private jobs",
+      "genre": "court_cases",
+      "style": "career",
+      "posted_at": "2026-12-11T16:24:23.219539+00:00"
     }
   ]
 }
