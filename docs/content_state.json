@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-11T04:39:48.883960+00:00",
+  "last_posted_at": "2026-12-11T05:49:01.008409+00:00",
   "recent": [
-    {
-      "system": "kala_dosha",
-      "subtopic": "After 15-year legal battle, Karnataka High Court clears land acquisition for ISRO’s Gaganyaan mission related projects in Devanahalli near Bengaluru",
-      "genre": "court_cases",
-      "style": "politics",
-      "posted_at": "2026-12-09T17:19:58.619965+00:00"
-    },
     {
       "system": "deva_prashna",
       "subtopic": "Bengal police anti-corruption branch arrest top KMC official over bribery allegations",
@@ -140,6 +133,13 @@
       "genre": "marriage_delay",
       "style": "politics",
       "posted_at": "2026-12-11T04:39:48.883960+00:00"
+    },
+    {
+      "system": "mars_symbolism",
+      "subtopic": "Bill to bring about transparency in functioning of universities in next session",
+      "genre": "sudden_health_fear",
+      "style": "politics",
+      "posted_at": "2026-12-11T05:49:01.008409+00:00"
     }
   ]
 }
