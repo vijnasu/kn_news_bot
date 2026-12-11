@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-11T10:48:28.793129+00:00",
+  "last_posted_at": "2026-12-11T11:48:49.690946+00:00",
   "recent": [
-    {
-      "system": "rahu_ketu",
-      "subtopic": "Aimed at RSS?: Bill to make registration mandatory for groups with over 100 members tabled in Karnataka Assembly",
-      "genre": "family_disturbance",
-      "style": "politics",
-      "posted_at": "2026-12-10T06:16:16.104868+00:00"
-    },
     {
       "system": "shani_influence",
       "subtopic": "HC banks three-row parallel parking by lawyers on NSC Bose Road",
@@ -140,6 +133,13 @@
       "genre": "career_instability",
       "style": "politics",
       "posted_at": "2026-12-11T10:48:28.793129+00:00"
+    },
+    {
+      "system": "deva_prashna",
+      "subtopic": "Chennai airport records 115 bird strikes including unverified reports this year against 105 in all of last year, stagnant water and waste near runway path draw birds, AAI sanctions Rs 29 crore drain",
+      "genre": "unexplained_obstacles",
+      "style": "business",
+      "posted_at": "2026-12-11T11:48:49.690946+00:00"
     }
   ]
 }
