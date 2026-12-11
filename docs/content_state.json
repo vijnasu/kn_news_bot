@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-11T14:10:05.882366+00:00",
+  "last_posted_at": "2026-12-11T15:22:21.158390+00:00",
   "recent": [
-    {
-      "system": "collective_karma",
-      "subtopic": "Karnataka State Data Centre glitch disrupts healthcare services in government hospitals",
-      "genre": "financial_loss",
-      "style": "politics",
-      "posted_at": "2026-12-10T09:39:04.995609+00:00"
-    },
     {
       "system": "graha_drishti",
       "subtopic": "Enough storage for drinking water needs of Bengaluru and other settlements in Cauvery basin till June-end: N. Cheluvarayaswamy",
@@ -140,6 +133,13 @@
       "genre": "marriage_delay",
       "style": "politics",
       "posted_at": "2026-12-11T14:10:05.882366+00:00"
+    },
+    {
+      "system": "mars_symbolism",
+      "subtopic": "State govt. lacks political will to develop Anjanadri Hill: Bommai",
+      "genre": "repeated_failures",
+      "style": "politics",
+      "posted_at": "2026-12-11T15:22:21.158390+00:00"
     }
   ]
 }
