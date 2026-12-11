@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-11T00:55:13.964984+00:00",
+  "last_posted_at": "2026-12-11T02:13:26.405904+00:00",
   "recent": [
-    {
-      "system": "graha_drishti",
-      "subtopic": "Two kumki elephants aid search for elusive Vandalur tiger; animal still within forest area, says Minister",
-      "genre": "negative_energy",
-      "style": "politics",
-      "posted_at": "2026-12-09T12:51:26.337653+00:00"
-    },
     {
       "system": "shani_influence",
       "subtopic": "Karnataka Legislature session: BJP members protest in Assembly seeking permission for debate on corruption and price rise",
@@ -140,6 +133,13 @@
       "genre": "political_business_enemies",
       "style": "business",
       "posted_at": "2026-12-11T00:55:13.964984+00:00"
+    },
+    {
+      "system": "chandra_manas",
+      "subtopic": "After passage of Bills in Karnataka Assembly, BJP and JD(S) begin night-long dharna in protest",
+      "genre": "career_instability",
+      "style": "politics",
+      "posted_at": "2026-12-11T02:13:26.405904+00:00"
     }
   ]
 }
