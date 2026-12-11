@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-11T03:27:06.993441+00:00",
+  "last_posted_at": "2026-12-11T04:39:48.883960+00:00",
   "recent": [
-    {
-      "system": "collective_karma",
-      "subtopic": "India should be a creator of technology: former ISRO director",
-      "genre": "career_instability",
-      "style": "business",
-      "posted_at": "2026-12-09T15:49:02.735308+00:00"
-    },
     {
       "system": "kala_dosha",
       "subtopic": "After 15-year legal battle, Karnataka High Court clears land acquisition for ISRO’s Gaganyaan mission related projects in Devanahalli near Bengaluru",
@@ -140,6 +133,13 @@
       "genre": "family_disturbance",
       "style": "scandal",
       "posted_at": "2026-12-11T03:27:06.993441+00:00"
+    },
+    {
+      "system": "deva_prashna",
+      "subtopic": "Protest at Freedom Park on December 27 against Centre’s inaction over reservation: Former MP Ugrappa",
+      "genre": "marriage_delay",
+      "style": "politics",
+      "posted_at": "2026-12-11T04:39:48.883960+00:00"
     }
   ]
 }
