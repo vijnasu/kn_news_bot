@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-12T06:54:13.579599+00:00",
+  "last_posted_at": "2026-12-12T08:11:04.606278+00:00",
   "recent": [
-    {
-      "system": "shani_influence",
-      "subtopic": "Karnataka legislature Winter Session: New pahani to include farmers’ photographs, complete land details",
-      "genre": "political_business_enemies",
-      "style": "business",
-      "posted_at": "2026-12-11T00:55:13.964984+00:00"
-    },
     {
       "system": "chandra_manas",
       "subtopic": "After passage of Bills in Karnataka Assembly, BJP and JD(S) begin night-long dharna in protest",
@@ -140,6 +133,13 @@
       "genre": "financial_loss",
       "style": "career",
       "posted_at": "2026-12-12T06:54:13.579599+00:00"
+    },
+    {
+      "system": "rahu_ketu",
+      "subtopic": "Four Bengaluru dental college students killed, one injured, as car collides with KSRTC bus near in Tumkuru",
+      "genre": "sudden_health_fear",
+      "style": "sudden_loss",
+      "posted_at": "2026-12-12T08:11:04.606278+00:00"
     }
   ]
 }
