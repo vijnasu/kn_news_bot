@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-12T14:20:28.074373+00:00",
+  "last_posted_at": "2026-12-12T15:34:32.185350+00:00",
   "recent": [
-    {
-      "system": "collective_karma",
-      "subtopic": "School recognition scam: Madras HC grants conditional bail to former DMK minister",
-      "genre": "repeated_failures",
-      "style": "politics",
-      "posted_at": "2026-12-11T07:10:07.910025+00:00"
-    },
     {
       "system": "rahu_ketu",
       "subtopic": "DU professor arrested after wife found dead seven months into marriage",
@@ -140,6 +133,13 @@
       "genre": "sudden_health_fear",
       "style": "scandal",
       "posted_at": "2026-12-12T14:20:28.074373+00:00"
+    },
+    {
+      "system": "graha_drishti",
+      "subtopic": "External Affairs Minister Jaishankar highlights potential of responsible AI at Canada-India hackathon",
+      "genre": "political_business_enemies",
+      "style": "politics",
+      "posted_at": "2026-12-12T15:34:32.185350+00:00"
     }
   ]
 }
