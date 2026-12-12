@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-12T13:20:13.111690+00:00",
+  "last_posted_at": "2026-12-12T14:20:28.074373+00:00",
   "recent": [
-    {
-      "system": "mars_symbolism",
-      "subtopic": "Bill to bring about transparency in functioning of universities in next session",
-      "genre": "sudden_health_fear",
-      "style": "politics",
-      "posted_at": "2026-12-11T05:49:01.008409+00:00"
-    },
     {
       "system": "collective_karma",
       "subtopic": "School recognition scam: Madras HC grants conditional bail to former DMK minister",
@@ -140,6 +133,13 @@
       "genre": "career_instability",
       "style": "politics",
       "posted_at": "2026-12-12T13:20:13.111690+00:00"
+    },
+    {
+      "system": "collective_karma",
+      "subtopic": "Agrarian distress deepens in Yadgir district as drought forces farmer to flatten two acres of standing chilli crop",
+      "genre": "sudden_health_fear",
+      "style": "scandal",
+      "posted_at": "2026-12-12T14:20:28.074373+00:00"
     }
   ]
 }
