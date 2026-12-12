@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-12T15:34:32.185350+00:00",
+  "last_posted_at": "2026-12-12T16:35:43.715786+00:00",
   "recent": [
-    {
-      "system": "rahu_ketu",
-      "subtopic": "DU professor arrested after wife found dead seven months into marriage",
-      "genre": "business_blockage",
-      "style": "marriage",
-      "posted_at": "2026-12-11T08:11:59.102829+00:00"
-    },
     {
       "system": "chandra_manas",
       "subtopic": "Chennai's Perambur to get a 14-storey, 400-bed multi-specialty hospital with cardiology, neurology, oncology and bone marrow transplant facilities as Tamil Nadu govt transfers 2.48 lakh sqft land",
@@ -140,6 +133,13 @@
       "genre": "political_business_enemies",
       "style": "politics",
       "posted_at": "2026-12-12T15:34:32.185350+00:00"
+    },
+    {
+      "system": "shani_influence",
+      "subtopic": "Two workers killed, three injured as centring bars collapse at Bengaluru college",
+      "genre": "negative_energy",
+      "style": "sudden_loss",
+      "posted_at": "2026-12-12T16:35:43.715786+00:00"
     }
   ]
 }
