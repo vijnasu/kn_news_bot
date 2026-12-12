@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-12T10:48:20.156165+00:00",
+  "last_posted_at": "2026-12-12T12:11:33.504429+00:00",
   "recent": [
-    {
-      "system": "graha_drishti",
-      "subtopic": "Chennai water crisis: Hotels switch to banana leaves, finger bowls and monitored laundry loads as reservoir storage falls to 35%; Metrowater moves to alternate-day supply across 200 wards",
-      "genre": "family_disturbance",
-      "style": "scandal",
-      "posted_at": "2026-12-11T03:27:06.993441+00:00"
-    },
     {
       "system": "deva_prashna",
       "subtopic": "Protest at Freedom Park on December 27 against Centre’s inaction over reservation: Former MP Ugrappa",
@@ -140,6 +133,13 @@
       "genre": "negative_energy",
       "style": "health",
       "posted_at": "2026-12-12T10:48:20.156165+00:00"
+    },
+    {
+      "system": "kala_dosha",
+      "subtopic": "Karnataka High Court stays government’s action of appointing retired IPS officer as Rajya Vokkaligara Sangha administrator",
+      "genre": "marriage_delay",
+      "style": "politics",
+      "posted_at": "2026-12-12T12:11:33.504429+00:00"
     }
   ]
 }
