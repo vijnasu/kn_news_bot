@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-12T12:11:33.504429+00:00",
+  "last_posted_at": "2026-12-12T13:20:13.111690+00:00",
   "recent": [
-    {
-      "system": "deva_prashna",
-      "subtopic": "Protest at Freedom Park on December 27 against Centre’s inaction over reservation: Former MP Ugrappa",
-      "genre": "marriage_delay",
-      "style": "politics",
-      "posted_at": "2026-12-11T04:39:48.883960+00:00"
-    },
     {
       "system": "mars_symbolism",
       "subtopic": "Bill to bring about transparency in functioning of universities in next session",
@@ -140,6 +133,13 @@
       "genre": "marriage_delay",
       "style": "politics",
       "posted_at": "2026-12-12T12:11:33.504429+00:00"
+    },
+    {
+      "system": "deva_prashna",
+      "subtopic": "President Murmu gives assent to Constitution (132nd Amendment) Bill",
+      "genre": "career_instability",
+      "style": "politics",
+      "posted_at": "2026-12-12T13:20:13.111690+00:00"
     }
   ]
 }
