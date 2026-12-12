@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-12T08:11:04.606278+00:00",
+  "last_posted_at": "2026-12-12T10:48:20.156165+00:00",
   "recent": [
-    {
-      "system": "chandra_manas",
-      "subtopic": "After passage of Bills in Karnataka Assembly, BJP and JD(S) begin night-long dharna in protest",
-      "genre": "career_instability",
-      "style": "politics",
-      "posted_at": "2026-12-11T02:13:26.405904+00:00"
-    },
     {
       "system": "graha_drishti",
       "subtopic": "Chennai water crisis: Hotels switch to banana leaves, finger bowls and monitored laundry loads as reservoir storage falls to 35%; Metrowater moves to alternate-day supply across 200 wards",
@@ -140,6 +133,13 @@
       "genre": "sudden_health_fear",
       "style": "sudden_loss",
       "posted_at": "2026-12-12T08:11:04.606278+00:00"
+    },
+    {
+      "system": "shani_influence",
+      "subtopic": "Trinamool leader Abhishek Banerjee’s convoy attacked at Joka",
+      "genre": "negative_energy",
+      "style": "health",
+      "posted_at": "2026-12-12T10:48:20.156165+00:00"
     }
   ]
 }
