@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-12T04:39:03.795322+00:00",
+  "last_posted_at": "2026-12-12T05:48:25.661970+00:00",
   "recent": [
-    {
-      "system": "rahu_ketu",
-      "subtopic": "Government moves to fill vacancies in urban local bodies",
-      "genre": "business_blockage",
-      "style": "politics",
-      "posted_at": "2026-12-10T16:21:56.282089+00:00"
-    },
     {
       "system": "deva_prashna",
       "subtopic": "Three Bills passed by Karnataka Assembly amid protests by the BJP",
@@ -140,6 +133,13 @@
       "genre": "career_instability",
       "style": "court",
       "posted_at": "2026-12-12T04:39:03.795322+00:00"
+    },
+    {
+      "system": "graha_drishti",
+      "subtopic": "T.N. forest department continues to track the tiger, says Minister | LIVE",
+      "genre": "business_blockage",
+      "style": "politics",
+      "posted_at": "2026-12-12T05:48:25.661970+00:00"
     }
   ]
 }
