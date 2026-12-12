@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-12T02:12:29.353984+00:00",
+  "last_posted_at": "2026-12-12T03:24:46.034029+00:00",
   "recent": [
-    {
-      "system": "collective_karma",
-      "subtopic": "Muslims to protest outside mosques on Friday against SC verdict on flag hoisting at dargah",
-      "genre": "financial_loss",
-      "style": "court",
-      "posted_at": "2026-12-10T14:09:52.173255+00:00"
-    },
     {
       "system": "graha_drishti",
       "subtopic": "Karnataka legislature Winter Session: A total of 1,789 cases relating to KPSC recruitments have reached courts since 2021: Parameshwara",
@@ -140,6 +133,13 @@
       "genre": "financial_loss",
       "style": "politics",
       "posted_at": "2026-12-12T02:12:29.353984+00:00"
+    },
+    {
+      "system": "deva_prashna",
+      "subtopic": "Decentralising the ECI, a case for electoral federalism",
+      "genre": "sudden_health_fear",
+      "style": "politics",
+      "posted_at": "2026-12-12T03:24:46.034029+00:00"
     }
   ]
 }
