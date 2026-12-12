@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-12T03:24:46.034029+00:00",
+  "last_posted_at": "2026-12-12T04:39:03.795322+00:00",
   "recent": [
-    {
-      "system": "graha_drishti",
-      "subtopic": "Karnataka legislature Winter Session: A total of 1,789 cases relating to KPSC recruitments have reached courts since 2021: Parameshwara",
-      "genre": "negative_energy",
-      "style": "politics",
-      "posted_at": "2026-12-10T15:21:03.776553+00:00"
-    },
     {
       "system": "rahu_ketu",
       "subtopic": "Government moves to fill vacancies in urban local bodies",
@@ -140,6 +133,13 @@
       "genre": "sudden_health_fear",
       "style": "politics",
       "posted_at": "2026-12-12T03:24:46.034029+00:00"
+    },
+    {
+      "system": "kala_dosha",
+      "subtopic": "SP Velumani chargesheeted in two corruption cases",
+      "genre": "career_instability",
+      "style": "court",
+      "posted_at": "2026-12-12T04:39:03.795322+00:00"
     }
   ]
 }
