@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-13T09:22:02.104076+00:00",
+  "last_posted_at": "2026-12-13T10:48:52.569404+00:00",
   "recent": [
-    {
-      "system": "rahu_ketu",
-      "subtopic": "Karnataka will not accept delimitation Bill, says Shivakumar; BJP protests",
-      "genre": "financial_loss",
-      "style": "politics",
-      "posted_at": "2026-12-12T02:12:29.353984+00:00"
-    },
     {
       "system": "deva_prashna",
       "subtopic": "Decentralising the ECI, a case for electoral federalism",
@@ -140,6 +133,13 @@
       "genre": "political_business_enemies",
       "style": "health",
       "posted_at": "2026-12-13T09:22:02.104076+00:00"
+    },
+    {
+      "system": "mars_symbolism",
+      "subtopic": "Congress will make financial support for women a legal right; AAP ‘allowed narcotics to proliferate’: Pargat Singh",
+      "genre": "financial_loss",
+      "style": "court",
+      "posted_at": "2026-12-13T10:48:52.569404+00:00"
     }
   ]
 }
