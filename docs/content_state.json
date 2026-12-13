@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-13T12:12:03.722934+00:00",
+  "last_posted_at": "2026-12-13T13:19:51.543691+00:00",
   "recent": [
-    {
-      "system": "kala_dosha",
-      "subtopic": "SP Velumani chargesheeted in two corruption cases",
-      "genre": "career_instability",
-      "style": "court",
-      "posted_at": "2026-12-12T04:39:03.795322+00:00"
-    },
     {
       "system": "graha_drishti",
       "subtopic": "T.N. forest department continues to track the tiger, says Minister | LIVE",
@@ -140,6 +133,13 @@
       "genre": "court_cases",
       "style": "scandal",
       "posted_at": "2026-12-13T12:12:03.722934+00:00"
+    },
+    {
+      "system": "deva_prashna",
+      "subtopic": "Elephant calf found dead in Uttara Kannada district",
+      "genre": "business_blockage",
+      "style": "health",
+      "posted_at": "2026-12-13T13:19:51.543691+00:00"
     }
   ]
 }
