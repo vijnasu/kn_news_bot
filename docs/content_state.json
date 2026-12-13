@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-13T05:48:31.370796+00:00",
+  "last_posted_at": "2026-12-13T06:54:52.358991+00:00",
   "recent": [
-    {
-      "system": "mars_symbolism",
-      "subtopic": "State govt. lacks political will to develop Anjanadri Hill: Bommai",
-      "genre": "repeated_failures",
-      "style": "politics",
-      "posted_at": "2026-12-11T15:22:21.158390+00:00"
-    },
     {
       "system": "chandra_manas",
       "subtopic": "Karnataka Rakshana Vedike to launch protest seeking priority for Kannadigas in private jobs",
@@ -140,6 +133,13 @@
       "genre": "family_disturbance",
       "style": "politics",
       "posted_at": "2026-12-13T05:48:31.370796+00:00"
+    },
+    {
+      "system": "deva_prashna",
+      "subtopic": "Recaptured Chennai tiger will never be put on public display, to remain at Vandalur rescue centre for life",
+      "genre": "unexplained_obstacles",
+      "style": "sudden_loss",
+      "posted_at": "2026-12-13T06:54:52.358991+00:00"
     }
   ]
 }
