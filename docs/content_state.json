@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-13T00:59:35.669490+00:00",
+  "last_posted_at": "2026-12-13T02:13:22.938989+00:00",
   "recent": [
-    {
-      "system": "mars_symbolism",
-      "subtopic": "Madras HC asks ex-minister K Ponmudy to approach ED Appellate Tribunal for release of properties attached in red sand mining scam after Villupuram court acquittal and quashing of ED case",
-      "genre": "career_instability",
-      "style": "politics",
-      "posted_at": "2026-12-11T10:48:28.793129+00:00"
-    },
     {
       "system": "deva_prashna",
       "subtopic": "Chennai airport records 115 bird strikes including unverified reports this year against 105 in all of last year, stagnant water and waste near runway path draw birds, AAI sanctions Rs 29 crore drain",
@@ -140,6 +133,13 @@
       "genre": "family_disturbance",
       "style": "politics",
       "posted_at": "2026-12-13T00:59:35.669490+00:00"
+    },
+    {
+      "system": "collective_karma",
+      "subtopic": "Worker dies, another injured in soil collapse at Kancheepuram construction site",
+      "genre": "court_cases",
+      "style": "sudden_loss",
+      "posted_at": "2026-12-13T02:13:22.938989+00:00"
     }
   ]
 }
