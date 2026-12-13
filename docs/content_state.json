@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-13T02:13:22.938989+00:00",
+  "last_posted_at": "2026-12-13T03:26:07.398271+00:00",
   "recent": [
-    {
-      "system": "deva_prashna",
-      "subtopic": "Chennai airport records 115 bird strikes including unverified reports this year against 105 in all of last year, stagnant water and waste near runway path draw birds, AAI sanctions Rs 29 crore drain",
-      "genre": "unexplained_obstacles",
-      "style": "business",
-      "posted_at": "2026-12-11T11:48:49.690946+00:00"
-    },
     {
       "system": "shani_influence",
       "subtopic": "Yadgir MLA seeks financial aid for shepherd who lost 72 livestock",
@@ -140,6 +133,13 @@
       "genre": "court_cases",
       "style": "sudden_loss",
       "posted_at": "2026-12-13T02:13:22.938989+00:00"
+    },
+    {
+      "system": "graha_drishti",
+      "subtopic": "Pencil Kore’s death in Karnataka: Elephant capture operations driven by political pressure, alleges Ramya",
+      "genre": "political_business_enemies",
+      "style": "politics",
+      "posted_at": "2026-12-13T03:26:07.398271+00:00"
     }
   ]
 }
