@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-13T10:48:52.569404+00:00",
+  "last_posted_at": "2026-12-13T12:12:03.722934+00:00",
   "recent": [
-    {
-      "system": "deva_prashna",
-      "subtopic": "Decentralising the ECI, a case for electoral federalism",
-      "genre": "sudden_health_fear",
-      "style": "politics",
-      "posted_at": "2026-12-12T03:24:46.034029+00:00"
-    },
     {
       "system": "kala_dosha",
       "subtopic": "SP Velumani chargesheeted in two corruption cases",
@@ -140,6 +133,13 @@
       "genre": "financial_loss",
       "style": "court",
       "posted_at": "2026-12-13T10:48:52.569404+00:00"
+    },
+    {
+      "system": "kala_dosha",
+      "subtopic": "Tamil Nadu may generate 13.8 lakh tonnes of solar panel waste by 2050, with up to 6.29 lakh tonnes entering informal channels, risking toxic exposure; study flags unsafe disposal and lack of recycling policy",
+      "genre": "court_cases",
+      "style": "scandal",
+      "posted_at": "2026-12-13T12:12:03.722934+00:00"
     }
   ]
 }
