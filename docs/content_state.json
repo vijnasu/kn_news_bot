@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-14T15:37:29.488933+00:00",
+  "last_posted_at": "2026-12-14T16:48:35.996637+00:00",
   "recent": [
-    {
-      "system": "shani_influence",
-      "subtopic": "Hospitalisation cover expands, but routine healthcare remains unaffordable for many",
-      "genre": "political_business_enemies",
-      "style": "health",
-      "posted_at": "2026-12-13T09:22:02.104076+00:00"
-    },
     {
       "system": "mars_symbolism",
       "subtopic": "Congress will make financial support for women a legal right; AAP ‘allowed narcotics to proliferate’: Pargat Singh",
@@ -140,6 +133,13 @@
       "genre": "career_instability",
       "style": "sudden_loss",
       "posted_at": "2026-12-14T15:37:29.488933+00:00"
+    },
+    {
+      "system": "chandra_manas",
+      "subtopic": "Ready for either pen-and-paper or computer-based test modes for NEET(UG) 2027, NTA tells Supreme Court",
+      "genre": "repeated_failures",
+      "style": "health",
+      "posted_at": "2026-12-14T16:48:35.996637+00:00"
     }
   ]
 }
