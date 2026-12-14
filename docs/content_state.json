@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-14T12:13:53.799578+00:00",
+  "last_posted_at": "2026-12-14T13:24:58.723345+00:00",
   "recent": [
-    {
-      "system": "chandra_manas",
-      "subtopic": "India and Australia must build their own way into global technology supply chains, says Australian Minister Tim Ayres",
-      "genre": "family_disturbance",
-      "style": "politics",
-      "posted_at": "2026-12-13T05:48:31.370796+00:00"
-    },
     {
       "system": "deva_prashna",
       "subtopic": "Recaptured Chennai tiger will never be put on public display, to remain at Vandalur rescue centre for life",
@@ -140,6 +133,13 @@
       "genre": "negative_energy",
       "style": "politics",
       "posted_at": "2026-12-14T12:13:53.799578+00:00"
+    },
+    {
+      "system": "rahu_ketu",
+      "subtopic": "BJP asks Karnataka Governor to withhold four Bills passed in Winter session at Belagavi",
+      "genre": "business_blockage",
+      "style": "business",
+      "posted_at": "2026-12-14T13:24:58.723345+00:00"
     }
   ]
 }
