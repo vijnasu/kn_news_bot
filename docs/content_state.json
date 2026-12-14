@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-14T09:50:48.681347+00:00",
+  "last_posted_at": "2026-12-14T11:08:55.851739+00:00",
   "recent": [
-    {
-      "system": "graha_drishti",
-      "subtopic": "Pencil Kore’s death in Karnataka: Elephant capture operations driven by political pressure, alleges Ramya",
-      "genre": "political_business_enemies",
-      "style": "politics",
-      "posted_at": "2026-12-13T03:26:07.398271+00:00"
-    },
     {
       "system": "kala_dosha",
       "subtopic": "25 years of the Parliament attack: Revisiting the events of December 13, 2001",
@@ -140,6 +133,13 @@
       "genre": "family_disturbance",
       "style": "politics",
       "posted_at": "2026-12-14T09:50:48.681347+00:00"
+    },
+    {
+      "system": "kala_dosha",
+      "subtopic": "Union Minister H.D. Kumaraswamy accuses Kharges of using sting operation row to politically finish off former Karnataka chief minister Siddaramaiah",
+      "genre": "political_business_enemies",
+      "style": "politics",
+      "posted_at": "2026-12-14T11:08:55.851739+00:00"
     }
   ]
 }
