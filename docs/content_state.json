@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-14T14:25:28.560092+00:00",
+  "last_posted_at": "2026-12-14T15:37:29.488933+00:00",
   "recent": [
-    {
-      "system": "collective_karma",
-      "subtopic": "Using 'gaddar' a fashion for some; those who oppose women quota, support Naxals are gaddars, says Rijiju",
-      "genre": "sudden_health_fear",
-      "style": "politics",
-      "posted_at": "2026-12-13T08:11:03.216859+00:00"
-    },
     {
       "system": "shani_influence",
       "subtopic": "Hospitalisation cover expands, but routine healthcare remains unaffordable for many",
@@ -140,6 +133,13 @@
       "genre": "court_cases",
       "style": "politics",
       "posted_at": "2026-12-14T14:25:28.560092+00:00"
+    },
+    {
+      "system": "collective_karma",
+      "subtopic": "Bengaluru: Angry mob sets private bus on fire after pedestrian is killed in Devanahalli",
+      "genre": "career_instability",
+      "style": "sudden_loss",
+      "posted_at": "2026-12-14T15:37:29.488933+00:00"
     }
   ]
 }
