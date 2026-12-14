@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-14T08:12:51.038560+00:00",
+  "last_posted_at": "2026-12-14T09:50:48.681347+00:00",
   "recent": [
-    {
-      "system": "collective_karma",
-      "subtopic": "Worker dies, another injured in soil collapse at Kancheepuram construction site",
-      "genre": "court_cases",
-      "style": "sudden_loss",
-      "posted_at": "2026-12-13T02:13:22.938989+00:00"
-    },
     {
       "system": "graha_drishti",
       "subtopic": "Pencil Kore’s death in Karnataka: Elephant capture operations driven by political pressure, alleges Ramya",
@@ -140,6 +133,13 @@
       "genre": "sudden_health_fear",
       "style": "finance",
       "posted_at": "2026-12-14T08:12:51.038560+00:00"
+    },
+    {
+      "system": "shani_influence",
+      "subtopic": "Special ₹26,000 crore package for Bengaluru and drought relief among key demands from Karnataka ahead of Union Budget 2027-28",
+      "genre": "family_disturbance",
+      "style": "politics",
+      "posted_at": "2026-12-14T09:50:48.681347+00:00"
     }
   ]
 }
