@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-14T03:31:58.689131+00:00",
+  "last_posted_at": "2026-12-14T04:46:24.403282+00:00",
   "recent": [
-    {
-      "system": "collective_karma",
-      "subtopic": "Agrarian distress deepens in Yadgir district as drought forces farmer to flatten two acres of standing chilli crop",
-      "genre": "sudden_health_fear",
-      "style": "scandal",
-      "posted_at": "2026-12-12T14:20:28.074373+00:00"
-    },
     {
       "system": "graha_drishti",
       "subtopic": "External Affairs Minister Jaishankar highlights potential of responsible AI at Canada-India hackathon",
@@ -140,6 +133,13 @@
       "genre": "court_cases",
       "style": "health",
       "posted_at": "2026-12-14T03:31:58.689131+00:00"
+    },
+    {
+      "system": "mars_symbolism",
+      "subtopic": "Three students held for ragging, assaulting junior engineering student in Bengaluru",
+      "genre": "business_blockage",
+      "style": "court",
+      "posted_at": "2026-12-14T04:46:24.403282+00:00"
     }
   ]
 }
