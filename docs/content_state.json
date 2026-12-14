@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-14T01:00:02.693012+00:00",
+  "last_posted_at": "2026-12-14T02:13:28.160973+00:00",
   "recent": [
-    {
-      "system": "kala_dosha",
-      "subtopic": "Karnataka High Court stays government’s action of appointing retired IPS officer as Rajya Vokkaligara Sangha administrator",
-      "genre": "marriage_delay",
-      "style": "politics",
-      "posted_at": "2026-12-12T12:11:33.504429+00:00"
-    },
     {
       "system": "deva_prashna",
       "subtopic": "President Murmu gives assent to Constitution (132nd Amendment) Bill",
@@ -140,6 +133,13 @@
       "genre": "family_disturbance",
       "style": "health",
       "posted_at": "2026-12-14T01:00:02.693012+00:00"
+    },
+    {
+      "system": "chandra_manas",
+      "subtopic": "Telangana will firmly oppose Karnataka’s proposal on Almatti dam height increase: Uttam Kumar Reddy",
+      "genre": "repeated_failures",
+      "style": "business",
+      "posted_at": "2026-12-14T02:13:28.160973+00:00"
     }
   ]
 }
