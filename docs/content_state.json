@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-14T04:46:24.403282+00:00",
+  "last_posted_at": "2026-12-14T05:51:57.465969+00:00",
   "recent": [
-    {
-      "system": "graha_drishti",
-      "subtopic": "External Affairs Minister Jaishankar highlights potential of responsible AI at Canada-India hackathon",
-      "genre": "political_business_enemies",
-      "style": "politics",
-      "posted_at": "2026-12-12T15:34:32.185350+00:00"
-    },
     {
       "system": "shani_influence",
       "subtopic": "Two workers killed, three injured as centring bars collapse at Bengaluru college",
@@ -140,6 +133,13 @@
       "genre": "business_blockage",
       "style": "court",
       "posted_at": "2026-12-14T04:46:24.403282+00:00"
+    },
+    {
+      "system": "graha_drishti",
+      "subtopic": "Five members of family killed in road accident in Belagavi district",
+      "genre": "unexplained_obstacles",
+      "style": "sudden_loss",
+      "posted_at": "2026-12-14T05:51:57.465969+00:00"
     }
   ]
 }
