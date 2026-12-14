@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-14T07:00:34.421009+00:00",
+  "last_posted_at": "2026-12-14T08:12:51.038560+00:00",
   "recent": [
-    {
-      "system": "rahu_ketu",
-      "subtopic": "Karnataka High Court stays suspension of engineer who warned about possible collapse of government school building roofs",
-      "genre": "family_disturbance",
-      "style": "politics",
-      "posted_at": "2026-12-13T00:59:35.669490+00:00"
-    },
     {
       "system": "collective_karma",
       "subtopic": "Worker dies, another injured in soil collapse at Kancheepuram construction site",
@@ -140,6 +133,13 @@
       "genre": "financial_loss",
       "style": "politics",
       "posted_at": "2026-12-14T07:00:34.421009+00:00"
+    },
+    {
+      "system": "collective_karma",
+      "subtopic": "‘Endless possibilities’, says PM Modi on partnership between Google’s technological prowess and India’s talent",
+      "genre": "sudden_health_fear",
+      "style": "finance",
+      "posted_at": "2026-12-14T08:12:51.038560+00:00"
     }
   ]
 }
