@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-15T13:23:12.893278+00:00",
+  "last_posted_at": "2026-12-15T14:23:39.999282+00:00",
   "recent": [
-    {
-      "system": "chandra_manas",
-      "subtopic": "Pallikaranai wetland residents urge Tamil Nadu CM C Joseph Vijay to ease 1km construction ban, say restrictions across 13 villages prevent home repairs, renovations and rebuilding",
-      "genre": "financial_loss",
-      "style": "politics",
-      "posted_at": "2026-12-14T07:00:34.421009+00:00"
-    },
     {
       "system": "collective_karma",
       "subtopic": "‘Endless possibilities’, says PM Modi on partnership between Google’s technological prowess and India’s talent",
@@ -140,6 +133,13 @@
       "genre": "negative_energy",
       "style": "politics",
       "posted_at": "2026-12-15T13:23:12.893278+00:00"
+    },
+    {
+      "system": "rahu_ketu",
+      "subtopic": "Delhi court rejects plea seeking FIR against Mallikarjun Kharge over remarks on BJP, RSS",
+      "genre": "sudden_health_fear",
+      "style": "politics",
+      "posted_at": "2026-12-15T14:23:39.999282+00:00"
     }
   ]
 }
