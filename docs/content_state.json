@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-15T03:26:49.019872+00:00",
+  "last_posted_at": "2026-12-15T04:41:26.444346+00:00",
   "recent": [
-    {
-      "system": "shani_influence",
-      "subtopic": "Postmortem of Pencil Kore held in Mysuru, report in a day or two",
-      "genre": "negative_energy",
-      "style": "health",
-      "posted_at": "2026-12-13T14:34:19.116249+00:00"
-    },
     {
       "system": "graha_drishti",
       "subtopic": "NDA will return to power in 2028 and repeal Congress laws on cow protection, religious conversion: Somanna",
@@ -140,6 +133,13 @@
       "genre": "career_instability",
       "style": "sudden_loss",
       "posted_at": "2026-12-15T03:26:49.019872+00:00"
+    },
+    {
+      "system": "graha_drishti",
+      "subtopic": "Madras HC questions senior officials’ role in Coimbatore Periyar Library book scam, says such a corruption scandal may never have occurred elsewhere; court seeks details of authors behind AI-generated books",
+      "genre": "financial_loss",
+      "style": "finance",
+      "posted_at": "2026-12-15T04:41:26.444346+00:00"
     }
   ]
 }
