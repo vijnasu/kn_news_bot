@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-15T00:54:47.584460+00:00",
+  "last_posted_at": "2026-12-15T02:13:05.078708+00:00",
   "recent": [
-    {
-      "system": "kala_dosha",
-      "subtopic": "Tamil Nadu may generate 13.8 lakh tonnes of solar panel waste by 2050, with up to 6.29 lakh tonnes entering informal channels, risking toxic exposure; study flags unsafe disposal and lack of recycling policy",
-      "genre": "court_cases",
-      "style": "scandal",
-      "posted_at": "2026-12-13T12:12:03.722934+00:00"
-    },
     {
       "system": "deva_prashna",
       "subtopic": "Elephant calf found dead in Uttara Kannada district",
@@ -140,6 +133,13 @@
       "genre": "political_business_enemies",
       "style": "politics",
       "posted_at": "2026-12-15T00:54:47.584460+00:00"
+    },
+    {
+      "system": "kala_dosha",
+      "subtopic": "Travel agency Yatra to sell controlling stake in India unit to ixigo",
+      "genre": "sudden_health_fear",
+      "style": "business",
+      "posted_at": "2026-12-15T02:13:05.078708+00:00"
     }
   ]
 }
