@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-15T14:23:39.999282+00:00",
+  "last_posted_at": "2026-12-15T15:37:13.069240+00:00",
   "recent": [
-    {
-      "system": "collective_karma",
-      "subtopic": "‘Endless possibilities’, says PM Modi on partnership between Google’s technological prowess and India’s talent",
-      "genre": "sudden_health_fear",
-      "style": "finance",
-      "posted_at": "2026-12-14T08:12:51.038560+00:00"
-    },
     {
       "system": "shani_influence",
       "subtopic": "Special ₹26,000 crore package for Bengaluru and drought relief among key demands from Karnataka ahead of Union Budget 2027-28",
@@ -140,6 +133,13 @@
       "genre": "sudden_health_fear",
       "style": "politics",
       "posted_at": "2026-12-15T14:23:39.999282+00:00"
+    },
+    {
+      "system": "mars_symbolism",
+      "subtopic": "Karnataka Public Service Commission scam: SIT arrests two",
+      "genre": "business_blockage",
+      "style": "finance",
+      "posted_at": "2026-12-15T15:37:13.069240+00:00"
     }
   ]
 }
