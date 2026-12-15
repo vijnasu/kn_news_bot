@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-15T10:48:31.616555+00:00",
+  "last_posted_at": "2026-12-15T11:48:53.167842+00:00",
   "recent": [
-    {
-      "system": "mars_symbolism",
-      "subtopic": "Three students held for ragging, assaulting junior engineering student in Bengaluru",
-      "genre": "business_blockage",
-      "style": "court",
-      "posted_at": "2026-12-14T04:46:24.403282+00:00"
-    },
     {
       "system": "graha_drishti",
       "subtopic": "Five members of family killed in road accident in Belagavi district",
@@ -140,6 +133,13 @@
       "genre": "unexplained_obstacles",
       "style": "health",
       "posted_at": "2026-12-15T10:48:31.616555+00:00"
+    },
+    {
+      "system": "shani_influence",
+      "subtopic": "Trump ‘endorses’ PM Modi for another term, gives him a ‘white carpet’ welcome in Florida",
+      "genre": "family_disturbance",
+      "style": "politics",
+      "posted_at": "2026-12-15T11:48:53.167842+00:00"
     }
   ]
 }
