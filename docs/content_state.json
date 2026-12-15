@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-15T05:50:03.963532+00:00",
+  "last_posted_at": "2026-12-15T07:10:47.713566+00:00",
   "recent": [
-    {
-      "system": "mars_symbolism",
-      "subtopic": "Government advocate shot at, killed in Vijayapura",
-      "genre": "financial_loss",
-      "style": "politics",
-      "posted_at": "2026-12-13T16:35:30.251358+00:00"
-    },
     {
       "system": "deva_prashna",
       "subtopic": "2 minor sisters found dead inside locked Narela home; mother, elder sibling critically injured",
@@ -140,6 +133,13 @@
       "genre": "marriage_delay",
       "style": "politics",
       "posted_at": "2026-12-15T05:50:03.963532+00:00"
+    },
+    {
+      "system": "kala_dosha",
+      "subtopic": "Plane carrying Union Minister Murlidhar Mohol makes emergency landing in Kolhapur after glitch",
+      "genre": "negative_energy",
+      "style": "politics",
+      "posted_at": "2026-12-15T07:10:47.713566+00:00"
     }
   ]
 }
