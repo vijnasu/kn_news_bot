@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-14T16:48:35.996637+00:00",
+  "last_posted_at": "2026-12-15T00:54:47.584460+00:00",
   "recent": [
-    {
-      "system": "mars_symbolism",
-      "subtopic": "Congress will make financial support for women a legal right; AAP ‘allowed narcotics to proliferate’: Pargat Singh",
-      "genre": "financial_loss",
-      "style": "court",
-      "posted_at": "2026-12-13T10:48:52.569404+00:00"
-    },
     {
       "system": "kala_dosha",
       "subtopic": "Tamil Nadu may generate 13.8 lakh tonnes of solar panel waste by 2050, with up to 6.29 lakh tonnes entering informal channels, risking toxic exposure; study flags unsafe disposal and lack of recycling policy",
@@ -140,6 +133,13 @@
       "genre": "repeated_failures",
       "style": "health",
       "posted_at": "2026-12-14T16:48:35.996637+00:00"
+    },
+    {
+      "system": "deva_prashna",
+      "subtopic": "Centre to revise CRPF recruitment rules, limit direct intake of Assistant Commandants to 25%",
+      "genre": "political_business_enemies",
+      "style": "politics",
+      "posted_at": "2026-12-15T00:54:47.584460+00:00"
     }
   ]
 }
