@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-15T07:10:47.713566+00:00",
+  "last_posted_at": "2026-12-15T08:12:21.517469+00:00",
   "recent": [
-    {
-      "system": "deva_prashna",
-      "subtopic": "2 minor sisters found dead inside locked Narela home; mother, elder sibling critically injured",
-      "genre": "family_disturbance",
-      "style": "health",
-      "posted_at": "2026-12-14T01:00:02.693012+00:00"
-    },
     {
       "system": "chandra_manas",
       "subtopic": "Telangana will firmly oppose Karnataka’s proposal on Almatti dam height increase: Uttam Kumar Reddy",
@@ -140,6 +133,13 @@
       "genre": "negative_energy",
       "style": "politics",
       "posted_at": "2026-12-15T07:10:47.713566+00:00"
+    },
+    {
+      "system": "mars_symbolism",
+      "subtopic": "Andaman LG orders probe into recruit’s death during Forest Department test, announces ₹1.5 lakh aid",
+      "genre": "career_instability",
+      "style": "career",
+      "posted_at": "2026-12-15T08:12:21.517469+00:00"
     }
   ]
 }
