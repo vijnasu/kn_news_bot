@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-15T15:37:13.069240+00:00",
+  "last_posted_at": "2026-12-15T16:41:05.761633+00:00",
   "recent": [
-    {
-      "system": "shani_influence",
-      "subtopic": "Special ₹26,000 crore package for Bengaluru and drought relief among key demands from Karnataka ahead of Union Budget 2027-28",
-      "genre": "family_disturbance",
-      "style": "politics",
-      "posted_at": "2026-12-14T09:50:48.681347+00:00"
-    },
     {
       "system": "kala_dosha",
       "subtopic": "Union Minister H.D. Kumaraswamy accuses Kharges of using sting operation row to politically finish off former Karnataka chief minister Siddaramaiah",
@@ -140,6 +133,13 @@
       "genre": "business_blockage",
       "style": "finance",
       "posted_at": "2026-12-15T15:37:13.069240+00:00"
+    },
+    {
+      "system": "shani_influence",
+      "subtopic": "Supreme Court says issue of KPCC post on CJI will be dealt with an ‘iron fist’",
+      "genre": "unexplained_obstacles",
+      "style": "politics",
+      "posted_at": "2026-12-15T16:41:05.761633+00:00"
     }
   ]
 }
