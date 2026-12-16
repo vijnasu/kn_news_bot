@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-16T00:46:28.324154+00:00",
+  "last_posted_at": "2026-12-16T01:48:33.903255+00:00",
   "recent": [
-    {
-      "system": "deva_prashna",
-      "subtopic": "Karnataka Chief Minister D. K. Shivakumar seeks water from Maharashtra counterpart Devendra Fadnavis in humanitarian interest",
-      "genre": "negative_energy",
-      "style": "politics",
-      "posted_at": "2026-12-14T12:13:53.799578+00:00"
-    },
     {
       "system": "rahu_ketu",
       "subtopic": "BJP asks Karnataka Governor to withhold four Bills passed in Winter session at Belagavi",
@@ -140,6 +133,13 @@
       "genre": "repeated_failures",
       "style": "politics",
       "posted_at": "2026-12-16T00:46:28.324154+00:00"
+    },
+    {
+      "system": "graha_drishti",
+      "subtopic": "Delhi High Court directs preservation of CDRs of Sunjay Kapur, wife Priya",
+      "genre": "sudden_health_fear",
+      "style": "marriage",
+      "posted_at": "2026-12-16T01:48:33.903255+00:00"
     }
   ]
 }
