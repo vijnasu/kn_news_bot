@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-16T04:34:23.901016+00:00",
+  "last_posted_at": "2026-12-16T05:34:53.168464+00:00",
   "recent": [
-    {
-      "system": "collective_karma",
-      "subtopic": "Bengaluru: Angry mob sets private bus on fire after pedestrian is killed in Devanahalli",
-      "genre": "career_instability",
-      "style": "sudden_loss",
-      "posted_at": "2026-12-14T15:37:29.488933+00:00"
-    },
     {
       "system": "chandra_manas",
       "subtopic": "Ready for either pen-and-paper or computer-based test modes for NEET(UG) 2027, NTA tells Supreme Court",
@@ -140,6 +133,13 @@
       "genre": "career_instability",
       "style": "politics",
       "posted_at": "2026-12-16T04:34:23.901016+00:00"
+    },
+    {
+      "system": "mars_symbolism",
+      "subtopic": "6 months after ammonia leak killed 18 in Tamil Nadu, TNPCB report reveals workers' dormitory was just 28 feet from death trap and unit lacked basic emergency safety systems",
+      "genre": "financial_loss",
+      "style": "health",
+      "posted_at": "2026-12-16T05:34:53.168464+00:00"
     }
   ]
 }
