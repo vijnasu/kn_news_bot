@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-16T05:34:53.168464+00:00",
+  "last_posted_at": "2026-12-16T06:39:01.664521+00:00",
   "recent": [
-    {
-      "system": "chandra_manas",
-      "subtopic": "Ready for either pen-and-paper or computer-based test modes for NEET(UG) 2027, NTA tells Supreme Court",
-      "genre": "repeated_failures",
-      "style": "health",
-      "posted_at": "2026-12-14T16:48:35.996637+00:00"
-    },
     {
       "system": "deva_prashna",
       "subtopic": "Centre to revise CRPF recruitment rules, limit direct intake of Assistant Commandants to 25%",
@@ -140,6 +133,13 @@
       "genre": "financial_loss",
       "style": "health",
       "posted_at": "2026-12-16T05:34:53.168464+00:00"
+    },
+    {
+      "system": "deva_prashna",
+      "subtopic": "Professionals providing consensual healthcare to transgenders must not face coercive action: SC",
+      "genre": "repeated_failures",
+      "style": "health",
+      "posted_at": "2026-12-16T06:39:01.664521+00:00"
     }
   ]
 }
