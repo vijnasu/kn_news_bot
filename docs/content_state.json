@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-16T09:19:37.796875+00:00",
+  "last_posted_at": "2026-12-16T10:34:29.731896+00:00",
   "recent": [
-    {
-      "system": "rahu_ketu",
-      "subtopic": "Bengaluru records 999 road deaths in 2025, over-speeding linked to 904 fatalities: Report",
-      "genre": "career_instability",
-      "style": "sudden_loss",
-      "posted_at": "2026-12-15T03:26:49.019872+00:00"
-    },
     {
       "system": "graha_drishti",
       "subtopic": "Madras HC questions senior officials’ role in Coimbatore Periyar Library book scam, says such a corruption scandal may never have occurred elsewhere; court seeks details of authors behind AI-generated books",
@@ -140,6 +133,13 @@
       "genre": "unexplained_obstacles",
       "style": "health",
       "posted_at": "2026-12-16T09:19:37.796875+00:00"
+    },
+    {
+      "system": "rahu_ketu",
+      "subtopic": "2020 Delhi riots: SC says it will hear bail pleas of Umar Khalid, Sharjeel Imam on January 11, 2027",
+      "genre": "political_business_enemies",
+      "style": "public_unrest",
+      "posted_at": "2026-12-16T10:34:29.731896+00:00"
     }
   ]
 }
