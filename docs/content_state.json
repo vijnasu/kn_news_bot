@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-16T01:48:33.903255+00:00",
+  "last_posted_at": "2026-12-16T03:18:53.555748+00:00",
   "recent": [
-    {
-      "system": "rahu_ketu",
-      "subtopic": "BJP asks Karnataka Governor to withhold four Bills passed in Winter session at Belagavi",
-      "genre": "business_blockage",
-      "style": "business",
-      "posted_at": "2026-12-14T13:24:58.723345+00:00"
-    },
     {
       "system": "shani_influence",
       "subtopic": "Karnataka HC upholds penalty on traffic police constable for allowing ambulance on Chief Minister convoy route sans alerting control room",
@@ -140,6 +133,13 @@
       "genre": "sudden_health_fear",
       "style": "marriage",
       "posted_at": "2026-12-16T01:48:33.903255+00:00"
+    },
+    {
+      "system": "rahu_ketu",
+      "subtopic": "Illegal sand mining: Ex-minister Velu withdraws plea against FIR",
+      "genre": "negative_energy",
+      "style": "politics",
+      "posted_at": "2026-12-16T03:18:53.555748+00:00"
     }
   ]
 }
