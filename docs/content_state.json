@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-16T11:34:36.839670+00:00",
+  "last_posted_at": "2026-12-16T12:35:26.499128+00:00",
   "recent": [
-    {
-      "system": "deva_prashna",
-      "subtopic": "Former AIADMK MP and MLA S Anbazhagan passes away at 76",
-      "genre": "marriage_delay",
-      "style": "politics",
-      "posted_at": "2026-12-15T05:50:03.963532+00:00"
-    },
     {
       "system": "kala_dosha",
       "subtopic": "Plane carrying Union Minister Murlidhar Mohol makes emergency landing in Kolhapur after glitch",
@@ -140,6 +133,13 @@
       "genre": "family_disturbance",
       "style": "politics",
       "posted_at": "2026-12-16T11:34:36.839670+00:00"
+    },
+    {
+      "system": "chandra_manas",
+      "subtopic": "Women in Cloud, Veeam Software launch initiative to train one lakh women in AI, cybersecurity",
+      "genre": "repeated_failures",
+      "style": "career",
+      "posted_at": "2026-12-16T12:35:26.499128+00:00"
     }
   ]
 }
