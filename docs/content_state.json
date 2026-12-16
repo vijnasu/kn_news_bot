@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-16T10:34:29.731896+00:00",
+  "last_posted_at": "2026-12-16T11:34:36.839670+00:00",
   "recent": [
-    {
-      "system": "graha_drishti",
-      "subtopic": "Madras HC questions senior officials’ role in Coimbatore Periyar Library book scam, says such a corruption scandal may never have occurred elsewhere; court seeks details of authors behind AI-generated books",
-      "genre": "financial_loss",
-      "style": "finance",
-      "posted_at": "2026-12-15T04:41:26.444346+00:00"
-    },
     {
       "system": "deva_prashna",
       "subtopic": "Former AIADMK MP and MLA S Anbazhagan passes away at 76",
@@ -140,6 +133,13 @@
       "genre": "political_business_enemies",
       "style": "public_unrest",
       "posted_at": "2026-12-16T10:34:29.731896+00:00"
+    },
+    {
+      "system": "mars_symbolism",
+      "subtopic": "Madras high court flags procedural lapses in clearance given for CM Vijay's Porur property, declines to examine allegations of preferential treatment",
+      "genre": "family_disturbance",
+      "style": "politics",
+      "posted_at": "2026-12-16T11:34:36.839670+00:00"
     }
   ]
 }
