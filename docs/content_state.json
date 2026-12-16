@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-16T06:39:01.664521+00:00",
+  "last_posted_at": "2026-12-16T08:12:04.556991+00:00",
   "recent": [
-    {
-      "system": "deva_prashna",
-      "subtopic": "Centre to revise CRPF recruitment rules, limit direct intake of Assistant Commandants to 25%",
-      "genre": "political_business_enemies",
-      "style": "politics",
-      "posted_at": "2026-12-15T00:54:47.584460+00:00"
-    },
     {
       "system": "kala_dosha",
       "subtopic": "Travel agency Yatra to sell controlling stake in India unit to ixigo",
@@ -140,6 +133,13 @@
       "genre": "repeated_failures",
       "style": "health",
       "posted_at": "2026-12-16T06:39:01.664521+00:00"
+    },
+    {
+      "system": "graha_drishti",
+      "subtopic": "'Vijay got NOC for 74,000 sq ft Porur land in 22 days, ignoring 33,000 pending applications': DMK files complaint against Tamil Nadu CM",
+      "genre": "business_blockage",
+      "style": "politics",
+      "posted_at": "2026-12-16T08:12:04.556991+00:00"
     }
   ]
 }
