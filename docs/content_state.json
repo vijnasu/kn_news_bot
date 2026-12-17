@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-17T05:34:56.020759+00:00",
+  "last_posted_at": "2026-12-17T06:41:18.752871+00:00",
   "recent": [
-    {
-      "system": "rahu_ketu",
-      "subtopic": "Delhi court rejects plea seeking FIR against Mallikarjun Kharge over remarks on BJP, RSS",
-      "genre": "sudden_health_fear",
-      "style": "politics",
-      "posted_at": "2026-12-15T14:23:39.999282+00:00"
-    },
     {
       "system": "mars_symbolism",
       "subtopic": "Karnataka Public Service Commission scam: SIT arrests two",
@@ -140,6 +133,13 @@
       "genre": "marriage_delay",
       "style": "politics",
       "posted_at": "2026-12-17T05:34:56.020759+00:00"
+    },
+    {
+      "system": "deva_prashna",
+      "subtopic": "Gold pledged by customers at IndusInd Bank branch in Chennai replaced with fake jewellery, another 62g gold missing; bank complaint names two employees, including deputy manager who died by suicide",
+      "genre": "court_cases",
+      "style": "health",
+      "posted_at": "2026-12-17T06:41:18.752871+00:00"
     }
   ]
 }
