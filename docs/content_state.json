@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-17T09:49:22.849647+00:00",
+  "last_posted_at": "2026-12-17T11:06:07.074524+00:00",
   "recent": [
-    {
-      "system": "graha_drishti",
-      "subtopic": "Delhi High Court directs preservation of CDRs of Sunjay Kapur, wife Priya",
-      "genre": "sudden_health_fear",
-      "style": "marriage",
-      "posted_at": "2026-12-16T01:48:33.903255+00:00"
-    },
     {
       "system": "rahu_ketu",
       "subtopic": "Illegal sand mining: Ex-minister Velu withdraws plea against FIR",
@@ -140,6 +133,13 @@
       "genre": "career_instability",
       "style": "business",
       "posted_at": "2026-12-17T09:49:22.849647+00:00"
+    },
+    {
+      "system": "graha_drishti",
+      "subtopic": "Cyberabad sees 8.7% dip in crime, but drug seizures nearly double; 493 killed in road accidents",
+      "genre": "business_blockage",
+      "style": "court",
+      "posted_at": "2026-12-17T11:06:07.074524+00:00"
     }
   ]
 }
