@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-17T00:44:30.021032+00:00",
+  "last_posted_at": "2026-12-17T01:50:02.349480+00:00",
   "recent": [
-    {
-      "system": "rahu_ketu",
-      "subtopic": "192 DSPs lose temporary promotions as ADSPs after Madras high court flags repeated service rule violations by Tamil Nadu govt and warns of impact on police morale",
-      "genre": "political_business_enemies",
-      "style": "politics",
-      "posted_at": "2026-12-15T09:25:11.056818+00:00"
-    },
     {
       "system": "collective_karma",
       "subtopic": "Boy found dead in rainwater pit on Rainbow School premises, case registered against management",
@@ -140,6 +133,13 @@
       "genre": "business_blockage",
       "style": "politics",
       "posted_at": "2026-12-17T00:44:30.021032+00:00"
+    },
+    {
+      "system": "deva_prashna",
+      "subtopic": "Woman killed after damaged electric pole collapses on her in Cuddalore district",
+      "genre": "political_business_enemies",
+      "style": "sudden_loss",
+      "posted_at": "2026-12-17T01:50:02.349480+00:00"
     }
   ]
 }
