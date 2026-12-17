@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-17T07:48:19.528995+00:00",
+  "last_posted_at": "2026-12-17T08:48:55.569210+00:00",
   "recent": [
-    {
-      "system": "shani_influence",
-      "subtopic": "Supreme Court says issue of KPCC post on CJI will be dealt with an ‘iron fist’",
-      "genre": "unexplained_obstacles",
-      "style": "politics",
-      "posted_at": "2026-12-15T16:41:05.761633+00:00"
-    },
     {
       "system": "chandra_manas",
       "subtopic": "State will record the cause of every death, health minister",
@@ -140,6 +133,13 @@
       "genre": "negative_energy",
       "style": "politics",
       "posted_at": "2026-12-17T07:48:19.528995+00:00"
+    },
+    {
+      "system": "shani_influence",
+      "subtopic": "60-year-old man books bus ticket to Kannur, accidentally selects wrong gender on MakeMyTrip; driver denies him ride, consumer court orders bus operator to pay Rs 10,000",
+      "genre": "political_business_enemies",
+      "style": "court",
+      "posted_at": "2026-12-17T08:48:55.569210+00:00"
     }
   ]
 }
