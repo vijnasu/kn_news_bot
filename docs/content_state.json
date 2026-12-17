@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-17T12:09:06.976804+00:00",
+  "last_posted_at": "2026-12-17T13:48:18.114778+00:00",
   "recent": [
-    {
-      "system": "kala_dosha",
-      "subtopic": "India’s deadliest coal mine disasters: Major tragedies since 1936",
-      "genre": "career_instability",
-      "style": "politics",
-      "posted_at": "2026-12-16T04:34:23.901016+00:00"
-    },
     {
       "system": "mars_symbolism",
       "subtopic": "6 months after ammonia leak killed 18 in Tamil Nadu, TNPCB report reveals workers' dormitory was just 28 feet from death trap and unit lacked basic emergency safety systems",
@@ -140,6 +133,13 @@
       "genre": "family_disturbance",
       "style": "business",
       "posted_at": "2026-12-17T12:09:06.976804+00:00"
+    },
+    {
+      "system": "deva_prashna",
+      "subtopic": "Chennai water crisis deepens as Metrowater orders 120 additional tankers to prepare for rising demand, identifies 4,340 streets likely to face shortages and seizes 86 illegal motors across the city",
+      "genre": "repeated_failures",
+      "style": "court",
+      "posted_at": "2026-12-17T13:48:18.114778+00:00"
     }
   ]
 }
