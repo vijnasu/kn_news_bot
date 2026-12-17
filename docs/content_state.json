@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-17T08:48:55.569210+00:00",
+  "last_posted_at": "2026-12-17T09:49:22.849647+00:00",
   "recent": [
-    {
-      "system": "chandra_manas",
-      "subtopic": "State will record the cause of every death, health minister",
-      "genre": "repeated_failures",
-      "style": "politics",
-      "posted_at": "2026-12-16T00:46:28.324154+00:00"
-    },
     {
       "system": "graha_drishti",
       "subtopic": "Delhi High Court directs preservation of CDRs of Sunjay Kapur, wife Priya",
@@ -140,6 +133,13 @@
       "genre": "political_business_enemies",
       "style": "court",
       "posted_at": "2026-12-17T08:48:55.569210+00:00"
+    },
+    {
+      "system": "collective_karma",
+      "subtopic": "India concludes three major trade agreements in 6 days, says Piyush Goyal",
+      "genre": "career_instability",
+      "style": "business",
+      "posted_at": "2026-12-17T09:49:22.849647+00:00"
     }
   ]
 }
