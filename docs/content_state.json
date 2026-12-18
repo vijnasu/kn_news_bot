@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-18T05:48:19.935129+00:00",
+  "last_posted_at": "2026-12-18T07:07:33.380709+00:00",
   "recent": [
-    {
-      "system": "graha_drishti",
-      "subtopic": "23 cases registered in Karnataka over fake caste certificates used to secure govt. jobs in three years",
-      "genre": "court_cases",
-      "style": "politics",
-      "posted_at": "2026-12-16T16:19:41.602512+00:00"
-    },
     {
       "system": "kala_dosha",
       "subtopic": "SC says ‘air slightly better this time’, Delhi government affidavit shows 77.5% hospital admission surge in Deepavali month",
@@ -140,6 +133,13 @@
       "genre": "family_disturbance",
       "style": "business",
       "posted_at": "2026-12-18T05:48:19.935129+00:00"
+    },
+    {
+      "system": "shani_influence",
+      "subtopic": "Karnataka 2026: A change of guard, and the churn that followed",
+      "genre": "repeated_failures",
+      "style": "politics",
+      "posted_at": "2026-12-18T07:07:33.380709+00:00"
     }
   ]
 }
