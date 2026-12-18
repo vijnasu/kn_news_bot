@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-18T01:48:51.202187+00:00",
+  "last_posted_at": "2026-12-18T03:08:39.831345+00:00",
   "recent": [
-    {
-      "system": "rahu_ketu",
-      "subtopic": "2020 Delhi riots: SC says it will hear bail pleas of Umar Khalid, Sharjeel Imam on January 11, 2027",
-      "genre": "political_business_enemies",
-      "style": "public_unrest",
-      "posted_at": "2026-12-16T10:34:29.731896+00:00"
-    },
     {
       "system": "mars_symbolism",
       "subtopic": "Madras high court flags procedural lapses in clearance given for CM Vijay's Porur property, declines to examine allegations of preferential treatment",
@@ -140,6 +133,13 @@
       "genre": "marriage_delay",
       "style": "land",
       "posted_at": "2026-12-18T01:48:51.202187+00:00"
+    },
+    {
+      "system": "kala_dosha",
+      "subtopic": "Bengaluru’s illegal OFCs: Wired for connection, tangled in chaos",
+      "genre": "court_cases",
+      "style": "politics",
+      "posted_at": "2026-12-18T03:08:39.831345+00:00"
     }
   ]
 }
