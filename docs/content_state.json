@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-18T14:34:37.270655+00:00",
+  "last_posted_at": "2026-12-18T15:48:41.312143+00:00",
   "recent": [
-    {
-      "system": "deva_prashna",
-      "subtopic": "Gold pledged by customers at IndusInd Bank branch in Chennai replaced with fake jewellery, another 62g gold missing; bank complaint names two employees, including deputy manager who died by suicide",
-      "genre": "court_cases",
-      "style": "health",
-      "posted_at": "2026-12-17T06:41:18.752871+00:00"
-    },
     {
       "system": "chandra_manas",
       "subtopic": "Edappadi K Palaniswami accuses Vijay of fast-tracking Porur land approval as 34,000 public applications remain pending",
@@ -140,6 +133,13 @@
       "genre": "family_disturbance",
       "style": "business",
       "posted_at": "2026-12-18T14:34:37.270655+00:00"
+    },
+    {
+      "system": "deva_prashna",
+      "subtopic": "State govt. will extend support to dairy farming, sericulture: Karnataka CM D.K. Shivakumar",
+      "genre": "negative_energy",
+      "style": "politics",
+      "posted_at": "2026-12-18T15:48:41.312143+00:00"
     }
   ]
 }
