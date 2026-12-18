@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-18T09:19:23.538942+00:00",
+  "last_posted_at": "2026-12-18T11:48:48.825372+00:00",
   "recent": [
-    {
-      "system": "mars_symbolism",
-      "subtopic": "India condemns ‘accidental’ Israeli strike on UN post in Syria; three Nepalese personnel killed",
-      "genre": "sudden_health_fear",
-      "style": "sudden_loss",
-      "posted_at": "2026-12-17T03:09:30.862536+00:00"
-    },
     {
       "system": "shani_influence",
       "subtopic": "TN govt forms ministerial panel to assess drought situation",
@@ -140,6 +133,13 @@
       "genre": "sudden_health_fear",
       "style": "politics",
       "posted_at": "2026-12-18T09:19:23.538942+00:00"
+    },
+    {
+      "system": "graha_drishti",
+      "subtopic": "Move SC against proposal forAlmatti dam height increase: BJP Telangana suggests CM Revanth",
+      "genre": "marriage_delay",
+      "style": "politics",
+      "posted_at": "2026-12-18T11:48:48.825372+00:00"
     }
   ]
 }
