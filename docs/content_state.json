@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-18T11:48:48.825372+00:00",
+  "last_posted_at": "2026-12-18T13:18:44.694933+00:00",
   "recent": [
-    {
-      "system": "shani_influence",
-      "subtopic": "TN govt forms ministerial panel to assess drought situation",
-      "genre": "repeated_failures",
-      "style": "politics",
-      "posted_at": "2026-12-17T04:21:05.819764+00:00"
-    },
     {
       "system": "graha_drishti",
       "subtopic": "Karnataka government signs ₹2,500-crore MoU with Asian Development Bank for higher education sector",
@@ -140,6 +133,13 @@
       "genre": "marriage_delay",
       "style": "politics",
       "posted_at": "2026-12-18T11:48:48.825372+00:00"
+    },
+    {
+      "system": "mars_symbolism",
+      "subtopic": "Civil Aviation Ministry proposes airport slot shake-up to help new airlines as Adani eyes entry",
+      "genre": "repeated_failures",
+      "style": "politics",
+      "posted_at": "2026-12-18T13:18:44.694933+00:00"
     }
   ]
 }
