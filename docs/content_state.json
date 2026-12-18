@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-18T04:19:45.884298+00:00",
+  "last_posted_at": "2026-12-18T05:48:19.935129+00:00",
   "recent": [
-    {
-      "system": "chandra_manas",
-      "subtopic": "Women in Cloud, Veeam Software launch initiative to train one lakh women in AI, cybersecurity",
-      "genre": "repeated_failures",
-      "style": "career",
-      "posted_at": "2026-12-16T12:35:26.499128+00:00"
-    },
     {
       "system": "graha_drishti",
       "subtopic": "23 cases registered in Karnataka over fake caste certificates used to secure govt. jobs in three years",
@@ -140,6 +133,13 @@
       "genre": "financial_loss",
       "style": "finance",
       "posted_at": "2026-12-18T04:19:45.884298+00:00"
+    },
+    {
+      "system": "chandra_manas",
+      "subtopic": "Winter session of Parliament: Government lists six new Bills, including stricter anti-doping law",
+      "genre": "family_disturbance",
+      "style": "business",
+      "posted_at": "2026-12-18T05:48:19.935129+00:00"
     }
   ]
 }
