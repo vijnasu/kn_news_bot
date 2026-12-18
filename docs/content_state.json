@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-18T03:08:39.831345+00:00",
+  "last_posted_at": "2026-12-18T04:19:45.884298+00:00",
   "recent": [
-    {
-      "system": "mars_symbolism",
-      "subtopic": "Madras high court flags procedural lapses in clearance given for CM Vijay's Porur property, declines to examine allegations of preferential treatment",
-      "genre": "family_disturbance",
-      "style": "politics",
-      "posted_at": "2026-12-16T11:34:36.839670+00:00"
-    },
     {
       "system": "chandra_manas",
       "subtopic": "Women in Cloud, Veeam Software launch initiative to train one lakh women in AI, cybersecurity",
@@ -140,6 +133,13 @@
       "genre": "court_cases",
       "style": "politics",
       "posted_at": "2026-12-18T03:08:39.831345+00:00"
+    },
+    {
+      "system": "collective_karma",
+      "subtopic": "Three trade deals will propel economy to new heights, says PM Modi",
+      "genre": "financial_loss",
+      "style": "finance",
+      "posted_at": "2026-12-18T04:19:45.884298+00:00"
     }
   ]
 }
