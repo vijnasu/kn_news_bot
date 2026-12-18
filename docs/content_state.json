@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-18T08:09:05.187230+00:00",
+  "last_posted_at": "2026-12-18T09:19:23.538942+00:00",
   "recent": [
-    {
-      "system": "deva_prashna",
-      "subtopic": "Woman killed after damaged electric pole collapses on her in Cuddalore district",
-      "genre": "political_business_enemies",
-      "style": "sudden_loss",
-      "posted_at": "2026-12-17T01:50:02.349480+00:00"
-    },
     {
       "system": "mars_symbolism",
       "subtopic": "India condemns ‘accidental’ Israeli strike on UN post in Syria; three Nepalese personnel killed",
@@ -140,6 +133,13 @@
       "genre": "business_blockage",
       "style": "politics",
       "posted_at": "2026-12-18T08:09:05.187230+00:00"
+    },
+    {
+      "system": "rahu_ketu",
+      "subtopic": "HC to hear pleas challenging EPS leadership today",
+      "genre": "sudden_health_fear",
+      "style": "politics",
+      "posted_at": "2026-12-18T09:19:23.538942+00:00"
     }
   ]
 }
