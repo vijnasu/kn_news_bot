@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-18T13:18:44.694933+00:00",
+  "last_posted_at": "2026-12-18T14:34:37.270655+00:00",
   "recent": [
-    {
-      "system": "graha_drishti",
-      "subtopic": "Karnataka government signs ₹2,500-crore MoU with Asian Development Bank for higher education sector",
-      "genre": "marriage_delay",
-      "style": "politics",
-      "posted_at": "2026-12-17T05:34:56.020759+00:00"
-    },
     {
       "system": "deva_prashna",
       "subtopic": "Gold pledged by customers at IndusInd Bank branch in Chennai replaced with fake jewellery, another 62g gold missing; bank complaint names two employees, including deputy manager who died by suicide",
@@ -140,6 +133,13 @@
       "genre": "repeated_failures",
       "style": "politics",
       "posted_at": "2026-12-18T13:18:44.694933+00:00"
+    },
+    {
+      "system": "collective_karma",
+      "subtopic": "JD(S) leader alleges large-scale irregularities in Greenko’s integrated renewable energy project, seeks CBI probe",
+      "genre": "family_disturbance",
+      "style": "business",
+      "posted_at": "2026-12-18T14:34:37.270655+00:00"
     }
   ]
 }
