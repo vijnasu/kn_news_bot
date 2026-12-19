@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-19T00:42:18.032515+00:00",
+  "last_posted_at": "2026-12-19T01:48:36.840099+00:00",
   "recent": [
-    {
-      "system": "collective_karma",
-      "subtopic": "India concludes three major trade agreements in 6 days, says Piyush Goyal",
-      "genre": "career_instability",
-      "style": "business",
-      "posted_at": "2026-12-17T09:49:22.849647+00:00"
-    },
     {
       "system": "graha_drishti",
       "subtopic": "Cyberabad sees 8.7% dip in crime, but drug seizures nearly double; 493 killed in road accidents",
@@ -140,6 +133,13 @@
       "genre": "marriage_delay",
       "style": "politics",
       "posted_at": "2026-12-19T00:42:18.032515+00:00"
+    },
+    {
+      "system": "collective_karma",
+      "subtopic": "Karnataka HC upholds Electricity Regulatory Commission’s power to review, revise tariffs to adjust subsidy deficit from State government",
+      "genre": "court_cases",
+      "style": "politics",
+      "posted_at": "2026-12-19T01:48:36.840099+00:00"
     }
   ]
 }
