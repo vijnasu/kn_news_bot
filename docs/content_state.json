@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-18T17:06:31.468492+00:00",
+  "last_posted_at": "2026-12-19T00:42:18.032515+00:00",
   "recent": [
-    {
-      "system": "shani_influence",
-      "subtopic": "60-year-old man books bus ticket to Kannur, accidentally selects wrong gender on MakeMyTrip; driver denies him ride, consumer court orders bus operator to pay Rs 10,000",
-      "genre": "political_business_enemies",
-      "style": "court",
-      "posted_at": "2026-12-17T08:48:55.569210+00:00"
-    },
     {
       "system": "collective_karma",
       "subtopic": "India concludes three major trade agreements in 6 days, says Piyush Goyal",
@@ -140,6 +133,13 @@
       "genre": "unexplained_obstacles",
       "style": "politics",
       "posted_at": "2026-12-18T17:06:31.468492+00:00"
+    },
+    {
+      "system": "mars_symbolism",
+      "subtopic": "Congress holds protest in Bengaluru against delay in drought relief, but many seniors fail to turn up",
+      "genre": "marriage_delay",
+      "style": "politics",
+      "posted_at": "2026-12-19T00:42:18.032515+00:00"
     }
   ]
 }
