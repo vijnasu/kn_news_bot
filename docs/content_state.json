@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-26T11:18:28.092929+00:00",
+  "last_posted_at": "2026-12-26T12:21:08.314674+00:00",
   "recent": [
-    {
-      "system": "collective_karma",
-      "subtopic": "Three trade deals will propel economy to new heights, says PM Modi",
-      "genre": "financial_loss",
-      "style": "finance",
-      "posted_at": "2026-12-18T04:19:45.884298+00:00"
-    },
     {
       "system": "chandra_manas",
       "subtopic": "Winter session of Parliament: Government lists six new Bills, including stricter anti-doping law",
@@ -140,6 +133,13 @@
       "genre": "sudden_health_fear",
       "style": "politics",
       "posted_at": "2026-12-26T11:18:28.092929+00:00"
+    },
+    {
+      "system": "kala_dosha",
+      "subtopic": "Manmohan Singh transformed India's economic destiny: Congress hails ex-PM on death anniversary",
+      "genre": "unexplained_obstacles",
+      "style": "politics",
+      "posted_at": "2026-12-26T12:21:08.314674+00:00"
     }
   ]
 }
