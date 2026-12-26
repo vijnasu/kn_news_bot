@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-26T10:06:20.400083+00:00",
+  "last_posted_at": "2026-12-26T11:18:28.092929+00:00",
   "recent": [
-    {
-      "system": "kala_dosha",
-      "subtopic": "Bengaluru’s illegal OFCs: Wired for connection, tangled in chaos",
-      "genre": "court_cases",
-      "style": "politics",
-      "posted_at": "2026-12-18T03:08:39.831345+00:00"
-    },
     {
       "system": "collective_karma",
       "subtopic": "Three trade deals will propel economy to new heights, says PM Modi",
@@ -140,6 +133,13 @@
       "genre": "court_cases",
       "style": "politics",
       "posted_at": "2026-12-26T10:06:20.400083+00:00"
+    },
+    {
+      "system": "mars_symbolism",
+      "subtopic": "Mallikarjun Kharge recalls his five-decade-long friendship with former CM Dharam Singh",
+      "genre": "sudden_health_fear",
+      "style": "politics",
+      "posted_at": "2026-12-26T11:18:28.092929+00:00"
     }
   ]
 }
