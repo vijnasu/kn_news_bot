@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-26T06:10:59.588841+00:00",
+  "last_posted_at": "2026-12-26T07:18:24.320293+00:00",
   "recent": [
-    {
-      "system": "graha_drishti",
-      "subtopic": "Bengaluru teen innovators showcase their research",
-      "genre": "negative_energy",
-      "style": "marriage",
-      "posted_at": "2026-12-17T16:20:05.682136+00:00"
-    },
     {
       "system": "chandra_manas",
       "subtopic": "DMK, AIADMK step up attack on Vijay over Porur land approval",
@@ -140,6 +133,13 @@
       "genre": "career_instability",
       "style": "health",
       "posted_at": "2026-12-26T06:10:59.588841+00:00"
+    },
+    {
+      "system": "collective_karma",
+      "subtopic": "MLA assures financial assistance to woman farmer after fire destroys cotton",
+      "genre": "financial_loss",
+      "style": "politics",
+      "posted_at": "2026-12-26T07:18:24.320293+00:00"
     }
   ]
 }
