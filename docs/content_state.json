@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-26T13:34:00.094964+00:00",
+  "last_posted_at": "2026-12-26T14:48:31.240118+00:00",
   "recent": [
-    {
-      "system": "shani_influence",
-      "subtopic": "Karnataka 2026: A change of guard, and the churn that followed",
-      "genre": "repeated_failures",
-      "style": "politics",
-      "posted_at": "2026-12-18T07:07:33.380709+00:00"
-    },
     {
       "system": "deva_prashna",
       "subtopic": "Day after CM Vijay hands out SUVs, Congress MLA crashes his new ride",
@@ -140,6 +133,13 @@
       "genre": "political_business_enemies",
       "style": "business",
       "posted_at": "2026-12-26T13:34:00.094964+00:00"
+    },
+    {
+      "system": "rahu_ketu",
+      "subtopic": "Harassing borrowers for loan recovery can attract up to 10 years in jail, warns Karnataka Home Minister Priyank Kharge",
+      "genre": "business_blockage",
+      "style": "politics",
+      "posted_at": "2026-12-26T14:48:31.240118+00:00"
     }
   ]
 }
