@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-26T05:06:58.836415+00:00",
+  "last_posted_at": "2026-12-26T06:10:59.588841+00:00",
   "recent": [
-    {
-      "system": "shani_influence",
-      "subtopic": "Public land is not private bounty of executive authorities to distribute at will: Karnataka High Court",
-      "genre": "career_instability",
-      "style": "land",
-      "posted_at": "2026-12-17T14:48:47.163302+00:00"
-    },
     {
       "system": "graha_drishti",
       "subtopic": "Bengaluru teen innovators showcase their research",
@@ -140,6 +133,13 @@
       "genre": "family_disturbance",
       "style": "sudden_loss",
       "posted_at": "2026-12-26T05:06:58.836415+00:00"
+    },
+    {
+      "system": "mars_symbolism",
+      "subtopic": "Karnataka orders State-wide inspections of IVF centres over illegal egg harvesting racket in Telangana",
+      "genre": "career_instability",
+      "style": "health",
+      "posted_at": "2026-12-26T06:10:59.588841+00:00"
     }
   ]
 }
