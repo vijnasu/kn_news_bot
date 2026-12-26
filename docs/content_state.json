@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-26T08:19:46.793508+00:00",
+  "last_posted_at": "2026-12-26T10:06:20.400083+00:00",
   "recent": [
-    {
-      "system": "rahu_ketu",
-      "subtopic": "Delhi High Court directs removal of encroachments from Zone ‘O’ along Yamuna river",
-      "genre": "marriage_delay",
-      "style": "land",
-      "posted_at": "2026-12-18T01:48:51.202187+00:00"
-    },
     {
       "system": "kala_dosha",
       "subtopic": "Bengaluru’s illegal OFCs: Wired for connection, tangled in chaos",
@@ -140,6 +133,13 @@
       "genre": "marriage_delay",
       "style": "politics",
       "posted_at": "2026-12-26T08:19:46.793508+00:00"
+    },
+    {
+      "system": "rahu_ketu",
+      "subtopic": "J&K CM expresses grief over 7 deaths in avalanche, boulder strike incidents",
+      "genre": "court_cases",
+      "style": "politics",
+      "posted_at": "2026-12-26T10:06:20.400083+00:00"
     }
   ]
 }
