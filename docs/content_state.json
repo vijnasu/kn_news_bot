@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-19T01:48:36.840099+00:00",
+  "last_posted_at": "2026-12-26T02:21:07.951035+00:00",
   "recent": [
-    {
-      "system": "graha_drishti",
-      "subtopic": "Cyberabad sees 8.7% dip in crime, but drug seizures nearly double; 493 killed in road accidents",
-      "genre": "business_blockage",
-      "style": "court",
-      "posted_at": "2026-12-17T11:06:07.074524+00:00"
-    },
     {
       "system": "chandra_manas",
       "subtopic": "Rahul says Congress stood firm against delimitation bill, takes dig at NCP-SP, DMK, RJD, Owaisi, Azad",
@@ -140,6 +133,13 @@
       "genre": "court_cases",
       "style": "politics",
       "posted_at": "2026-12-19T01:48:36.840099+00:00"
+    },
+    {
+      "system": "chandra_manas",
+      "subtopic": "Farmers protest private lenders over evictions amid debt crisis in Karnataka",
+      "genre": "negative_energy",
+      "style": "business",
+      "posted_at": "2026-12-26T02:21:07.951035+00:00"
     }
   ]
 }
