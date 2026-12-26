@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-26T02:21:07.951035+00:00",
+  "last_posted_at": "2026-12-26T03:48:33.651621+00:00",
   "recent": [
-    {
-      "system": "chandra_manas",
-      "subtopic": "Rahul says Congress stood firm against delimitation bill, takes dig at NCP-SP, DMK, RJD, Owaisi, Azad",
-      "genre": "family_disturbance",
-      "style": "business",
-      "posted_at": "2026-12-17T12:09:06.976804+00:00"
-    },
     {
       "system": "deva_prashna",
       "subtopic": "Chennai water crisis deepens as Metrowater orders 120 additional tankers to prepare for rising demand, identifies 4,340 streets likely to face shortages and seizes 86 illegal motors across the city",
@@ -140,6 +133,13 @@
       "genre": "negative_energy",
       "style": "business",
       "posted_at": "2026-12-26T02:21:07.951035+00:00"
+    },
+    {
+      "system": "deva_prashna",
+      "subtopic": "Anganwadi workers’ demands will be examined in next Budget, says Karnataka Chief Minister D.K. Shivakumar",
+      "genre": "unexplained_obstacles",
+      "style": "politics",
+      "posted_at": "2026-12-26T03:48:33.651621+00:00"
     }
   ]
 }
