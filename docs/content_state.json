@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-26T12:21:08.314674+00:00",
+  "last_posted_at": "2026-12-26T13:34:00.094964+00:00",
   "recent": [
-    {
-      "system": "chandra_manas",
-      "subtopic": "Winter session of Parliament: Government lists six new Bills, including stricter anti-doping law",
-      "genre": "family_disturbance",
-      "style": "business",
-      "posted_at": "2026-12-18T05:48:19.935129+00:00"
-    },
     {
       "system": "shani_influence",
       "subtopic": "Karnataka 2026: A change of guard, and the churn that followed",
@@ -140,6 +133,13 @@
       "genre": "unexplained_obstacles",
       "style": "politics",
       "posted_at": "2026-12-26T12:21:08.314674+00:00"
+    },
+    {
+      "system": "shani_influence",
+      "subtopic": "Shivamogga woman’s death in Manipal hospital suspected to be due to Kyasanur Forest Disease",
+      "genre": "political_business_enemies",
+      "style": "business",
+      "posted_at": "2026-12-26T13:34:00.094964+00:00"
     }
   ]
 }
