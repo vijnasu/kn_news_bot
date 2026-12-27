@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-27T04:19:39.189816+00:00",
+  "last_posted_at": "2026-12-27T05:34:15.338367+00:00",
   "recent": [
-    {
-      "system": "deva_prashna",
-      "subtopic": "State govt. will extend support to dairy farming, sericulture: Karnataka CM D.K. Shivakumar",
-      "genre": "negative_energy",
-      "style": "politics",
-      "posted_at": "2026-12-18T15:48:41.312143+00:00"
-    },
     {
       "system": "rahu_ketu",
       "subtopic": "Forest Department will study ‘unusual’ elephant behaviour before deciding on action, says Karnataka Chief Minister D.K. Shivakumar",
@@ -140,6 +133,13 @@
       "genre": "marriage_delay",
       "style": "sudden_loss",
       "posted_at": "2026-12-27T04:19:39.189816+00:00"
+    },
+    {
+      "system": "rahu_ketu",
+      "subtopic": "A Chennai RTI applicant seeks details of expenditure on a proposed Foreshore Estate township, but TN Housing Board responds with a Rs 1.10 lakh dues reminder instead; information commission orders board to pay Rs 25,000 compensation and provide the records free of charge",
+      "genre": "court_cases",
+      "style": "land",
+      "posted_at": "2026-12-27T05:34:15.338367+00:00"
     }
   ]
 }
