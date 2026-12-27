@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-27T09:34:11.812259+00:00",
+  "last_posted_at": "2026-12-27T10:48:27.870019+00:00",
   "recent": [
-    {
-      "system": "chandra_manas",
-      "subtopic": "Farmers protest private lenders over evictions amid debt crisis in Karnataka",
-      "genre": "negative_energy",
-      "style": "business",
-      "posted_at": "2026-12-26T02:21:07.951035+00:00"
-    },
     {
       "system": "deva_prashna",
       "subtopic": "Anganwadi workers’ demands will be examined in next Budget, says Karnataka Chief Minister D.K. Shivakumar",
@@ -140,6 +133,13 @@
       "genre": "repeated_failures",
       "style": "weather_extreme",
       "posted_at": "2026-12-27T09:34:11.812259+00:00"
+    },
+    {
+      "system": "graha_drishti",
+      "subtopic": "Defeat BJP-RSS ideological offensive, Raja tells cadres at party’s 102nd foundation day",
+      "genre": "unexplained_obstacles",
+      "style": "politics",
+      "posted_at": "2026-12-27T10:48:27.870019+00:00"
     }
   ]
 }
