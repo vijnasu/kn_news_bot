@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-27T10:48:27.870019+00:00",
+  "last_posted_at": "2026-12-27T12:09:28.858144+00:00",
   "recent": [
-    {
-      "system": "deva_prashna",
-      "subtopic": "Anganwadi workers’ demands will be examined in next Budget, says Karnataka Chief Minister D.K. Shivakumar",
-      "genre": "unexplained_obstacles",
-      "style": "politics",
-      "posted_at": "2026-12-26T03:48:33.651621+00:00"
-    },
     {
       "system": "rahu_ketu",
       "subtopic": "Crow deaths resurface in Adyar park for the third time this year",
@@ -140,6 +133,13 @@
       "genre": "unexplained_obstacles",
       "style": "politics",
       "posted_at": "2026-12-27T10:48:27.870019+00:00"
+    },
+    {
+      "system": "chandra_manas",
+      "subtopic": "RTI activist shot dead by three motorcycle-borne men in Delhi’s Dwarka",
+      "genre": "political_business_enemies",
+      "style": "health",
+      "posted_at": "2026-12-27T12:09:28.858144+00:00"
     }
   ]
 }
