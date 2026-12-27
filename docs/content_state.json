@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-27T08:08:51.527472+00:00",
+  "last_posted_at": "2026-12-27T09:34:11.812259+00:00",
   "recent": [
-    {
-      "system": "collective_karma",
-      "subtopic": "Karnataka HC upholds Electricity Regulatory Commission’s power to review, revise tariffs to adjust subsidy deficit from State government",
-      "genre": "court_cases",
-      "style": "politics",
-      "posted_at": "2026-12-19T01:48:36.840099+00:00"
-    },
     {
       "system": "chandra_manas",
       "subtopic": "Farmers protest private lenders over evictions amid debt crisis in Karnataka",
@@ -140,6 +133,13 @@
       "genre": "sudden_health_fear",
       "style": "marriage",
       "posted_at": "2026-12-27T08:08:51.527472+00:00"
+    },
+    {
+      "system": "kala_dosha",
+      "subtopic": "Anbumani slams Ennore–Puducherry sea link as ‘ecological disaster’",
+      "genre": "repeated_failures",
+      "style": "weather_extreme",
+      "posted_at": "2026-12-27T09:34:11.812259+00:00"
     }
   ]
 }
