@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-27T14:33:57.165676+00:00",
+  "last_posted_at": "2026-12-27T15:48:35.307142+00:00",
   "recent": [
-    {
-      "system": "collective_karma",
-      "subtopic": "MLA assures financial assistance to woman farmer after fire destroys cotton",
-      "genre": "financial_loss",
-      "style": "politics",
-      "posted_at": "2026-12-26T07:18:24.320293+00:00"
-    },
     {
       "system": "chandra_manas",
       "subtopic": "50 acres to be donated for setting up Knowledge City in Jewargi: Ajay Dharam Singh",
@@ -140,6 +133,13 @@
       "genre": "repeated_failures",
       "style": "politics",
       "posted_at": "2026-12-27T14:33:57.165676+00:00"
+    },
+    {
+      "system": "collective_karma",
+      "subtopic": "Cyclist’s sudden death shocks cycling community in Mysuru",
+      "genre": "career_instability",
+      "style": "health",
+      "posted_at": "2026-12-27T15:48:35.307142+00:00"
     }
   ]
 }
