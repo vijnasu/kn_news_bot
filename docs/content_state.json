@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-27T06:48:26.304821+00:00",
+  "last_posted_at": "2026-12-27T08:08:51.527472+00:00",
   "recent": [
-    {
-      "system": "mars_symbolism",
-      "subtopic": "Congress holds protest in Bengaluru against delay in drought relief, but many seniors fail to turn up",
-      "genre": "marriage_delay",
-      "style": "politics",
-      "posted_at": "2026-12-19T00:42:18.032515+00:00"
-    },
     {
       "system": "collective_karma",
       "subtopic": "Karnataka HC upholds Electricity Regulatory Commission’s power to review, revise tariffs to adjust subsidy deficit from State government",
@@ -140,6 +133,13 @@
       "genre": "career_instability",
       "style": "health",
       "posted_at": "2026-12-27T06:48:26.304821+00:00"
+    },
+    {
+      "system": "collective_karma",
+      "subtopic": "Four killed as car rams into sugarcane-loaded truck in Belagavi",
+      "genre": "sudden_health_fear",
+      "style": "marriage",
+      "posted_at": "2026-12-27T08:08:51.527472+00:00"
     }
   ]
 }
