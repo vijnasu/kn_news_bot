@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-26T16:07:11.902519+00:00",
+  "last_posted_at": "2026-12-27T00:46:25.567993+00:00",
   "recent": [
-    {
-      "system": "rahu_ketu",
-      "subtopic": "HC to hear pleas challenging EPS leadership today",
-      "genre": "sudden_health_fear",
-      "style": "politics",
-      "posted_at": "2026-12-18T09:19:23.538942+00:00"
-    },
     {
       "system": "graha_drishti",
       "subtopic": "Move SC against proposal forAlmatti dam height increase: BJP Telangana suggests CM Revanth",
@@ -140,6 +133,13 @@
       "genre": "marriage_delay",
       "style": "politics",
       "posted_at": "2026-12-26T16:07:11.902519+00:00"
+    },
+    {
+      "system": "chandra_manas",
+      "subtopic": "Karnataka records 80 deaths, 265 injured cases among underage drivers in road accidents in 2025",
+      "genre": "court_cases",
+      "style": "court",
+      "posted_at": "2026-12-27T00:46:25.567993+00:00"
     }
   ]
 }
