@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-27T05:34:15.338367+00:00",
+  "last_posted_at": "2026-12-27T06:48:26.304821+00:00",
   "recent": [
-    {
-      "system": "rahu_ketu",
-      "subtopic": "Forest Department will study ‘unusual’ elephant behaviour before deciding on action, says Karnataka Chief Minister D.K. Shivakumar",
-      "genre": "unexplained_obstacles",
-      "style": "politics",
-      "posted_at": "2026-12-18T17:06:31.468492+00:00"
-    },
     {
       "system": "mars_symbolism",
       "subtopic": "Congress holds protest in Bengaluru against delay in drought relief, but many seniors fail to turn up",
@@ -140,6 +133,13 @@
       "genre": "court_cases",
       "style": "land",
       "posted_at": "2026-12-27T05:34:15.338367+00:00"
+    },
+    {
+      "system": "deva_prashna",
+      "subtopic": "Four died, one injured in Belagavi road accident on NH-48",
+      "genre": "career_instability",
+      "style": "health",
+      "posted_at": "2026-12-27T06:48:26.304821+00:00"
     }
   ]
 }
