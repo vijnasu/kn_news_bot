@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-28T13:08:06.499981+00:00",
+  "last_posted_at": "2026-12-28T14:48:44.420187+00:00",
   "recent": [
-    {
-      "system": "deva_prashna",
-      "subtopic": "Four died, one injured in Belagavi road accident on NH-48",
-      "genre": "career_instability",
-      "style": "health",
-      "posted_at": "2026-12-27T06:48:26.304821+00:00"
-    },
     {
       "system": "collective_karma",
       "subtopic": "Four killed as car rams into sugarcane-loaded truck in Belagavi",
@@ -140,6 +133,13 @@
       "genre": "financial_loss",
       "style": "business",
       "posted_at": "2026-12-28T13:08:06.499981+00:00"
+    },
+    {
+      "system": "collective_karma",
+      "subtopic": "Bengaluru Police Commissioner’s digital signature reportedly forged; staffer booked in arms NOC scam",
+      "genre": "unexplained_obstacles",
+      "style": "finance",
+      "posted_at": "2026-12-28T14:48:44.420187+00:00"
     }
   ]
 }
