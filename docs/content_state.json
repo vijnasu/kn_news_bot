@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-28T06:49:05.422988+00:00",
+  "last_posted_at": "2026-12-28T08:10:55.239234+00:00",
   "recent": [
-    {
-      "system": "chandra_manas",
-      "subtopic": "Karnataka records 80 deaths, 265 injured cases among underage drivers in road accidents in 2025",
-      "genre": "court_cases",
-      "style": "court",
-      "posted_at": "2026-12-27T00:46:25.567993+00:00"
-    },
     {
       "system": "shani_influence",
       "subtopic": "Being pressured to give up ancestral village along southern coast, say Nicobar islanders",
@@ -140,6 +133,13 @@
       "genre": "financial_loss",
       "style": "health",
       "posted_at": "2026-12-28T06:49:05.422988+00:00"
+    },
+    {
+      "system": "deva_prashna",
+      "subtopic": "Rajya Sabha clears Appropriation Bill; Finance Minister defends corporate tax cut",
+      "genre": "repeated_failures",
+      "style": "business",
+      "posted_at": "2026-12-28T08:10:55.239234+00:00"
     }
   ]
 }
