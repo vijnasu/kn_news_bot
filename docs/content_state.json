@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-28T08:10:55.239234+00:00",
+  "last_posted_at": "2026-12-28T09:23:04.364327+00:00",
   "recent": [
-    {
-      "system": "shani_influence",
-      "subtopic": "Being pressured to give up ancestral village along southern coast, say Nicobar islanders",
-      "genre": "repeated_failures",
-      "style": "politics",
-      "posted_at": "2026-12-27T01:48:22.939565+00:00"
-    },
     {
       "system": "mars_symbolism",
       "subtopic": "Karnataka Anganwadi workers call off protest after govt agrees to consider honorarium hike in Budget",
@@ -140,6 +133,13 @@
       "genre": "repeated_failures",
       "style": "business",
       "posted_at": "2026-12-28T08:10:55.239234+00:00"
+    },
+    {
+      "system": "collective_karma",
+      "subtopic": "MP Yaduveer Wadiyar to urge NHAI to review safety measures on Bengaluru-Mysuru highway",
+      "genre": "career_instability",
+      "style": "politics",
+      "posted_at": "2026-12-28T09:23:04.364327+00:00"
     }
   ]
 }
