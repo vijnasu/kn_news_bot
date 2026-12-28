@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-28T10:34:33.120111+00:00",
+  "last_posted_at": "2026-12-28T11:48:22.514648+00:00",
   "recent": [
-    {
-      "system": "kala_dosha",
-      "subtopic": "Nine killed as car with two families returning from Tirupati crashes on Bengaluru–Mysuru highway",
-      "genre": "marriage_delay",
-      "style": "sudden_loss",
-      "posted_at": "2026-12-27T04:19:39.189816+00:00"
-    },
     {
       "system": "rahu_ketu",
       "subtopic": "A Chennai RTI applicant seeks details of expenditure on a proposed Foreshore Estate township, but TN Housing Board responds with a Rs 1.10 lakh dues reminder instead; information commission orders board to pay Rs 25,000 compensation and provide the records free of charge",
@@ -140,6 +133,13 @@
       "genre": "sudden_health_fear",
       "style": "business",
       "posted_at": "2026-12-28T10:34:33.120111+00:00"
+    },
+    {
+      "system": "rahu_ketu",
+      "subtopic": "Farmers in Karnataka’s Chitradurga depend on Vani Vilas Sagar backwater, borewells to keep plantations alive",
+      "genre": "family_disturbance",
+      "style": "politics",
+      "posted_at": "2026-12-28T11:48:22.514648+00:00"
     }
   ]
 }
