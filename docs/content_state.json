@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-28T04:37:51.428203+00:00",
+  "last_posted_at": "2026-12-28T05:48:28.370112+00:00",
   "recent": [
-    {
-      "system": "rahu_ketu",
-      "subtopic": "Harassing borrowers for loan recovery can attract up to 10 years in jail, warns Karnataka Home Minister Priyank Kharge",
-      "genre": "business_blockage",
-      "style": "politics",
-      "posted_at": "2026-12-26T14:48:31.240118+00:00"
-    },
     {
       "system": "deva_prashna",
       "subtopic": "Five members of Chincholi family killed in Ayodhya accident laid to rest on their farmland",
@@ -140,6 +133,13 @@
       "genre": "business_blockage",
       "style": "health",
       "posted_at": "2026-12-28T04:37:51.428203+00:00"
+    },
+    {
+      "system": "chandra_manas",
+      "subtopic": "A Tamil Nadu man was fired by United India Insurance in 1999 for failing to meet performance targets; 27 years later, he has won pension battle, with Madras high court ruling that termination for poor performance without misconduct cannot disqualify him from pensionary benefits",
+      "genre": "negative_energy",
+      "style": "court",
+      "posted_at": "2026-12-28T05:48:28.370112+00:00"
     }
   ]
 }
