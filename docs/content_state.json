@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-29T06:52:30.159483+00:00",
+  "last_posted_at": "2026-12-29T08:10:08.651165+00:00",
   "recent": [
-    {
-      "system": "collective_karma",
-      "subtopic": "Cyclist’s sudden death shocks cycling community in Mysuru",
-      "genre": "career_instability",
-      "style": "health",
-      "posted_at": "2026-12-27T15:48:35.307142+00:00"
-    },
     {
       "system": "shani_influence",
       "subtopic": "JD(S) leader sees over ₹12 crore funds diversion in Health Department in Kalaburagi",
@@ -140,6 +133,13 @@
       "genre": "sudden_health_fear",
       "style": "politics",
       "posted_at": "2026-12-29T06:52:30.159483+00:00"
+    },
+    {
+      "system": "shani_influence",
+      "subtopic": "Disaster preparedness measures led to sharp decline in deaths: Nityanand Rai",
+      "genre": "family_disturbance",
+      "style": "politics",
+      "posted_at": "2026-12-29T08:10:08.651165+00:00"
     }
   ]
 }
