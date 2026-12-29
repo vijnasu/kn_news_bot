@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-28T17:06:27.023210+00:00",
+  "last_posted_at": "2026-12-29T00:56:14.293085+00:00",
   "recent": [
-    {
-      "system": "kala_dosha",
-      "subtopic": "Anbumani slams Ennore–Puducherry sea link as ‘ecological disaster’",
-      "genre": "repeated_failures",
-      "style": "weather_extreme",
-      "posted_at": "2026-12-27T09:34:11.812259+00:00"
-    },
     {
       "system": "graha_drishti",
       "subtopic": "Defeat BJP-RSS ideological offensive, Raja tells cadres at party’s 102nd foundation day",
@@ -140,6 +133,13 @@
       "genre": "sudden_health_fear",
       "style": "land",
       "posted_at": "2026-12-28T17:06:27.023210+00:00"
+    },
+    {
+      "system": "deva_prashna",
+      "subtopic": "Tamil Nadu Grama Bank suspends mobile application over cyber threat",
+      "genre": "court_cases",
+      "style": "finance",
+      "posted_at": "2026-12-29T00:56:14.293085+00:00"
     }
   ]
 }
