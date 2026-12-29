@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-29T08:10:08.651165+00:00",
+  "last_posted_at": "2026-12-29T09:20:12.497273+00:00",
   "recent": [
-    {
-      "system": "shani_influence",
-      "subtopic": "JD(S) leader sees over ₹12 crore funds diversion in Health Department in Kalaburagi",
-      "genre": "unexplained_obstacles",
-      "style": "health",
-      "posted_at": "2026-12-27T17:18:33.016662+00:00"
-    },
     {
       "system": "chandra_manas",
       "subtopic": "T.N. govt. orders changes to Muthalvar Padaippagam after row over ‘TVK colours’",
@@ -140,6 +133,13 @@
       "genre": "family_disturbance",
       "style": "politics",
       "posted_at": "2026-12-29T08:10:08.651165+00:00"
+    },
+    {
+      "system": "chandra_manas",
+      "subtopic": "Nearly half of India’s road deaths involve two-wheelers, but helmet use remains low",
+      "genre": "financial_loss",
+      "style": "sudden_loss",
+      "posted_at": "2026-12-29T09:20:12.497273+00:00"
     }
   ]
 }
