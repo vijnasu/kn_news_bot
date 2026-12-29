@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-29T00:56:14.293085+00:00",
+  "last_posted_at": "2026-12-29T03:28:26.079982+00:00",
   "recent": [
-    {
-      "system": "graha_drishti",
-      "subtopic": "Defeat BJP-RSS ideological offensive, Raja tells cadres at party’s 102nd foundation day",
-      "genre": "unexplained_obstacles",
-      "style": "politics",
-      "posted_at": "2026-12-27T10:48:27.870019+00:00"
-    },
     {
       "system": "chandra_manas",
       "subtopic": "RTI activist shot dead by three motorcycle-borne men in Delhi’s Dwarka",
@@ -140,6 +133,13 @@
       "genre": "court_cases",
       "style": "finance",
       "posted_at": "2026-12-29T00:56:14.293085+00:00"
+    },
+    {
+      "system": "chandra_manas",
+      "subtopic": "He quit his Zoho job, sold his family's car still under EMI, and invested Rs 50,000 in business he barely understood; nearly a decade later, Chennai techie's dairy venture earns Rs 3.5 crore a month and collects milk from 5,500 farmers across 110 villages",
+      "genre": "career_instability",
+      "style": "business",
+      "posted_at": "2026-12-29T03:28:26.079982+00:00"
     }
   ]
 }
