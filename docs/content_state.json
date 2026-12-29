@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-29T12:23:20.099157+00:00",
+  "last_posted_at": "2026-12-29T13:34:38.417532+00:00",
   "recent": [
-    {
-      "system": "collective_karma",
-      "subtopic": "Six young cricketers killed in a road accident in Kurnool district",
-      "genre": "sudden_health_fear",
-      "style": "finance",
-      "posted_at": "2026-12-28T03:37:31.795354+00:00"
-    },
     {
       "system": "mars_symbolism",
       "subtopic": "Main accused in RTI activist's murder shot in police encounter in Delhi's Dwarka; three arrested",
@@ -140,6 +133,13 @@
       "genre": "marriage_delay",
       "style": "business",
       "posted_at": "2026-12-29T12:23:20.099157+00:00"
+    },
+    {
+      "system": "shani_influence",
+      "subtopic": "Former Karnataka minister R.L. Jalappa’s daughter-in-law arrested in ₹45 lakh medical seat fraud case",
+      "genre": "career_instability",
+      "style": "politics",
+      "posted_at": "2026-12-29T13:34:38.417532+00:00"
     }
   ]
 }
