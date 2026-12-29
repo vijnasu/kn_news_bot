@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-29T05:50:18.379777+00:00",
+  "last_posted_at": "2026-12-29T06:52:30.159483+00:00",
   "recent": [
-    {
-      "system": "kala_dosha",
-      "subtopic": "Modi’s trade agreements will boost jobs and economic growth, says Bommai",
-      "genre": "repeated_failures",
-      "style": "politics",
-      "posted_at": "2026-12-27T14:33:57.165676+00:00"
-    },
     {
       "system": "collective_karma",
       "subtopic": "Cyclist’s sudden death shocks cycling community in Mysuru",
@@ -140,6 +133,13 @@
       "genre": "unexplained_obstacles",
       "style": "politics",
       "posted_at": "2026-12-29T05:50:18.379777+00:00"
+    },
+    {
+      "system": "deva_prashna",
+      "subtopic": "Tamil Nadu declares all 38 districts drought-hit, announces Rs 6,000 crore relief package; Rs 3,000 crore earmarked for farmers and drinking water, another Rs 3,000 crore for rural jobs",
+      "genre": "sudden_health_fear",
+      "style": "politics",
+      "posted_at": "2026-12-29T06:52:30.159483+00:00"
     }
   ]
 }
