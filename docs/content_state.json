@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-29T03:28:26.079982+00:00",
+  "last_posted_at": "2026-12-29T04:46:03.113743+00:00",
   "recent": [
-    {
-      "system": "chandra_manas",
-      "subtopic": "RTI activist shot dead by three motorcycle-borne men in Delhi’s Dwarka",
-      "genre": "political_business_enemies",
-      "style": "health",
-      "posted_at": "2026-12-27T12:09:28.858144+00:00"
-    },
     {
       "system": "deva_prashna",
       "subtopic": "Only two stanzas of Vande Mataram to be sung at official functions: Shivraj Tangadagi",
@@ -140,6 +133,13 @@
       "genre": "career_instability",
       "style": "business",
       "posted_at": "2026-12-29T03:28:26.079982+00:00"
+    },
+    {
+      "system": "graha_drishti",
+      "subtopic": "In 2026, India’s space economy fell out of step with the space programme",
+      "genre": "business_blockage",
+      "style": "finance",
+      "posted_at": "2026-12-29T04:46:03.113743+00:00"
     }
   ]
 }
