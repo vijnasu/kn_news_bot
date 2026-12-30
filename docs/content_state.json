@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-30T01:48:35.268588+00:00",
+  "last_posted_at": "2026-12-30T03:08:36.351760+00:00",
   "recent": [
-    {
-      "system": "collective_karma",
-      "subtopic": "MP Yaduveer Wadiyar to urge NHAI to review safety measures on Bengaluru-Mysuru highway",
-      "genre": "career_instability",
-      "style": "politics",
-      "posted_at": "2026-12-28T09:23:04.364327+00:00"
-    },
     {
       "system": "shani_influence",
       "subtopic": "Tamil Nadu CM Vijay chairs all-party meeting on Mekedatu; Udhayanidhi against talks with Karnataka",
@@ -140,6 +133,13 @@
       "genre": "family_disturbance",
       "style": "scandal",
       "posted_at": "2026-12-30T01:48:35.268588+00:00"
+    },
+    {
+      "system": "collective_karma",
+      "subtopic": "Why has urban India declared a war on illegal hoardings? | Explained",
+      "genre": "career_instability",
+      "style": "court",
+      "posted_at": "2026-12-30T03:08:36.351760+00:00"
     }
   ]
 }
