@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-30T07:48:38.984543+00:00",
+  "last_posted_at": "2026-12-30T09:07:59.643469+00:00",
   "recent": [
-    {
-      "system": "mars_symbolism",
-      "subtopic": "Left parties condemn U.S. attack on Cuba, urge India to press Washington to halt aggression",
-      "genre": "sudden_health_fear",
-      "style": "land",
-      "posted_at": "2026-12-28T17:06:27.023210+00:00"
-    },
     {
       "system": "deva_prashna",
       "subtopic": "Tamil Nadu Grama Bank suspends mobile application over cyber threat",
@@ -140,6 +133,13 @@
       "genre": "family_disturbance",
       "style": "scandal",
       "posted_at": "2026-12-30T07:48:38.984543+00:00"
+    },
+    {
+      "system": "shani_influence",
+      "subtopic": "Parliament Winter Session Day 7 updates: Parliament adjourned sine die, ending the shortest Winter Session",
+      "genre": "marriage_delay",
+      "style": "politics",
+      "posted_at": "2026-12-30T09:07:59.643469+00:00"
     }
   ]
 }
