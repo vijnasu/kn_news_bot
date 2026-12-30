@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-30T00:44:59.685713+00:00",
+  "last_posted_at": "2026-12-30T01:48:35.268588+00:00",
   "recent": [
-    {
-      "system": "deva_prashna",
-      "subtopic": "Rajya Sabha clears Appropriation Bill; Finance Minister defends corporate tax cut",
-      "genre": "repeated_failures",
-      "style": "business",
-      "posted_at": "2026-12-28T08:10:55.239234+00:00"
-    },
     {
       "system": "collective_karma",
       "subtopic": "MP Yaduveer Wadiyar to urge NHAI to review safety measures on Bengaluru-Mysuru highway",
@@ -140,6 +133,13 @@
       "genre": "negative_energy",
       "style": "politics",
       "posted_at": "2026-12-30T00:44:59.685713+00:00"
+    },
+    {
+      "system": "chandra_manas",
+      "subtopic": "A year of protests and online mobilisation that pushed Delhi Police to rethink policing",
+      "genre": "family_disturbance",
+      "style": "scandal",
+      "posted_at": "2026-12-30T01:48:35.268588+00:00"
     }
   ]
 }
