@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-30T03:08:36.351760+00:00",
+  "last_posted_at": "2026-12-30T04:20:57.089316+00:00",
   "recent": [
-    {
-      "system": "shani_influence",
-      "subtopic": "Tamil Nadu CM Vijay chairs all-party meeting on Mekedatu; Udhayanidhi against talks with Karnataka",
-      "genre": "sudden_health_fear",
-      "style": "business",
-      "posted_at": "2026-12-28T10:34:33.120111+00:00"
-    },
     {
       "system": "rahu_ketu",
       "subtopic": "Farmers in Karnataka’s Chitradurga depend on Vani Vilas Sagar backwater, borewells to keep plantations alive",
@@ -140,6 +133,13 @@
       "genre": "career_instability",
       "style": "court",
       "posted_at": "2026-12-30T03:08:36.351760+00:00"
+    },
+    {
+      "system": "shani_influence",
+      "subtopic": "SEC orders civic polls in ballot papers in Bengaluru",
+      "genre": "unexplained_obstacles",
+      "style": "health",
+      "posted_at": "2026-12-30T04:20:57.089316+00:00"
     }
   ]
 }
