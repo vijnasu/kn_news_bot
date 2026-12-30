@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-30T05:34:35.261820+00:00",
+  "last_posted_at": "2026-12-30T06:44:25.952466+00:00",
   "recent": [
-    {
-      "system": "kala_dosha",
-      "subtopic": "Parliament approves 3 GST amendment bills",
-      "genre": "financial_loss",
-      "style": "business",
-      "posted_at": "2026-12-28T13:08:06.499981+00:00"
-    },
     {
       "system": "collective_karma",
       "subtopic": "Bengaluru Police Commissioner’s digital signature reportedly forged; staffer booked in arms NOC scam",
@@ -140,6 +133,13 @@
       "genre": "political_business_enemies",
       "style": "politics",
       "posted_at": "2026-12-30T05:34:35.261820+00:00"
+    },
+    {
+      "system": "graha_drishti",
+      "subtopic": "Congress sets up coordination panel in Karnataka for healthy government-party relations",
+      "genre": "sudden_health_fear",
+      "style": "politics",
+      "posted_at": "2026-12-30T06:44:25.952466+00:00"
     }
   ]
 }
