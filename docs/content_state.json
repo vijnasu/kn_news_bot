@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-30T11:48:28.852945+00:00",
+  "last_posted_at": "2026-12-30T13:07:11.425492+00:00",
   "recent": [
-    {
-      "system": "graha_drishti",
-      "subtopic": "In 2026, India’s space economy fell out of step with the space programme",
-      "genre": "business_blockage",
-      "style": "finance",
-      "posted_at": "2026-12-29T04:46:03.113743+00:00"
-    },
     {
       "system": "collective_karma",
       "subtopic": "CPI(M) urges Karnataka government to hold public consultation before developing two islands on Phalguni river for tourism purposes",
@@ -140,6 +133,13 @@
       "genre": "financial_loss",
       "style": "politics",
       "posted_at": "2026-12-30T11:48:28.852945+00:00"
+    },
+    {
+      "system": "mars_symbolism",
+      "subtopic": "Curbs on borewell drilling relaxed in ₹6,000-crore rural development scheme in Karnataka",
+      "genre": "court_cases",
+      "style": "politics",
+      "posted_at": "2026-12-30T13:07:11.425492+00:00"
     }
   ]
 }
