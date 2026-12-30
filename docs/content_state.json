@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-30T14:08:16.302492+00:00",
+  "last_posted_at": "2026-12-30T15:19:21.216818+00:00",
   "recent": [
-    {
-      "system": "deva_prashna",
-      "subtopic": "Tamil Nadu declares all 38 districts drought-hit, announces Rs 6,000 crore relief package; Rs 3,000 crore earmarked for farmers and drinking water, another Rs 3,000 crore for rural jobs",
-      "genre": "sudden_health_fear",
-      "style": "politics",
-      "posted_at": "2026-12-29T06:52:30.159483+00:00"
-    },
     {
       "system": "shani_influence",
       "subtopic": "Disaster preparedness measures led to sharp decline in deaths: Nityanand Rai",
@@ -140,6 +133,13 @@
       "genre": "negative_energy",
       "style": "politics",
       "posted_at": "2026-12-30T14:08:16.302492+00:00"
+    },
+    {
+      "system": "shani_influence",
+      "subtopic": "Andhra student found murdered in JNU hostel room; no weapon recovered, police probe circumstances",
+      "genre": "career_instability",
+      "style": "health",
+      "posted_at": "2026-12-30T15:19:21.216818+00:00"
     }
   ]
 }
