@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-30T10:18:33.443247+00:00",
+  "last_posted_at": "2026-12-30T11:48:28.852945+00:00",
   "recent": [
-    {
-      "system": "chandra_manas",
-      "subtopic": "He quit his Zoho job, sold his family's car still under EMI, and invested Rs 50,000 in business he barely understood; nearly a decade later, Chennai techie's dairy venture earns Rs 3.5 crore a month and collects milk from 5,500 farmers across 110 villages",
-      "genre": "career_instability",
-      "style": "business",
-      "posted_at": "2026-12-29T03:28:26.079982+00:00"
-    },
     {
       "system": "graha_drishti",
       "subtopic": "In 2026, India’s space economy fell out of step with the space programme",
@@ -140,6 +133,13 @@
       "genre": "political_business_enemies",
       "style": "finance",
       "posted_at": "2026-12-30T10:18:33.443247+00:00"
+    },
+    {
+      "system": "chandra_manas",
+      "subtopic": "ISRO plans 14 launches in 2027: Minister Jitendra Singh",
+      "genre": "financial_loss",
+      "style": "politics",
+      "posted_at": "2026-12-30T11:48:28.852945+00:00"
     }
   ]
 }
