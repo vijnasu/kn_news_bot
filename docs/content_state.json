@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-30T04:20:57.089316+00:00",
+  "last_posted_at": "2026-12-30T05:34:35.261820+00:00",
   "recent": [
-    {
-      "system": "rahu_ketu",
-      "subtopic": "Farmers in Karnataka’s Chitradurga depend on Vani Vilas Sagar backwater, borewells to keep plantations alive",
-      "genre": "family_disturbance",
-      "style": "politics",
-      "posted_at": "2026-12-28T11:48:22.514648+00:00"
-    },
     {
       "system": "kala_dosha",
       "subtopic": "Parliament approves 3 GST amendment bills",
@@ -140,6 +133,13 @@
       "genre": "unexplained_obstacles",
       "style": "health",
       "posted_at": "2026-12-30T04:20:57.089316+00:00"
+    },
+    {
+      "system": "kala_dosha",
+      "subtopic": "DSS seeks action over threat to Karnataka Home Minister Priyank Kharge by Mangaluru-based person",
+      "genre": "political_business_enemies",
+      "style": "politics",
+      "posted_at": "2026-12-30T05:34:35.261820+00:00"
     }
   ]
 }
