@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-30T15:19:21.216818+00:00",
+  "last_posted_at": "2026-12-30T16:48:41.918049+00:00",
   "recent": [
-    {
-      "system": "shani_influence",
-      "subtopic": "Disaster preparedness measures led to sharp decline in deaths: Nityanand Rai",
-      "genre": "family_disturbance",
-      "style": "politics",
-      "posted_at": "2026-12-29T08:10:08.651165+00:00"
-    },
     {
       "system": "chandra_manas",
       "subtopic": "Nearly half of India’s road deaths involve two-wheelers, but helmet use remains low",
@@ -140,6 +133,13 @@
       "genre": "career_instability",
       "style": "health",
       "posted_at": "2026-12-30T15:19:21.216818+00:00"
+    },
+    {
+      "system": "graha_drishti",
+      "subtopic": "Hinduja Leyland Finance merger with NDL Ventures completed",
+      "genre": "business_blockage",
+      "style": "business",
+      "posted_at": "2026-12-30T16:48:41.918049+00:00"
     }
   ]
 }
