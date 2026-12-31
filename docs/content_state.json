@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-30T16:48:41.918049+00:00",
+  "last_posted_at": "2026-12-31T00:42:53.009148+00:00",
   "recent": [
-    {
-      "system": "chandra_manas",
-      "subtopic": "Nearly half of India’s road deaths involve two-wheelers, but helmet use remains low",
-      "genre": "financial_loss",
-      "style": "sudden_loss",
-      "posted_at": "2026-12-29T09:20:12.497273+00:00"
-    },
     {
       "system": "kala_dosha",
       "subtopic": "India's TFR 2.0 as per NFHS-6; no panel set up on declining fertility: Nadda",
@@ -140,6 +133,13 @@
       "genre": "business_blockage",
       "style": "business",
       "posted_at": "2026-12-30T16:48:41.918049+00:00"
+    },
+    {
+      "system": "collective_karma",
+      "subtopic": "Centre approves drought assistance of ₹3,957.83 crore to Karnataka, but deducts SDRF of ₹1,195.55 crore",
+      "genre": "financial_loss",
+      "style": "politics",
+      "posted_at": "2026-12-31T00:42:53.009148+00:00"
     }
   ]
 }
