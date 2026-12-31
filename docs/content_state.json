@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-31T02:09:56.543629+00:00",
+  "last_posted_at": "2026-12-31T03:20:42.392545+00:00",
   "recent": [
-    {
-      "system": "collective_karma",
-      "subtopic": "Belagavi district receives third prize for excellence in Implementing ‘Jal Jeevan Mission’",
-      "genre": "marriage_delay",
-      "style": "business",
-      "posted_at": "2026-12-29T12:23:20.099157+00:00"
-    },
     {
       "system": "shani_influence",
       "subtopic": "Former Karnataka minister R.L. Jalappa’s daughter-in-law arrested in ₹45 lakh medical seat fraud case",
@@ -140,6 +133,13 @@
       "genre": "sudden_health_fear",
       "style": "politics",
       "posted_at": "2026-12-31T02:09:56.543629+00:00"
+    },
+    {
+      "system": "chandra_manas",
+      "subtopic": "Fire in Hassan Institute of Medical Sciences’ cellar triggers panic",
+      "genre": "career_instability",
+      "style": "fear",
+      "posted_at": "2026-12-31T03:20:42.392545+00:00"
     }
   ]
 }
