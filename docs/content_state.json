@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-31T11:48:29.165803+00:00",
+  "last_posted_at": "2026-12-31T13:07:00.029054+00:00",
   "recent": [
-    {
-      "system": "kala_dosha",
-      "subtopic": "DSS seeks action over threat to Karnataka Home Minister Priyank Kharge by Mangaluru-based person",
-      "genre": "political_business_enemies",
-      "style": "politics",
-      "posted_at": "2026-12-30T05:34:35.261820+00:00"
-    },
     {
       "system": "graha_drishti",
       "subtopic": "Congress sets up coordination panel in Karnataka for healthy government-party relations",
@@ -140,6 +133,13 @@
       "genre": "unexplained_obstacles",
       "style": "politics",
       "posted_at": "2026-12-31T11:48:29.165803+00:00"
+    },
+    {
+      "system": "shani_influence",
+      "subtopic": "'Land not handed over, files not moving': DMK MP P Wilson flags 14 NH projects worth Rs 7,846 crore delayed under TVK govt",
+      "genre": "business_blockage",
+      "style": "politics",
+      "posted_at": "2026-12-31T13:07:00.029054+00:00"
     }
   ]
 }
