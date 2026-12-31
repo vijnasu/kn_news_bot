@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-31T09:07:58.328934+00:00",
+  "last_posted_at": "2026-12-31T10:34:33.721274+00:00",
   "recent": [
-    {
-      "system": "collective_karma",
-      "subtopic": "Why has urban India declared a war on illegal hoardings? | Explained",
-      "genre": "career_instability",
-      "style": "court",
-      "posted_at": "2026-12-30T03:08:36.351760+00:00"
-    },
     {
       "system": "shani_influence",
       "subtopic": "SEC orders civic polls in ballot papers in Bengaluru",
@@ -140,6 +133,13 @@
       "genre": "court_cases",
       "style": "finance",
       "posted_at": "2026-12-31T09:07:58.328934+00:00"
+    },
+    {
+      "system": "collective_karma",
+      "subtopic": "Drought-hit farmers to get 12-month loan moratorium, up to 5 years to repay",
+      "genre": "career_instability",
+      "style": "finance",
+      "posted_at": "2026-12-31T10:34:33.721274+00:00"
     }
   ]
 }
