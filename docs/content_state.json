@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-31T14:07:50.767790+00:00",
+  "last_posted_at": "2026-12-31T15:18:46.547617+00:00",
   "recent": [
-    {
-      "system": "rahu_ketu",
-      "subtopic": "Help grow Kannada language, Raichur official tells students",
-      "genre": "family_disturbance",
-      "style": "scandal",
-      "posted_at": "2026-12-30T07:48:38.984543+00:00"
-    },
     {
       "system": "shani_influence",
       "subtopic": "Parliament Winter Session Day 7 updates: Parliament adjourned sine die, ending the shortest Winter Session",
@@ -140,6 +133,13 @@
       "genre": "financial_loss",
       "style": "health",
       "posted_at": "2026-12-31T14:07:50.767790+00:00"
+    },
+    {
+      "system": "graha_drishti",
+      "subtopic": "BJP stages protest in Belagavi against Minister Tangadagi over Vande Mataram",
+      "genre": "court_cases",
+      "style": "politics",
+      "posted_at": "2026-12-31T15:18:46.547617+00:00"
     }
   ]
 }
