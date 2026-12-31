@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-31T03:20:42.392545+00:00",
+  "last_posted_at": "2026-12-31T04:21:30.839786+00:00",
   "recent": [
-    {
-      "system": "shani_influence",
-      "subtopic": "Former Karnataka minister R.L. Jalappa’s daughter-in-law arrested in ₹45 lakh medical seat fraud case",
-      "genre": "career_instability",
-      "style": "politics",
-      "posted_at": "2026-12-29T13:34:38.417532+00:00"
-    },
     {
       "system": "graha_drishti",
       "subtopic": "District Congress president killed in road accident in Haveri",
@@ -140,6 +133,13 @@
       "genre": "career_instability",
       "style": "fear",
       "posted_at": "2026-12-31T03:20:42.392545+00:00"
+    },
+    {
+      "system": "graha_drishti",
+      "subtopic": "Top 10 most-read articles of The Hindu in 2026",
+      "genre": "negative_energy",
+      "style": "politics",
+      "posted_at": "2026-12-31T04:21:30.839786+00:00"
     }
   ]
 }
