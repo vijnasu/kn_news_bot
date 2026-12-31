@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-31T07:48:32.496102+00:00",
+  "last_posted_at": "2026-12-31T09:07:58.328934+00:00",
   "recent": [
-    {
-      "system": "chandra_manas",
-      "subtopic": "A year of protests and online mobilisation that pushed Delhi Police to rethink policing",
-      "genre": "family_disturbance",
-      "style": "scandal",
-      "posted_at": "2026-12-30T01:48:35.268588+00:00"
-    },
     {
       "system": "collective_karma",
       "subtopic": "Why has urban India declared a war on illegal hoardings? | Explained",
@@ -140,6 +133,13 @@
       "genre": "repeated_failures",
       "style": "politics",
       "posted_at": "2026-12-31T07:48:32.496102+00:00"
+    },
+    {
+      "system": "graha_drishti",
+      "subtopic": "Tamil Nadu’s Cauvery delta is facing a deepening farm crisis as drought, poor monsoon rains and falling groundwater levels destroy paddy crops across 13 lakh acres, leaving farmers in debt, despair and fearing for their future",
+      "genre": "court_cases",
+      "style": "finance",
+      "posted_at": "2026-12-31T09:07:58.328934+00:00"
     }
   ]
 }
