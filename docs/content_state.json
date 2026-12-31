@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-31T04:21:30.839786+00:00",
+  "last_posted_at": "2026-12-31T05:34:35.199923+00:00",
   "recent": [
-    {
-      "system": "graha_drishti",
-      "subtopic": "District Congress president killed in road accident in Haveri",
-      "genre": "financial_loss",
-      "style": "politics",
-      "posted_at": "2026-12-29T15:06:57.363810+00:00"
-    },
     {
       "system": "deva_prashna",
       "subtopic": "Protest in Aland against merger of 17 govt. schools under KPS-MAGNET scheme",
@@ -140,6 +133,13 @@
       "genre": "negative_energy",
       "style": "politics",
       "posted_at": "2026-12-31T04:21:30.839786+00:00"
+    },
+    {
+      "system": "shani_influence",
+      "subtopic": "Investment scams, account takeovers, UPI frauds dominate Delhi cybercrime crackdown; arrests rise 72% in 2026",
+      "genre": "unexplained_obstacles",
+      "style": "finance",
+      "posted_at": "2026-12-31T05:34:35.199923+00:00"
     }
   ]
 }
