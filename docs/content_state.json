@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-31T13:07:00.029054+00:00",
+  "last_posted_at": "2026-12-31T14:07:50.767790+00:00",
   "recent": [
-    {
-      "system": "graha_drishti",
-      "subtopic": "Congress sets up coordination panel in Karnataka for healthy government-party relations",
-      "genre": "sudden_health_fear",
-      "style": "politics",
-      "posted_at": "2026-12-30T06:44:25.952466+00:00"
-    },
     {
       "system": "rahu_ketu",
       "subtopic": "Help grow Kannada language, Raichur official tells students",
@@ -140,6 +133,13 @@
       "genre": "business_blockage",
       "style": "politics",
       "posted_at": "2026-12-31T13:07:00.029054+00:00"
+    },
+    {
+      "system": "deva_prashna",
+      "subtopic": "6th accused in Kaviarasan murder case shot, arrested in Villupuram",
+      "genre": "financial_loss",
+      "style": "health",
+      "posted_at": "2026-12-31T14:07:50.767790+00:00"
     }
   ]
 }
