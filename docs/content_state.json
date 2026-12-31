@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-31T15:18:46.547617+00:00",
+  "last_posted_at": "2026-12-31T16:19:29.329781+00:00",
   "recent": [
-    {
-      "system": "shani_influence",
-      "subtopic": "Parliament Winter Session Day 7 updates: Parliament adjourned sine die, ending the shortest Winter Session",
-      "genre": "marriage_delay",
-      "style": "politics",
-      "posted_at": "2026-12-30T09:07:59.643469+00:00"
-    },
     {
       "system": "deva_prashna",
       "subtopic": "Bengaluru social activist hacked to death while out on walk; relative among suspects",
@@ -140,6 +133,13 @@
       "genre": "court_cases",
       "style": "politics",
       "posted_at": "2026-12-31T15:18:46.547617+00:00"
+    },
+    {
+      "system": "mars_symbolism",
+      "subtopic": "Rahul Gandhi attempting to derail delimitation, says BJP",
+      "genre": "political_business_enemies",
+      "style": "accident",
+      "posted_at": "2026-12-31T16:19:29.329781+00:00"
     }
   ]
 }
