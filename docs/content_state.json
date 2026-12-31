@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-31T05:34:35.199923+00:00",
+  "last_posted_at": "2026-12-31T06:45:16.433375+00:00",
   "recent": [
-    {
-      "system": "deva_prashna",
-      "subtopic": "Protest in Aland against merger of 17 govt. schools under KPS-MAGNET scheme",
-      "genre": "unexplained_obstacles",
-      "style": "business",
-      "posted_at": "2026-12-29T16:19:52.627213+00:00"
-    },
     {
       "system": "mars_symbolism",
       "subtopic": "510 Singur landowners consent to give 150 acres for JSW project, says CM Suvendu",
@@ -140,6 +133,13 @@
       "genre": "unexplained_obstacles",
       "style": "finance",
       "posted_at": "2026-12-31T05:34:35.199923+00:00"
+    },
+    {
+      "system": "deva_prashna",
+      "subtopic": "Parents stage protest against school closure under KPS-MAGNET scheme in Hubballi",
+      "genre": "financial_loss",
+      "style": "business",
+      "posted_at": "2026-12-31T06:45:16.433375+00:00"
     }
   ]
 }
