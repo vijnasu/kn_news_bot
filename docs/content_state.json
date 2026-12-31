@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-31T00:42:53.009148+00:00",
+  "last_posted_at": "2026-12-31T02:09:56.543629+00:00",
   "recent": [
-    {
-      "system": "kala_dosha",
-      "subtopic": "India's TFR 2.0 as per NFHS-6; no panel set up on declining fertility: Nadda",
-      "genre": "repeated_failures",
-      "style": "politics",
-      "posted_at": "2026-12-29T11:18:27.369469+00:00"
-    },
     {
       "system": "collective_karma",
       "subtopic": "Belagavi district receives third prize for excellence in Implementing ‘Jal Jeevan Mission’",
@@ -140,6 +133,13 @@
       "genre": "financial_loss",
       "style": "politics",
       "posted_at": "2026-12-31T00:42:53.009148+00:00"
+    },
+    {
+      "system": "kala_dosha",
+      "subtopic": "Centre constitutes Delimitation Commission, appoints former SC judge Satish Chandra Sharma as chairperson",
+      "genre": "sudden_health_fear",
+      "style": "politics",
+      "posted_at": "2026-12-31T02:09:56.543629+00:00"
     }
   ]
 }
