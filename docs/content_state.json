@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2026-12-31T16:19:29.329781+00:00",
+  "last_posted_at": "2027-01-01T00:49:21.558304+00:00",
   "recent": [
-    {
-      "system": "deva_prashna",
-      "subtopic": "Bengaluru social activist hacked to death while out on walk; relative among suspects",
-      "genre": "political_business_enemies",
-      "style": "finance",
-      "posted_at": "2026-12-30T10:18:33.443247+00:00"
-    },
     {
       "system": "chandra_manas",
       "subtopic": "ISRO plans 14 launches in 2027: Minister Jitendra Singh",
@@ -140,6 +133,13 @@
       "genre": "political_business_enemies",
       "style": "accident",
       "posted_at": "2026-12-31T16:19:29.329781+00:00"
+    },
+    {
+      "system": "kala_dosha",
+      "subtopic": "14 NH projects worth ₹7,846 cr missed deadlines in 7 months of TVK rule: DMK MP Wilson",
+      "genre": "career_instability",
+      "style": "politics",
+      "posted_at": "2027-01-01T00:49:21.558304+00:00"
     }
   ]
 }
