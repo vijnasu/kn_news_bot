@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2027-01-01T09:20:07.025671+00:00",
+  "last_posted_at": "2027-01-01T10:34:25.174720+00:00",
   "recent": [
-    {
-      "system": "chandra_manas",
-      "subtopic": "Fire in Hassan Institute of Medical Sciences’ cellar triggers panic",
-      "genre": "career_instability",
-      "style": "fear",
-      "posted_at": "2026-12-31T03:20:42.392545+00:00"
-    },
     {
       "system": "graha_drishti",
       "subtopic": "Top 10 most-read articles of The Hindu in 2026",
@@ -140,6 +133,13 @@
       "genre": "unexplained_obstacles",
       "style": "court",
       "posted_at": "2027-01-01T09:20:07.025671+00:00"
+    },
+    {
+      "system": "shani_influence",
+      "subtopic": "Registrations open for 10th edition of ‘Pariksha Pe Charcha’ 2027; deadline Jan 23",
+      "genre": "court_cases",
+      "style": "health",
+      "posted_at": "2027-01-01T10:34:25.174720+00:00"
     }
   ]
 }
