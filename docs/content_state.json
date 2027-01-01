@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2027-01-01T11:48:22.851321+00:00",
+  "last_posted_at": "2027-01-01T13:07:04.737566+00:00",
   "recent": [
-    {
-      "system": "shani_influence",
-      "subtopic": "Investment scams, account takeovers, UPI frauds dominate Delhi cybercrime crackdown; arrests rise 72% in 2026",
-      "genre": "unexplained_obstacles",
-      "style": "finance",
-      "posted_at": "2026-12-31T05:34:35.199923+00:00"
-    },
     {
       "system": "deva_prashna",
       "subtopic": "Parents stage protest against school closure under KPS-MAGNET scheme in Hubballi",
@@ -140,6 +133,13 @@
       "genre": "financial_loss",
       "style": "politics",
       "posted_at": "2027-01-01T11:48:22.851321+00:00"
+    },
+    {
+      "system": "chandra_manas",
+      "subtopic": "‘We don’t know if they are alive or dead’: Families of Indians stuck in Russian military service protest at Delhi’s Ramlila Maidan",
+      "genre": "political_business_enemies",
+      "style": "health",
+      "posted_at": "2027-01-01T13:07:04.737566+00:00"
     }
   ]
 }
