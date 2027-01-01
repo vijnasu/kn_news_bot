@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2027-01-01T06:51:10.334995+00:00",
+  "last_posted_at": "2027-01-01T08:09:35.926845+00:00",
   "recent": [
-    {
-      "system": "collective_karma",
-      "subtopic": "Centre approves drought assistance of ₹3,957.83 crore to Karnataka, but deducts SDRF of ₹1,195.55 crore",
-      "genre": "financial_loss",
-      "style": "politics",
-      "posted_at": "2026-12-31T00:42:53.009148+00:00"
-    },
     {
       "system": "kala_dosha",
       "subtopic": "Centre constitutes Delimitation Commission, appoints former SC judge Satish Chandra Sharma as chairperson",
@@ -140,6 +133,13 @@
       "genre": "business_blockage",
       "style": "health",
       "posted_at": "2027-01-01T06:51:10.334995+00:00"
+    },
+    {
+      "system": "rahu_ketu",
+      "subtopic": "RBI imposes fine on Belagavi DCC Bank, cites director-related loans, real estate project",
+      "genre": "career_instability",
+      "style": "finance",
+      "posted_at": "2027-01-01T08:09:35.926845+00:00"
     }
   ]
 }
