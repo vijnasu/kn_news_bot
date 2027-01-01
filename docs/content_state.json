@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2027-01-01T04:34:30.193868+00:00",
+  "last_posted_at": "2027-01-01T05:48:26.767152+00:00",
   "recent": [
-    {
-      "system": "shani_influence",
-      "subtopic": "Andhra student found murdered in JNU hostel room; no weapon recovered, police probe circumstances",
-      "genre": "career_instability",
-      "style": "health",
-      "posted_at": "2026-12-30T15:19:21.216818+00:00"
-    },
     {
       "system": "graha_drishti",
       "subtopic": "Hinduja Leyland Finance merger with NDL Ventures completed",
@@ -140,6 +133,13 @@
       "genre": "sudden_health_fear",
       "style": "weather_extreme",
       "posted_at": "2027-01-01T04:34:30.193868+00:00"
+    },
+    {
+      "system": "collective_karma",
+      "subtopic": "Modi’s first term saw lowest average growth since 1999, new government data show",
+      "genre": "family_disturbance",
+      "style": "politics",
+      "posted_at": "2027-01-01T05:48:26.767152+00:00"
     }
   ]
 }
