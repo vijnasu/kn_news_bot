@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2027-01-01T10:34:25.174720+00:00",
+  "last_posted_at": "2027-01-01T11:48:22.851321+00:00",
   "recent": [
-    {
-      "system": "graha_drishti",
-      "subtopic": "Top 10 most-read articles of The Hindu in 2026",
-      "genre": "negative_energy",
-      "style": "politics",
-      "posted_at": "2026-12-31T04:21:30.839786+00:00"
-    },
     {
       "system": "shani_influence",
       "subtopic": "Investment scams, account takeovers, UPI frauds dominate Delhi cybercrime crackdown; arrests rise 72% in 2026",
@@ -140,6 +133,13 @@
       "genre": "court_cases",
       "style": "health",
       "posted_at": "2027-01-01T10:34:25.174720+00:00"
+    },
+    {
+      "system": "mars_symbolism",
+      "subtopic": "Theatreperson Prasanna stages hunger protest for Gram Swaraj, seeks ‘Gandhi Mission’",
+      "genre": "financial_loss",
+      "style": "politics",
+      "posted_at": "2027-01-01T11:48:22.851321+00:00"
     }
   ]
 }
