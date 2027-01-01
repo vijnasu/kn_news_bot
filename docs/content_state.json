@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2027-01-01T13:07:04.737566+00:00",
+  "last_posted_at": "2027-01-01T14:07:43.273731+00:00",
   "recent": [
-    {
-      "system": "deva_prashna",
-      "subtopic": "Parents stage protest against school closure under KPS-MAGNET scheme in Hubballi",
-      "genre": "financial_loss",
-      "style": "business",
-      "posted_at": "2026-12-31T06:45:16.433375+00:00"
-    },
     {
       "system": "kala_dosha",
       "subtopic": "Quarry and crusher plant owners’ meet with Karnataka Chief Minister remains inconclusive, strike to continue",
@@ -140,6 +133,13 @@
       "genre": "political_business_enemies",
       "style": "health",
       "posted_at": "2027-01-01T13:07:04.737566+00:00"
+    },
+    {
+      "system": "graha_drishti",
+      "subtopic": "ED probe into KPSC scam widens to RDPR AEE recruitment",
+      "genre": "sudden_health_fear",
+      "style": "politics",
+      "posted_at": "2027-01-01T14:07:43.273731+00:00"
     }
   ]
 }
