@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2027-01-01T00:49:21.558304+00:00",
+  "last_posted_at": "2027-01-01T02:09:54.809015+00:00",
   "recent": [
-    {
-      "system": "chandra_manas",
-      "subtopic": "ISRO plans 14 launches in 2027: Minister Jitendra Singh",
-      "genre": "financial_loss",
-      "style": "politics",
-      "posted_at": "2026-12-30T11:48:28.852945+00:00"
-    },
     {
       "system": "mars_symbolism",
       "subtopic": "Curbs on borewell drilling relaxed in ₹6,000-crore rural development scheme in Karnataka",
@@ -140,6 +133,13 @@
       "genre": "career_instability",
       "style": "politics",
       "posted_at": "2027-01-01T00:49:21.558304+00:00"
+    },
+    {
+      "system": "chandra_manas",
+      "subtopic": "Driver suffers seizure behind wheel, MTC bus runs amok on Chennai's Radial Road, kills 2 pedestrians and damages 11 vehicles",
+      "genre": "repeated_failures",
+      "style": "health",
+      "posted_at": "2027-01-01T02:09:54.809015+00:00"
     }
   ]
 }
