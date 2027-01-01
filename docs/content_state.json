@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2027-01-01T08:09:35.926845+00:00",
+  "last_posted_at": "2027-01-01T09:20:07.025671+00:00",
   "recent": [
-    {
-      "system": "kala_dosha",
-      "subtopic": "Centre constitutes Delimitation Commission, appoints former SC judge Satish Chandra Sharma as chairperson",
-      "genre": "sudden_health_fear",
-      "style": "politics",
-      "posted_at": "2026-12-31T02:09:56.543629+00:00"
-    },
     {
       "system": "chandra_manas",
       "subtopic": "Fire in Hassan Institute of Medical Sciences’ cellar triggers panic",
@@ -140,6 +133,13 @@
       "genre": "career_instability",
       "style": "finance",
       "posted_at": "2027-01-01T08:09:35.926845+00:00"
+    },
+    {
+      "system": "deva_prashna",
+      "subtopic": "The India-Bangladesh dispute over Sheikh Hasina’s extradition | Explained",
+      "genre": "unexplained_obstacles",
+      "style": "court",
+      "posted_at": "2027-01-01T09:20:07.025671+00:00"
     }
   ]
 }
