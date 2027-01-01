@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2027-01-01T15:18:49.893438+00:00",
+  "last_posted_at": "2027-01-01T16:34:18.435915+00:00",
   "recent": [
-    {
-      "system": "graha_drishti",
-      "subtopic": "Tamil Nadu’s Cauvery delta is facing a deepening farm crisis as drought, poor monsoon rains and falling groundwater levels destroy paddy crops across 13 lakh acres, leaving farmers in debt, despair and fearing for their future",
-      "genre": "court_cases",
-      "style": "finance",
-      "posted_at": "2026-12-31T09:07:58.328934+00:00"
-    },
     {
       "system": "collective_karma",
       "subtopic": "Drought-hit farmers to get 12-month loan moratorium, up to 5 years to repay",
@@ -140,6 +133,13 @@
       "genre": "negative_energy",
       "style": "politics",
       "posted_at": "2027-01-01T15:18:49.893438+00:00"
+    },
+    {
+      "system": "collective_karma",
+      "subtopic": "UGC equity rules, reservation debates gain momentum in U.P. as Assembly election approaches",
+      "genre": "marriage_delay",
+      "style": "politics",
+      "posted_at": "2027-01-01T16:34:18.435915+00:00"
     }
   ]
 }
