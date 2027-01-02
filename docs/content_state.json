@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2027-01-02T02:09:32.191495+00:00",
+  "last_posted_at": "2027-01-02T03:19:35.563383+00:00",
   "recent": [
-    {
-      "system": "shani_influence",
-      "subtopic": "'Land not handed over, files not moving': DMK MP P Wilson flags 14 NH projects worth Rs 7,846 crore delayed under TVK govt",
-      "genre": "business_blockage",
-      "style": "politics",
-      "posted_at": "2026-12-31T13:07:00.029054+00:00"
-    },
     {
       "system": "deva_prashna",
       "subtopic": "6th accused in Kaviarasan murder case shot, arrested in Villupuram",
@@ -140,6 +133,13 @@
       "genre": "unexplained_obstacles",
       "style": "politics",
       "posted_at": "2027-01-02T02:09:32.191495+00:00"
+    },
+    {
+      "system": "shani_influence",
+      "subtopic": "Three killed, two injured in road accidents following New Year celebrations in Bengaluru",
+      "genre": "repeated_failures",
+      "style": "sudden_loss",
+      "posted_at": "2027-01-02T03:19:35.563383+00:00"
     }
   ]
 }
