@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2027-01-02T04:34:18.257964+00:00",
+  "last_posted_at": "2027-01-02T05:48:33.176652+00:00",
   "recent": [
-    {
-      "system": "graha_drishti",
-      "subtopic": "BJP stages protest in Belagavi against Minister Tangadagi over Vande Mataram",
-      "genre": "court_cases",
-      "style": "politics",
-      "posted_at": "2026-12-31T15:18:46.547617+00:00"
-    },
     {
       "system": "mars_symbolism",
       "subtopic": "Rahul Gandhi attempting to derail delimitation, says BJP",
@@ -140,6 +133,13 @@
       "genre": "marriage_delay",
       "style": "politics",
       "posted_at": "2027-01-02T04:34:18.257964+00:00"
+    },
+    {
+      "system": "collective_karma",
+      "subtopic": "BMRDA launches app to verify approved layouts, plots before purchase",
+      "genre": "court_cases",
+      "style": "land",
+      "posted_at": "2027-01-02T05:48:33.176652+00:00"
     }
   ]
 }
