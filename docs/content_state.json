@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2027-01-02T01:07:22.777750+00:00",
+  "last_posted_at": "2027-01-02T02:09:32.191495+00:00",
   "recent": [
-    {
-      "system": "rahu_ketu",
-      "subtopic": "Karnataka will move Supreme Court again over drought relief: Deputy CM G. Parameshwara",
-      "genre": "unexplained_obstacles",
-      "style": "politics",
-      "posted_at": "2026-12-31T11:48:29.165803+00:00"
-    },
     {
       "system": "shani_influence",
       "subtopic": "'Land not handed over, files not moving': DMK MP P Wilson flags 14 NH projects worth Rs 7,846 crore delayed under TVK govt",
@@ -140,6 +133,13 @@
       "genre": "court_cases",
       "style": "career",
       "posted_at": "2027-01-02T01:07:22.777750+00:00"
+    },
+    {
+      "system": "graha_drishti",
+      "subtopic": "CM seeks over ₹8,000cr in central aid for drought relief, urges PM to release pending ₹1,228.5cr",
+      "genre": "unexplained_obstacles",
+      "style": "politics",
+      "posted_at": "2027-01-02T02:09:32.191495+00:00"
     }
   ]
 }
