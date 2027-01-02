@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2027-01-02T08:08:24.471750+00:00",
+  "last_posted_at": "2027-01-02T09:18:13.871308+00:00",
   "recent": [
-    {
-      "system": "chandra_manas",
-      "subtopic": "Driver suffers seizure behind wheel, MTC bus runs amok on Chennai's Radial Road, kills 2 pedestrians and damages 11 vehicles",
-      "genre": "repeated_failures",
-      "style": "health",
-      "posted_at": "2027-01-01T02:09:54.809015+00:00"
-    },
     {
       "system": "rahu_ketu",
       "subtopic": "New Year 2027 in pictures: Celebrations around the world",
@@ -140,6 +133,13 @@
       "genre": "political_business_enemies",
       "style": "politics",
       "posted_at": "2027-01-02T08:08:24.471750+00:00"
+    },
+    {
+      "system": "mars_symbolism",
+      "subtopic": "I.K. Amitha: The forgotten pioneer of the watch industry from Karnataka",
+      "genre": "negative_energy",
+      "style": "business",
+      "posted_at": "2027-01-02T09:18:13.871308+00:00"
     }
   ]
 }
