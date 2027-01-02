@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2027-01-02T11:48:11.879918+00:00",
+  "last_posted_at": "2027-01-02T13:48:37.563023+00:00",
   "recent": [
-    {
-      "system": "collective_karma",
-      "subtopic": "Modi’s first term saw lowest average growth since 1999, new government data show",
-      "genre": "family_disturbance",
-      "style": "politics",
-      "posted_at": "2027-01-01T05:48:26.767152+00:00"
-    },
     {
       "system": "kala_dosha",
       "subtopic": "Suicide by woman in Belagavi triggers demand for action against private finance companies that ‘harass farmers for loan repayment’",
@@ -140,6 +133,13 @@
       "genre": "family_disturbance",
       "style": "politics",
       "posted_at": "2027-01-02T11:48:11.879918+00:00"
+    },
+    {
+      "system": "rahu_ketu",
+      "subtopic": "No dearth of funds to tackle drinking water crisis in Yadgir: Minister Sharan Prakash Patil",
+      "genre": "career_instability",
+      "style": "politics",
+      "posted_at": "2027-01-02T13:48:37.563023+00:00"
     }
   ]
 }
