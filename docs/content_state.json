@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2027-01-02T06:48:40.003093+00:00",
+  "last_posted_at": "2027-01-02T08:08:24.471750+00:00",
   "recent": [
-    {
-      "system": "kala_dosha",
-      "subtopic": "14 NH projects worth ₹7,846 cr missed deadlines in 7 months of TVK rule: DMK MP Wilson",
-      "genre": "career_instability",
-      "style": "politics",
-      "posted_at": "2027-01-01T00:49:21.558304+00:00"
-    },
     {
       "system": "chandra_manas",
       "subtopic": "Driver suffers seizure behind wheel, MTC bus runs amok on Chennai's Radial Road, kills 2 pedestrians and damages 11 vehicles",
@@ -140,6 +133,13 @@
       "genre": "sudden_health_fear",
       "style": "health",
       "posted_at": "2027-01-02T06:48:40.003093+00:00"
+    },
+    {
+      "system": "graha_drishti",
+      "subtopic": "What are the mitigation plans for drought-hit States? | Explained",
+      "genre": "political_business_enemies",
+      "style": "politics",
+      "posted_at": "2027-01-02T08:08:24.471750+00:00"
     }
   ]
 }
