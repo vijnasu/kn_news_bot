@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2027-01-02T05:48:33.176652+00:00",
+  "last_posted_at": "2027-01-02T06:48:40.003093+00:00",
   "recent": [
-    {
-      "system": "mars_symbolism",
-      "subtopic": "Rahul Gandhi attempting to derail delimitation, says BJP",
-      "genre": "political_business_enemies",
-      "style": "accident",
-      "posted_at": "2026-12-31T16:19:29.329781+00:00"
-    },
     {
       "system": "kala_dosha",
       "subtopic": "14 NH projects worth ₹7,846 cr missed deadlines in 7 months of TVK rule: DMK MP Wilson",
@@ -140,6 +133,13 @@
       "genre": "court_cases",
       "style": "land",
       "posted_at": "2027-01-02T05:48:33.176652+00:00"
+    },
+    {
+      "system": "kala_dosha",
+      "subtopic": "Indian-origin nurse stabbed to death at Canadian hospital, patient charged with murder",
+      "genre": "sudden_health_fear",
+      "style": "health",
+      "posted_at": "2027-01-02T06:48:40.003093+00:00"
     }
   ]
 }
