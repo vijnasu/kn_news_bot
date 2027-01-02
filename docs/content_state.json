@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2027-01-01T16:34:18.435915+00:00",
+  "last_posted_at": "2027-01-02T01:07:22.777750+00:00",
   "recent": [
-    {
-      "system": "collective_karma",
-      "subtopic": "Drought-hit farmers to get 12-month loan moratorium, up to 5 years to repay",
-      "genre": "career_instability",
-      "style": "finance",
-      "posted_at": "2026-12-31T10:34:33.721274+00:00"
-    },
     {
       "system": "rahu_ketu",
       "subtopic": "Karnataka will move Supreme Court again over drought relief: Deputy CM G. Parameshwara",
@@ -140,6 +133,13 @@
       "genre": "marriage_delay",
       "style": "politics",
       "posted_at": "2027-01-01T16:34:18.435915+00:00"
+    },
+    {
+      "system": "mars_symbolism",
+      "subtopic": "Drought-hit TN faces double whammy as Rs 876 cr in job scheme wage pile up",
+      "genre": "court_cases",
+      "style": "career",
+      "posted_at": "2027-01-02T01:07:22.777750+00:00"
     }
   ]
 }
