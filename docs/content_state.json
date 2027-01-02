@@ -1,13 +1,6 @@
 {
-  "last_posted_at": "2027-01-02T03:19:35.563383+00:00",
+  "last_posted_at": "2027-01-02T04:34:18.257964+00:00",
   "recent": [
-    {
-      "system": "deva_prashna",
-      "subtopic": "6th accused in Kaviarasan murder case shot, arrested in Villupuram",
-      "genre": "financial_loss",
-      "style": "health",
-      "posted_at": "2026-12-31T14:07:50.767790+00:00"
-    },
     {
       "system": "graha_drishti",
       "subtopic": "BJP stages protest in Belagavi against Minister Tangadagi over Vande Mataram",
@@ -140,6 +133,13 @@
       "genre": "repeated_failures",
       "style": "sudden_loss",
       "posted_at": "2027-01-02T03:19:35.563383+00:00"
+    },
+    {
+      "system": "rahu_ketu",
+      "subtopic": "Karnataka government will act against private finance companies that harass farmers: Minister",
+      "genre": "marriage_delay",
+      "style": "politics",
+      "posted_at": "2027-01-02T04:34:18.257964+00:00"
     }
   ]
 }
